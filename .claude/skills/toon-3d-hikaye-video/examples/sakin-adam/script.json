@@ -1,0 +1,28 @@
+{
+  "title": "Dünyanın en sakin adamı, şehrin en kötü gününde",
+  "lang": "tr", "fps": 60, "size": [1920, 1080],
+  "voice": { "voice_id": "tILIOdKERNNbBHVEXk7I", "model_id": "eleven_v4", "speed": 1.04 },
+  "colors": { "yellow": ["iki", "bin", "sekiz", "bir lira", "lira"], "green": ["sakin", "harika", "sessiz", "nihayet"], "red": ["kıyamet", "piyano", "düşüyor"] },
+  "scenes": [
+    { "id": "kiyamet", "look": "morning", "say": "Şehirde kıyamet kopuyor.", "gap": 0.25, "music": "ana",
+      "sfx": [{ "n": "crowd", "at": 0, "v": 0.8, "d": 6.5 }, { "n": "whoosh", "at": 0.0 }, { "n": "boom", "w": "kıyamet", "v": 0.9 }] },
+    { "id": "cay", "look": "morning", "say": "Dünyanın en sakin adamı çay içiyor.", "gap": 0.75,
+      "sfx": [{ "n": "tick", "at": 0.05, "v": 0.5 }, { "n": "slurp", "at": -0.72 }] },
+    { "id": "saat", "look": "morning", "say": "İşe sekiz dakikası var.", "gap": 0.30, "hud": { "at": 0.05, "from": 0, "label": "PAZARTESİ", "value": "8:52" },
+      "sfx": [{ "n": "pop", "at": 0.05 }] },
+    { "id": "ikibin", "look": "morning", "say": "İki bin kişi ona doğru koşuyor.", "gap": 0.30,
+      "sfx": [{ "n": "whoosh", "at": 0 }, { "n": "rumble", "at": 0.1, "v": 0.9, "d": 5.2 }] },
+    { "id": "maraton", "look": "morning", "say": "O bunu maraton sanıyor.", "gap": 0.65,
+      "sfx": [{ "n": "crowd", "at": 0, "v": 0.7, "d": 2.6 }, { "n": "ding", "at": -0.6, "v": 0.7 }] },
+    { "id": "piyano", "look": "morning", "say": "Gökten bir piyano düşüyor.", "gap": 0.22, "music": "gerilim",
+      "sfx": [{ "n": "fall", "at": 0.1, "v": 0.8 }] },
+    { "id": "lira", "look": "morning", "say": "Tam o an yerde bir lira görüyor.", "gap": 1.35, "music": { "at": -1.25, "to": "sus" },
+      "sfx": [{ "n": "glint", "w": "lira", "v": 0.8 }, { "n": "crash", "at": -1.22, "v": 1.2 }, { "n": "piano", "at": -1.20, "v": 1 }, { "n": "debris", "at": -0.9, "v": 0.7 }] },
+    { "id": "harika", "look": "morning", "say": "Bir lira. Harika bir gün.", "gap": 0.45, "music": "ana",
+      "sfx": [{ "n": "coin", "at": 0.05 }] },
+    { "id": "ofis", "look": "indoor", "say": "Ofiste kimse yok.", "gap": 0.55, "hud": { "at": 0, "value": "9:00", "color": "green" },
+      "sfx": [{ "n": "door", "at": 0.05 }, { "n": "room", "at": 0, "v": 0.5, "d": 5 }] },
+    { "id": "sessiz", "look": "indoor", "say": "Nihayet sessiz bir pazartesi.", "gap": 1.6, "music": { "at": -1.5, "to": "son" },
+      "sfx": [{ "n": "slurp", "at": -1.45 }, { "n": "boom", "at": -0.75, "v": 0.5 }] }
+  ]
+}

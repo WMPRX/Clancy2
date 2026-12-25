@@ -1,0 +1,6 @@
+node_modules/
+package-lock.json
+# üretilen dosyalar
+examples/*/build/
+examples/*/sfx/
+examples/*/music/

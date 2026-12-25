@@ -1,0 +1,837 @@
+{
+ "title": "Dünyanın en sakin adamı, şehrin en kötü gününde",
+ "lang": "tr",
+ "fps": 60,
+ "size": [
+  1920,
+  1080
+ ],
+ "hud": [
+  {
+   "t": 5.22,
+   "from": 0,
+   "label": "PAZARTESİ",
+   "value": "8:52",
+   "pop": 5.22
+  },
+  {
+   "t": 19.34,
+   "from": 0,
+   "label": "PAZARTESİ",
+   "value": "9:00",
+   "color": "green",
+   "pop": 19.34
+  }
+ ],
+ "cards": [
+  {
+   "text": "ŞEHİRDE",
+   "color": "white",
+   "s": 0.12,
+   "e": 0.68
+  },
+  {
+   "text": "KIYAMET",
+   "color": "red",
+   "s": 0.68,
+   "e": 1.16
+  },
+  {
+   "text": "KOPUYOR",
+   "color": "white",
+   "s": 1.16,
+   "e": 1.9100000000000001
+  },
+  {
+   "text": "DÜNYANIN EN",
+   "color": "white",
+   "s": 2.08,
+   "e": 3.04
+  },
+  {
+   "text": "SAKİN ADAMI",
+   "color": "green",
+   "s": 3.04,
+   "e": 3.76
+  },
+  {
+   "text": "ÇAY İÇİYOR",
+   "color": "white",
+   "s": 3.76,
+   "e": 4.720000000000001
+  },
+  {
+   "text": "İŞE SEKİZ",
+   "color": "yellow",
+   "s": 5.34,
+   "e": 5.98
+  },
+  {
+   "text": "DAKİKASI VAR",
+   "color": "white",
+   "s": 5.98,
+   "e": 7.02
+  },
+  {
+   "text": "İKİ BİN",
+   "color": "yellow",
+   "s": 7.19,
+   "e": 7.59
+  },
+  {
+   "text": "KİŞİ ONA",
+   "color": "white",
+   "s": 7.59,
+   "e": 8.15
+  },
+  {
+   "text": "DOĞRU KOŞUYOR",
+   "color": "white",
+   "s": 8.15,
+   "e": 9.19
+  },
+  {
+   "text": "O BUNU",
+   "color": "white",
+   "s": 9.36,
+   "e": 9.92
+  },
+  {
+   "text": "MARATON",
+   "color": "white",
+   "s": 9.92,
+   "e": 10.44
+  },
+  {
+   "text": "SANIYOR",
+   "color": "white",
+   "s": 10.44,
+   "e": 11.120000000000001
+  },
+  {
+   "text": "GÖKTEN BİR",
+   "color": "white",
+   "s": 11.64,
+   "e": 12.2
+  },
+  {
+   "text": "PİYANO",
+   "color": "red",
+   "s": 12.2,
+   "e": 12.56
+  },
+  {
+   "text": "DÜŞÜYOR",
+   "color": "red",
+   "s": 12.56,
+   "e": 13.239999999999998
+  },
+  {
+   "text": "TAM O",
+   "color": "white",
+   "s": 13.41,
+   "e": 13.89
+  },
+  {
+   "text": "AN YERDE",
+   "color": "white",
+   "s": 13.89,
+   "e": 14.61
+  },
+  {
+   "text": "BİR LİRA",
+   "color": "yellow",
+   "s": 14.61,
+   "e": 15.09
+  },
+  {
+   "text": "GÖRÜYOR",
+   "color": "white",
+   "s": 15.09,
+   "e": 15.81
+  },
+  {
+   "text": "BİR LİRA",
+   "color": "yellow",
+   "s": 17.03,
+   "e": 17.91
+  },
+  {
+   "text": "HARİKA BİR",
+   "color": "green",
+   "s": 17.99,
+   "e": 18.71
+  },
+  {
+   "text": "GÜN",
+   "color": "white",
+   "s": 18.71,
+   "e": 19.19
+  },
+  {
+   "text": "OFİSTE KİMSE",
+   "color": "white",
+   "s": 19.51,
+   "e": 20.39
+  },
+  {
+   "text": "YOK",
+   "color": "white",
+   "s": 20.39,
+   "e": 20.95
+  },
+  {
+   "text": "NİHAYET",
+   "color": "green",
+   "s": 21.37,
+   "e": 22.17
+  },
+  {
+   "text": "SESSİZ BİR",
+   "color": "green",
+   "s": 22.17,
+   "e": 22.89
+  },
+  {
+   "text": "PAZARTESİ",
+   "color": "white",
+   "s": 22.89,
+   "e": 23.85
+  }
+ ],
+ "sfx": [
+  {
+   "n": "crowd",
+   "t": 0,
+   "v": 0.8,
+   "pan": 0,
+   "rate": 1,
+   "d": 6.5
+  },
+  {
+   "n": "whoosh",
+   "t": 0,
+   "v": 1,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "boom",
+   "t": 0.68,
+   "v": 0.9,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "tick",
+   "t": 1.96,
+   "v": 0.5,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "slurp",
+   "t": 4.45,
+   "v": 1,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "pop",
+   "t": 5.22,
+   "v": 1,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "whoosh",
+   "t": 7.02,
+   "v": 1,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "rumble",
+   "t": 7.12,
+   "v": 0.9,
+   "pan": 0,
+   "rate": 1,
+   "d": 5.2
+  },
+  {
+   "n": "crowd",
+   "t": 9.19,
+   "v": 0.7,
+   "pan": 0,
+   "rate": 1,
+   "d": 2.6
+  },
+  {
+   "n": "ding",
+   "t": 10.87,
+   "v": 0.7,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "fall",
+   "t": 11.57,
+   "v": 0.8,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "glint",
+   "t": 14.85,
+   "v": 0.8,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "crash",
+   "t": 15.64,
+   "v": 1.2,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "piano",
+   "t": 15.66,
+   "v": 1,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "debris",
+   "t": 15.96,
+   "v": 0.7,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "coin",
+   "t": 16.91,
+   "v": 1,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "door",
+   "t": 19.39,
+   "v": 1,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "room",
+   "t": 19.34,
+   "v": 0.5,
+   "pan": 0,
+   "rate": 1,
+   "d": 5
+  },
+  {
+   "n": "slurp",
+   "t": 23.7,
+   "v": 1,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  },
+  {
+   "n": "boom",
+   "t": 24.4,
+   "v": 0.5,
+   "pan": 0,
+   "rate": 1,
+   "d": null
+  }
+ ],
+ "voice": [
+  {
+   "f": "build/voice/kiyamet.wav",
+   "t": 0.12,
+   "v": 1,
+   "fx": null
+  },
+  {
+   "f": "build/voice/cay.wav",
+   "t": 2.03,
+   "v": 1,
+   "fx": null
+  },
+  {
+   "f": "build/voice/saat.wav",
+   "t": 5.29,
+   "v": 1,
+   "fx": null
+  },
+  {
+   "f": "build/voice/ikibin.wav",
+   "t": 7.14,
+   "v": 1,
+   "fx": null
+  },
+  {
+   "f": "build/voice/maraton.wav",
+   "t": 9.31,
+   "v": 1,
+   "fx": null
+  },
+  {
+   "f": "build/voice/piyano.wav",
+   "t": 11.59,
+   "v": 1,
+   "fx": null
+  },
+  {
+   "f": "build/voice/lira.wav",
+   "t": 13.36,
+   "v": 1,
+   "fx": null
+  },
+  {
+   "f": "build/voice/harika.wav",
+   "t": 16.98,
+   "v": 1,
+   "fx": null
+  },
+  {
+   "f": "build/voice/ofis.wav",
+   "t": 19.46,
+   "v": 1,
+   "fx": null
+  },
+  {
+   "f": "build/voice/sessiz.wav",
+   "t": 21.32,
+   "v": 1,
+   "fx": null
+  }
+ ],
+ "music": [
+  {
+   "t": 0,
+   "to": "ana"
+  },
+  {
+   "t": 11.469999999999999,
+   "to": "gerilim"
+  },
+  {
+   "t": 15.61,
+   "to": "sus"
+  },
+  {
+   "t": 16.86,
+   "to": "ana"
+  },
+  {
+   "t": 23.65,
+   "to": "son"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "kiyamet",
+   "look": "morning",
+   "gap": 0.25,
+   "say": "Şehirde kıyamet kopuyor.",
+   "t0": 0,
+   "t1": 1.91,
+   "d": 1.91,
+   "words": [
+    {
+     "w": "Şehirde",
+     "k": "şehirde",
+     "s": 0.12,
+     "e": 0.6
+    },
+    {
+     "w": "kıyamet",
+     "k": "kıyamet",
+     "s": 0.68,
+     "e": 1.08
+    },
+    {
+     "w": "kopuyor.",
+     "k": "kopuyor",
+     "s": 1.16,
+     "e": 1.64
+    }
+   ]
+  },
+  {
+   "id": "cay",
+   "look": "morning",
+   "gap": 0.75,
+   "say": "Dünyanın en sakin adamı çay içiyor.",
+   "t0": 1.91,
+   "t1": 5.17,
+   "d": 3.26,
+   "words": [
+    {
+     "w": "Dünyanın",
+     "k": "dünyanın",
+     "s": 2.08,
+     "e": 2.72
+    },
+    {
+     "w": "en",
+     "k": "en",
+     "s": 2.84,
+     "e": 2.96
+    },
+    {
+     "w": "sakin",
+     "k": "sakin",
+     "s": 3.04,
+     "e": 3.36
+    },
+    {
+     "w": "adamı",
+     "k": "adamı",
+     "s": 3.44,
+     "e": 3.68
+    },
+    {
+     "w": "çay",
+     "k": "çay",
+     "s": 3.76,
+     "e": 3.92
+    },
+    {
+     "w": "içiyor.",
+     "k": "içiyor",
+     "s": 4,
+     "e": 4.4
+    }
+   ]
+  },
+  {
+   "id": "saat",
+   "look": "morning",
+   "gap": 0.3,
+   "say": "İşe sekiz dakikası var.",
+   "t0": 5.17,
+   "t1": 7.02,
+   "d": 1.85,
+   "words": [
+    {
+     "w": "İşe",
+     "k": "işe",
+     "s": 5.34,
+     "e": 5.58
+    },
+    {
+     "w": "sekiz",
+     "k": "sekiz",
+     "s": 5.66,
+     "e": 5.9
+    },
+    {
+     "w": "dakikası",
+     "k": "dakikası",
+     "s": 5.98,
+     "e": 6.46
+    },
+    {
+     "w": "var.",
+     "k": "var",
+     "s": 6.54,
+     "e": 6.7
+    }
+   ]
+  },
+  {
+   "id": "ikibin",
+   "look": "morning",
+   "gap": 0.3,
+   "say": "İki bin kişi ona doğru koşuyor.",
+   "t0": 7.02,
+   "t1": 9.19,
+   "d": 2.17,
+   "words": [
+    {
+     "w": "İki",
+     "k": "iki",
+     "s": 7.19,
+     "e": 7.35
+    },
+    {
+     "w": "bin",
+     "k": "bin",
+     "s": 7.43,
+     "e": 7.51
+    },
+    {
+     "w": "kişi",
+     "k": "kişi",
+     "s": 7.59,
+     "e": 7.83
+    },
+    {
+     "w": "ona",
+     "k": "ona",
+     "s": 7.91,
+     "e": 8.07
+    },
+    {
+     "w": "doğru",
+     "k": "doğru",
+     "s": 8.15,
+     "e": 8.39
+    },
+    {
+     "w": "koşuyor.",
+     "k": "koşuyor",
+     "s": 8.47,
+     "e": 8.87
+    }
+   ]
+  },
+  {
+   "id": "maraton",
+   "look": "morning",
+   "gap": 0.65,
+   "say": "O bunu maraton sanıyor.",
+   "t0": 9.19,
+   "t1": 11.47,
+   "d": 2.28,
+   "words": [
+    {
+     "w": "O",
+     "k": "o",
+     "s": 9.36,
+     "e": 9.52
+    },
+    {
+     "w": "bunu",
+     "k": "bunu",
+     "s": 9.68,
+     "e": 9.84
+    },
+    {
+     "w": "maraton",
+     "k": "maraton",
+     "s": 9.92,
+     "e": 10.32
+    },
+    {
+     "w": "sanıyor.",
+     "k": "sanıyor",
+     "s": 10.44,
+     "e": 10.8
+    }
+   ]
+  },
+  {
+   "id": "piyano",
+   "look": "morning",
+   "gap": 0.22,
+   "say": "Gökten bir piyano düşüyor.",
+   "t0": 11.47,
+   "t1": 13.24,
+   "d": 1.77,
+   "words": [
+    {
+     "w": "Gökten",
+     "k": "gökten",
+     "s": 11.64,
+     "e": 11.96
+    },
+    {
+     "w": "bir",
+     "k": "bir",
+     "s": 12.04,
+     "e": 12.12
+    },
+    {
+     "w": "piyano",
+     "k": "piyano",
+     "s": 12.2,
+     "e": 12.52
+    },
+    {
+     "w": "düşüyor.",
+     "k": "düşüyor",
+     "s": 12.56,
+     "e": 13
+    }
+   ]
+  },
+  {
+   "id": "lira",
+   "look": "morning",
+   "gap": 1.35,
+   "say": "Tam o an yerde bir lira görüyor.",
+   "t0": 13.24,
+   "t1": 16.86,
+   "d": 3.62,
+   "words": [
+    {
+     "w": "Tam",
+     "k": "tam",
+     "s": 13.41,
+     "e": 13.65
+    },
+    {
+     "w": "o",
+     "k": "o",
+     "s": 13.73,
+     "e": 13.81
+    },
+    {
+     "w": "an",
+     "k": "an",
+     "s": 13.89,
+     "e": 14.05
+    },
+    {
+     "w": "yerde",
+     "k": "yerde",
+     "s": 14.21,
+     "e": 14.53
+    },
+    {
+     "w": "bir",
+     "k": "bir",
+     "s": 14.61,
+     "e": 14.77
+    },
+    {
+     "w": "lira",
+     "k": "lira",
+     "s": 14.85,
+     "e": 15.01
+    },
+    {
+     "w": "görüyor.",
+     "k": "görüyor",
+     "s": 15.09,
+     "e": 15.49
+    }
+   ]
+  },
+  {
+   "id": "harika",
+   "look": "morning",
+   "gap": 0.45,
+   "say": "Bir lira. Harika bir gün.",
+   "t0": 16.86,
+   "t1": 19.34,
+   "d": 2.48,
+   "words": [
+    {
+     "w": "Bir",
+     "k": "bir",
+     "s": 17.03,
+     "e": 17.19
+    },
+    {
+     "w": "lira.",
+     "k": "lira",
+     "s": 17.27,
+     "e": 17.59
+    },
+    {
+     "w": "Harika",
+     "k": "harika",
+     "s": 17.99,
+     "e": 18.47
+    },
+    {
+     "w": "bir",
+     "k": "bir",
+     "s": 18.55,
+     "e": 18.63
+    },
+    {
+     "w": "gün.",
+     "k": "gün",
+     "s": 18.71,
+     "e": 18.87
+    }
+   ]
+  },
+  {
+   "id": "ofis",
+   "look": "indoor",
+   "gap": 0.55,
+   "say": "Ofiste kimse yok.",
+   "t0": 19.34,
+   "t1": 21.2,
+   "d": 1.86,
+   "words": [
+    {
+     "w": "Ofiste",
+     "k": "ofiste",
+     "s": 19.51,
+     "e": 19.91
+    },
+    {
+     "w": "kimse",
+     "k": "kimse",
+     "s": 19.99,
+     "e": 20.31
+    },
+    {
+     "w": "yok.",
+     "k": "yok",
+     "s": 20.39,
+     "e": 20.63
+    }
+   ]
+  },
+  {
+   "id": "sessiz",
+   "look": "indoor",
+   "gap": 1.6,
+   "say": "Nihayet sessiz bir pazartesi.",
+   "t0": 21.2,
+   "t1": 25.15,
+   "d": 3.95,
+   "words": [
+    {
+     "w": "Nihayet",
+     "k": "nihayet",
+     "s": 21.37,
+     "e": 21.93
+    },
+    {
+     "w": "sessiz",
+     "k": "sessiz",
+     "s": 22.17,
+     "e": 22.65
+    },
+    {
+     "w": "bir",
+     "k": "bir",
+     "s": 22.73,
+     "e": 22.81
+    },
+    {
+     "w": "pazartesi.",
+     "k": "pazartesi",
+     "s": 22.89,
+     "e": 23.53
+    }
+   ]
+  }
+ ],
+ "total": 25.15
+}
