@@ -7,6 +7,8 @@ Kalın konturlu, guaj dokulu 3B çizgi film tarzında, kuru anlatıcılı komik 
 
 ![Örnek kareler](.claude/skills/toon-3d-hikaye-video/examples/sakin-adam/kontak.jpg)
 
+Örnek film: [`ornek.mp4`](.claude/skills/toon-3d-hikaye-video/examples/sakin-adam/ornek.mp4) (25 sn, 1080p60, sesli)
+
 **Kullanım:** Bu depoyu Claude Code'da aç ve filmi iste. Örnek: *"Toon tarzında 60 saniyelik bir video yap: Türkiye'nin en unutkan kuryesi bomba imha ekibinde."*
 
 **Başka projede kullanmak için** klasörü kişisel skill dizinine kopyala:

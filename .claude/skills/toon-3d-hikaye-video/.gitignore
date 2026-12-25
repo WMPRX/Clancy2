@@ -4,3 +4,4 @@ package-lock.json
 examples/*/build/
 examples/*/sfx/
 examples/*/music/
+examples/*/video.mp4

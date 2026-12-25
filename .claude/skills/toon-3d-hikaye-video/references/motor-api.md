@@ -131,7 +131,7 @@ Yakın plana kalabalık kişisi sokma; öndeki 4-10 kişiyi `x.cast` ile yap.
 | `node scripts/preview.mjs P` | tarayıcıda canlı izleme |
 
 ## 12. Hız
-Ekran kartı olmayan makinede (yazılımsal WebGL, 4 çekirdek) 1080p kare ~2-6 sn sürer; ekran kartlı bilgisayarda `GPU=1 node scripts/render.mjs P` kat kat hızlıdır. Kart yoksa: önce `--draft --h 360`, sonra tam render'ı arka planda çalıştır, `--from/--to` ile yalnızca değişen aralığı üret. Yardımcı karakterlere `res:.6`, kalabalığa gereken kadar kişi.
+Ekran kartı olmayan makinede (yazılımsal WebGL, 4 çekirdek) 1080p kare tek başına ~3-5 sn, üç işçiyle (`--workers 3 --nmax 12`) kare başına ortalama ~1,4 sn sürer (25 sn'lik örnek: 36 dk); ekran kartlı bilgisayarda `GPU=1 node scripts/render.mjs P` kat kat hızlıdır. Kart yoksa: önce `--draft --h 360`, sonra tam render'ı arka planda çalıştır, `--from/--to` ile yalnızca değişen aralığı üret. Yardımcı karakterlere `res:.6`, kalabalığa gereken kadar kişi.
 
 ## 13. Sorun giderme
 | Belirti | Çözüm |

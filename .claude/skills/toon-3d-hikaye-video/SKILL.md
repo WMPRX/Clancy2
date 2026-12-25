@@ -41,7 +41,7 @@ Komutları skill klasöründen çalıştır; `P` proje klasörüdür (skill klas
 
 **7. Taslak.** `node scripts/mix.mjs P` → `node scripts/render.mjs P --draft --h 360` (arka planda). 4 fps kontak sayfasıyla hareketi denetle, düzelt.
 
-**8. Final.** `node scripts/render.mjs P` arka planda (ekran kartı varsa başına `GPU=1`). Kartsız 4 çekirdekte kabaca dakika başına 1-3 saat sürer; kullanıcıya önceden söyle, gerekirse `--fps 30` öner. Sonra `node scripts/qa.mjs P`.
+**8. Final.** `node scripts/render.mjs P` arka planda (ekran kartı varsa başına `GPU=1`). Kartsız 4 çekirdekte 1080p60 ölçümü: 25 sn'lik örnek film `--workers 3 --nmax 12` ile 36 dk, yani bir dakikalık film ~1,5 saat. Kullanıcıya önceden söyle; `--fps 30` süreyi yarıya indirir. Sonra `node scripts/qa.mjs P`.
 
 **9. Teslim.** `video.mp4`, kapak karesi, başlık ve açıklama önerisi. Seriyse `seri.md` yaz: karakter ayarları (`cast`), `voice_id`, sayaç kuralı, kullanılan espriler.
 
