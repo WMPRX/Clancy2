@@ -125,6 +125,24 @@ Hepsi doğrudan `x` üstünde.
 - **Organik biçim:** `import { sdfGeometry } from '/engine/core/sdf.js'`; yumuşak birleşen kapsül/elips/kutu listesi.
 - Ortak malzeme ayarları: `color map ink flat glow gloss opacity transparent cast receive paintScale soft side`. `ink:0` kontursuz.
 
+### Yüzey dokusu (`mat`)
+Her yüzeyin bir malzemesi vardır; desen ve kabartma `engine/core/surface.js` içinde metre cinsinden hesaplanır. Bu yüzden yakın planda bulanıklaşmaz, nesneyle birlikte hareket eder. Yeni bir nesne kurarken malzemeyi yaz: `box(1.2,.05,.6,{color:'#b5764a', mat:'wood'})`. Yazılmazsa hafif boya dokusu (`plain`) gelir.
+
+| Grup | `mat` |
+|---|---|
+| Karakter (kendiliğinden) | `skin hair knit cotton denim leather crowd` |
+| Mobilya, nesne | `wood lacquer metal weave ceramic clay paper gold leather plain` (`paper` + `variant:1` = oluklu karton) |
+| Araç | `carpaint glass` |
+| Dış mekân | `stone asphalt lane facade roof foliage leaf` |
+| İç mekân | `wall floor ceiling` |
+
+- `axis: 0/1/2` ahşap ve metal damarının yönü (x/y/z); `box` en uzun kenarı kendisi seçer.
+- `film.js` içinde `export const detail = .6` bütün filmin dokusunu yumuşatır, `0` eski düz görünümü verir.
+- `tex()` ile çizilen dokular 1,8 kat piksel yoğunluğuyla üretilir (`TEXK.k`); çizim kodunda ölçü değişmez.
+- Yeni desen eklersen her katmanı `FD(periyot)` ile çarp. Periyot ~3 pikselin altına inince katman söner; yoksa uzaklaşan yüzeyde hareli titreme olur (kot kumaşında yaşandı).
+- Ten bilerek neredeyse pürüzsüzdür: fazla kabartma yüzü zımpara gibi gösterir.
+- İki render'ı karşılaştırmak için `node scripts/doku.mjs eski.mp4 yeni.mp4`: kontur ve yazıyı dışarıda bırakıp yüzey içindeki ince kontrastı ölçer.
+
 ## 8. Efektler
 `x.fx.*` nesne döndürür; `x.add` ile ekle, her karede `userData.update(t)`.
 `steam` (bardağa çocuk yap) · `burst(an,{n,r,size,up})` toz halkası · `debris(an,{n,v,size,color})` kırık · `smoke({n,h,s,drift})` · `fire({n,h,s})` · `confetti(an)` · `rain()` · `snow()`. Özel: `puffs(n, (i,t)=>({p,s,q,r}), {color, geo, ink})`. Işık hâlesi: `glow(renk, boy)`.

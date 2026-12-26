@@ -17,6 +17,7 @@ Kalın mor-siyah konturlu, guaj boyalı gibi hafif lekeli, oyuncak oranlı 3B ç
 | İç çizgi | Yalnızca biçim değişiminde: kol gövdeye binerken, yaka, etek ucu | gözlem |
 | Gölgeleme | Tek yumuşak basamak, sınırı boya lekesiyle hafif bozuk; gölge rengi serin menekşe | ölçüm |
 | Boya dokusu | Nesneye kilitli geniş leke + kuru fırça izi, %4-7 parlaklık farkı; yapraklarda belirgin fırça vuruşu | ölçüm |
+| Malzeme dokusu (motorun eklediği) | Kaynak videolardan daha ayrıntılı: örgü, kot, ahşap, tuğla, taş kendi desenini taşır. Kaynağa birebir yakın düz görünüm için `export const detail = 0` | tercih |
 | Yer gölgesi | Uzun, açılı, hafif basamaklı; set parçaları bile gölge düşürür | gözlem |
 | Bitiş | Köşe karartması %40-55, doygunluk ×1,06-1,15, çok hafif kumlanma | ölçüm |
 | Alan derinliği | Yok. Her şey nettir; ayrımı hareket bulanıklığı ve kontur yapar | gözlem |

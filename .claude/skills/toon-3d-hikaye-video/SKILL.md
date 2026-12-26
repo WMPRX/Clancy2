@@ -43,7 +43,7 @@ Bir karakter eline bir şey alıyorsa ayrıca `node scripts/tutus.mjs P` çalı�
 
 **7. Taslak.** `node scripts/mix.mjs P` → `node scripts/render.mjs P --draft --h 360` (arka planda). 4 fps kontak sayfasıyla hareketi denetle, düzelt.
 
-**8. Final.** `node scripts/render.mjs P` arka planda (ekran kartı varsa başına `GPU=1`). Kartsız 4 çekirdekte 1080p60 ölçümü: 25 sn'lik örnek film `--workers 3 --nmax 12` ile 36 dk, yani bir dakikalık film ~1,5 saat. Kullanıcıya önceden söyle; `--fps 30` süreyi yarıya indirir. Render önce tutuş kontrolünü çalıştırır, hata varsa başlamaz. Teslimden sonra birkaç sahne değişirse `--only sahne1,sahne2` yalnız onları çizer. Sonra `node scripts/qa.mjs P`.
+**8. Final.** `node scripts/render.mjs P` arka planda (ekran kartı varsa başına `GPU=1`). Kartsız 4 çekirdekte 1080p60 ölçümü: 25 sn'lik örnek film yarım saat dolayında, yani bir dakikalık film 1-1,5 saat (her çekirdeğe bir işçi kendiliğinden açılır). Kullanıcıya önceden söyle; `--fps 30` süreyi yarıya indirir. Render önce tutuş kontrolünü çalıştırır, hata varsa başlamaz. Teslimden sonra birkaç sahne değişirse `--only sahne1,sahne2` yalnız onları çizer. Sonra `node scripts/qa.mjs P`.
 
 **9. Teslim.** `video.mp4`, kapak karesi, başlık ve açıklama önerisi. Seriyse `seri.md` yaz: karakter ayarları (`cast`), `voice_id`, sayaç kuralı, kullanılan espriler.
 
@@ -71,5 +71,6 @@ Kesme 26-37/dk · çekim ortancası 1,5-2,1 sn · 60 fps, 260° örtücü · kon
 | "Komik değil" | Kahramanın tepkisini azalt, sayıyı kesinleştir, vuruş öncesi boşluğu artır |
 | "Tarz tutmuyor" | `stil-analizi.md` §10 listesiyle 6 kareyi karşılaştır |
 | "Ses yapay" | Sesi değiştir; ünlem ve sıfatları sil; `speed` 0,95-1,05 |
+| "Doku zayıf / fazla düz" ya da "fazla pütürlü" | Nesneye `mat` ver, film geneli için `export const detail` (`motor-api.md` §7) |
 | "Eli / tutuşu garip" | `tutus.mjs` ile yakından bak; nesneye uygun tutuş türünü `userData.grip` ile ver (`motor-api.md` §6) |
 | "Efektler ucuz" | `foley.mjs` ile gerçek kayıt benzeri ses üret (kredi) |

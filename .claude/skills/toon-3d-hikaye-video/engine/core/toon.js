@@ -2,6 +2,7 @@
 // jittered sub-frame accumulation (motion blur + anti-aliasing) and the final grade.
 // Colours are display-referred (what you type is what you see): ColorManagement stays off.
 import * as THREE from 'three';
+import { MATS, SURF_HEAD, SURF_MAIN } from './surface.js';
 THREE.ColorManagement.enabled = false;
 
 export const NOISE = /* glsl */`
@@ -26,7 +27,7 @@ export const G = {
   uKey: { value: new THREE.Color('#ffffff') }, uShade: { value: new THREE.Color('#8f8fb8') },
   uAmbTop: { value: new THREE.Color('#ffffff') }, uAmbBot: { value: new THREE.Color('#d8d4e4') },
   uFog: { value: new THREE.Color('#e9e1d2') }, uFogRange: { value: new THREE.Vector2(60, 260) },
-  uPaint: { value: 1 }, uFbm: { value: fbmTexture() }, uShRot: { value: new THREE.Vector2(1, 0) },
+  uDetail: { value: 1 }, uPaint: { value: 1 }, uFbm: { value: fbmTexture() }, uShRot: { value: new THREE.Vector2(1, 0) },
   uLampPos: { value: Array.from({ length: 6 }, () => new THREE.Vector4(0, -999, 0, 1)) },
   uLamps: { value: 0 }, uLampCol: { value: Array.from({ length: 6 }, () => new THREE.Color(0, 0, 0)) },
 };
@@ -38,9 +39,9 @@ attribute vec3 color; attribute vec4 aLimb;            // aLimb: pivot.xyz-less 
 attribute vec4 aCrowd;                                   // per instance: phase, amp, speed, lean
 attribute vec3 aTint, aTint2;
 uniform float uTime, uPass, uHasColor, uCrowd;
-varying vec3 vCol, vN, vW, vO; varying vec2 vUv2; varying float vZ;
+varying vec3 vCol, vN, vW, vO, vNO; varying vec2 vUv2; varying float vZ;
 void main(){
-  vec3 objectNormal=normal, transformed=position; vUv2=uv; vO=position;
+  vec3 objectNormal=normal, transformed=position; vUv2=uv; vO=position; vNO=normal;
   vCol=mix(vec3(1.),color,uHasColor);
   #include <skinbase_vertex>
   #include <skinnormal_vertex>
@@ -68,7 +69,7 @@ void main(){
 const FRAG_HEAD = /* glsl */`
 precision highp float;
 layout(location=0) out vec4 o0; layout(location=1) out vec4 o1;
-varying vec3 vCol, vN, vW, vO; varying vec2 vUv2; varying float vZ;
+varying vec3 vCol, vN, vW, vO, vNO; varying vec2 vUv2; varying float vZ;
 uniform float uPass,uTime,uId,uInk,uTex,uPaint,uShadowTexel,uFlat,uGlow,uOpacity,uGloss,uRecv,uPaintScale,uSoft,uFogK;
 uniform vec3 uColor,uSun,uKey,uShade,uAmbTop,uAmbBot,uFog; uniform vec2 uFogRange,uRepeat;
 uniform sampler2D uShadowMap,uMap; uniform highp sampler3D uFbm; uniform vec2 uShRot; uniform mat4 uShadowMat; uniform vec4 uLampPos[6]; uniform vec3 uLampCol[6]; uniform int uLamps;
@@ -85,25 +86,27 @@ float shadow(vec3 w,vec3 n){
 `;
 const FRAG_MAIN = /* glsl */`
 void main(){
-  vec3 base=uColor*vCol; float a=uOpacity; float ink=uInk; float id=uId; float flat_=uFlat; vec3 N=normalize(vN)*(gl_FrontFacing?1.:-1.);
+  vec3 base=uColor*vCol; float a=uOpacity, mk=1.; float ink=uInk; float id=uId; float flat_=uFlat; vec3 N=normalize(vN)*(gl_FrontFacing?1.:-1.);
   if(uTex>.5){vec4 t=texture2D(uMap,vUv2*uRepeat); base*=t.rgb; a*=t.a;}
   /*SURFACE*/
   #ifdef CUT
   if(a<.02||(uPass>.5&&a<.5)) discard;
   #endif
   if(uPass>.5){ o0=vec4(gl_FragCoord.z,0.,0.,1.); o1=vec4(0.); return; }
+  /*DETAIL*/
   // gouache: broad blotches + dry-brush streaks, fixed to the object so nothing swims
   vec3 q=vO*uPaintScale; float blot=texture(uFbm,(q*1.6+id*3.7)/16.).r, streak=texture(uFbm,(q*vec3(2.2,9.,2.2)+id)/16.).r;
   float paint=((blot-.5)*.15+(streak-.5)*.045)*uPaint*(1.-flat_);
-  float nl=dot(N,uSun); float sh=mix(1.,shadow(vW,N),uRecv);
+  float nl=dot(Nb,uSun); float sh=mix(1.,shadow(vW,N),uRecv);
   float lit=smoothstep(-.10,.26,nl+(blot-.5)*.22)*sh;           // one soft step, edge broken up by the paint
   lit=mix(lit,1.,max(flat_,uSoft));
   vec3 amb=mix(uAmbBot,uAmbTop,N.y*.5+.5);
   vec3 c=base*mix(uShade,uKey,lit)*mix(amb,vec3(1.),flat_*.6);
   c*=1.+paint; c+=paint*.12*vec3(.5,.1,-.4);                     // warm in the light blotches, cool in the dark
+  float rel=mix((Nb.y-N.y)*.45,dot(Nb-N,uSun),lit); c*=1.+clamp(rel*1.15,-.42,.42)*(1.-flat_); c+=addc*mix(.45,1.,lit);   // relief stays readable in full light and in shade
   vec3 V=normalize(cameraPosition-vW);
   float rim=pow(1.-max(dot(N,V),0.),3.)*(1.-flat_); c+=rim*lit*.10*uKey;
-  if(uGloss>0.){vec3 H=normalize(V+uSun); c+=uGloss*smoothstep(.93,.97,max(dot(N,H),0.)+(streak-.5)*.05)*lit;}
+  if(glo>0.){vec3 hv=normalize(V+uSun); c+=glo*smoothstep(.93,.97,max(dot(Nb,hv),0.)+(streak-.5)*.05)*lit;}
   for(int i=0;i<uLamps;i++){vec3 d=uLampPos[i].xyz-vW; float r=uLampPos[i].w; float k=max(0.,1.-length(d)/r); k*=k; c+=base*uLampCol[i]*k*(.55+.45*max(dot(N,normalize(d)),0.));}
   c=mix(c,base,uGlow);
   float fog=smoothstep(uFogRange.x,uFogRange.y,vZ); c=mix(c,uFog,fog*.92*uFogK);
@@ -116,8 +119,9 @@ void main(){
 
 let nextId = 1;
 export function toon(o = {}) {
+  const mt = MATS[o.mat ?? 'none']; if (mt === undefined) throw new Error('malzeme yok: ' + o.mat);
   const u = {
-    ...G, uId: { value: o.id ?? (nextId = (nextId * 1 + 1) % 2000) + 1 }, uInk: { value: (o.ink ?? 2.6) },
+    ...G, uAxis: { value: o.axis ?? 0 }, uVar: { value: o.variant ?? 0 }, uWall: { value: new THREE.Color(o.wall ?? '#ffffff') }, uId: { value: o.id ?? (nextId = (nextId * 1 + 1) % 2000) + 1 }, uInk: { value: (o.ink ?? 2.6) },
     uColor: { value: new THREE.Color(o.color ?? '#ffffff') }, uHasColor: { value: o.vertexColors ? 1 : 0 },
     uMap: { value: o.map ?? null }, uTex: { value: o.map ? 1 : 0 }, uRepeat: { value: new THREE.Vector2(...(o.repeat ?? [1, 1])) },
     uFlat: { value: o.flat ?? 0 }, uGlow: { value: o.glow ?? 0 }, uOpacity: { value: o.opacity ?? 1 }, uGloss: { value: o.gloss ?? 0 },
@@ -126,8 +130,8 @@ export function toon(o = {}) {
   };
   const m = new THREE.ShaderMaterial({
     glslVersion: THREE.GLSL3, uniforms: u, vertexShader: VERT.replace(/attribute /g, 'in ').replace(/varying /g, 'out '),
-    fragmentShader: (FRAG_HEAD + (o.head ?? '') + FRAG_MAIN.replace('/*SURFACE*/', o.surface ?? '')).replace(/varying /g, 'in ').replace(/texture2D/g, 'texture'),
-    defines: { ...(o.transparent ? { TRANS: 1 } : {}), ...(o.transparent || o.cutout ? { CUT: 1 } : {}) }, side: o.side ?? THREE.FrontSide, transparent: !!o.transparent, depthWrite: o.depthWrite ?? true,
+    fragmentShader: (FRAG_HEAD + (mt ? SURF_HEAD.replace(/vWsafe/g, 'vW') : '') + (o.head ?? '') + FRAG_MAIN.replace('/*SURFACE*/', o.surface ?? '').replace('/*DETAIL*/', SURF_MAIN)).replace(/varying /g, 'in ').replace(/texture2D/g, 'texture'),
+    defines: { MAT: mt, ...(o.transparent ? { TRANS: 1 } : {}), ...(o.transparent || o.cutout ? { CUT: 1 } : {}) }, side: o.side ?? THREE.FrontSide, transparent: !!o.transparent, depthWrite: o.depthWrite ?? true,
     polygonOffset: !!o.offset, polygonOffsetFactor: o.offset ?? 0, polygonOffsetUnits: o.offset ?? 0,
   });
   m.userData.toon = true; m.userData.cast = o.cast !== false && !o.transparent; return m;
@@ -176,7 +180,7 @@ export const SOFT = { aniso: 8 }; // lowered automatically on software renderers
 export class ToonRenderer {
   constructor(canvas, w, h, { shadowSize = 2048 } = {}) {
     this.r = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
-    this.r.outputColorSpace = THREE.LinearSRGBColorSpace; this.r.setPixelRatio(1); this.r.setSize(w, h, false); this.r.autoClear = false; this.r.extensions.get('EXT_float_blend'); const di = this.r.getContext().getExtension('WEBGL_debug_renderer_info'); this.gpu = di ? this.r.getContext().getParameter(di.UNMASKED_RENDERER_WEBGL) : ''; if (/swiftshader|llvmpipe/i.test(this.gpu)) SOFT.aniso = 2;
+    this.r.outputColorSpace = THREE.LinearSRGBColorSpace; this.r.setPixelRatio(1); this.r.setSize(w, h, false); this.r.autoClear = false; this.r.extensions.get('EXT_float_blend'); const di = this.r.getContext().getExtension('WEBGL_debug_renderer_info'); this.gpu = di ? this.r.getContext().getParameter(di.UNMASKED_RENDERER_WEBGL) : ''; if (/swiftshader|llvmpipe/i.test(this.gpu)) SOFT.aniso = 4;
     this.w = w; this.h = h; const F = { type: THREE.HalfFloatType, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter };
     this.main = new THREE.WebGLRenderTarget(w, h, { ...F, count: 2 });
     this.main.textures[1].type = THREE.FloatType; this.main.textures[1].minFilter = this.main.textures[1].magFilter = THREE.NearestFilter;
