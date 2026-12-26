@@ -14,7 +14,7 @@
 - [ ] Yüz güneşte ve okunur; göz kapağı ifadesi belli
 - [ ] Alt %17 ve sol üst köşe boş
 - [ ] Önünde direk, tabela, yarım kol yok
-- [ ] Eldeki nesne ele oturuyor, dik duruyor
+- [ ] `tutus.mjs` hatasız ve `build/tutus.jpg`'ye bakıldı: parmaklar nesneyi sarıyor, nesne elin önünde ya da üstünde yüzmüyor, elde dönmüyor
 - [ ] Peş peşe iki sahne aynı ölçekte değil
 - [ ] Ayaklar yere basıyor, nesne zemine gömülmüyor
 - [ ] Yazılar doğru yönde ve Türkçe karakterler tam

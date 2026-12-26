@@ -71,13 +71,13 @@ Aşağıdakiler `film.js` sahnesinin `return t => {...}` bölümüne girer; `h` 
 **A. Kayıtsız yudum (3 sn)**
 ```js
 const s = x.seg(D-.95, D-.70) * (1 - x.seg(D-.18, D));
-h.pose('mug', t); h.arm('R', [-.13+.075*s, .90+.165*s, .27+.045*s], [-.8-.2*s, -.6+.2*s, -.2]); h.hand('R','grip',.1); h._props(); h.blend('deadpan','sip',s);
+h.pose('mug', t); h.headTo(0, -.12*s, 0); h.sip(s); h.blend('deadpan','sip',s);   // kurulumda: h.hold(x.props.tea(), 'R')
 x.view({ at:P, az:.10, el:.02, d:3, fov:34 }, { at:P, az:.02, d:1.95, fov:34 }, x.u, 'inOut');
 ```
 **B. Ölçek açılımı (2-3 sn):** kahramanın sırtından başla, `inOut` ile 4 m'den 27 m'ye çık, `el` .1→.6. `x.crowdGrid({nx:16, nz:125})`.
 **C. Düşen nesne (1,8 sn):** kamera yerde, `fov:60`, yukarı bakar; nesne `u*u` ile hızlanır, `roll` .16→-.05. Kahraman altta küçük ve habersizdir.
 **D. Kıl payı (3,5 sn):** üç çekim: kahraman yürür → yerdeki küçük nesne ek planı (sözcüğe kilitli) → yandan geniş: eğilir, dev nesne tam arkasına düşer, `hold` + sarsıntı, 1 sn bekleme.
-**E. Omuz üstü telefon (1 sn):** `az:2.2, el:.52, d:.7`, ekran yazısı en çok üç satır.
+**E. Elindeki telefon (1 sn):** `x.view(x.insert(h, tel, {d:.74, side:.22}), x.insert(h, tel, {d:.52, side:.1}), u)`; ekran yazısı en çok üç satır.
 **F. Ters açı felaket (3,5 sn):** ön plan mutlu yüz 0,5 sn → sert kesme → arkadan çok geniş, felaketin tamamı → tek cümle → 0,7 sn sessizlik.
 **G. Uzman tanıtımı (2,5 sn):** alçak açı, `arms` pozu, yavaş yörünge; son 0,5 sn'de geniş plana kesip boşa düştüğünü göster.
 **H. Kalabalık geçer (2,3 sn):** kahraman sabit ve ortada; koşucular `z` hızıyla iki yandan geçer, `st.motion=40`.

@@ -24,7 +24,7 @@ let pot; export async function preload() { pot = await kit.glb('/@film/caydanlik
 // sahnede:
 const p = pot.clone(); x.add(x.put(p, .35, .77, .05, .3, 1.15));
 ```
-`kit.glb` malzemeyi atar, düz rengi / köşe rengini / dokuyu çizgi film malzemesine çevirir; kontur ve gölge kendiliğinden gelir. PBR parlaklık, normal haritası ve ışıklar **bilerek** yok sayılır; tek stil böyle korunur.
+`kit.glb` malzemeyi atar, düz rengi / köşe rengini / dokuyu çizgi film malzemesine çevirir; kontur ve gölge kendiliğinden gelir. Karakter modeli tutacaksa `h.hold(p, 'R')` yeter; kulbundan ya da belli bir yerinden tutulacaksa `p.userData.grip` ver (`motor-api.md` §6). Tutulacak kulbu modellerken kulp ile gövde arasında en az 5 cm boşluk bırak, yoksa parmaklar gövdeye girer ve `tutus.mjs` reddeder. PBR parlaklık, normal haritası ve ışıklar **bilerek** yok sayılır; tek stil böyle korunur.
 
 ## 4. Sınırlar
 - İskelet ve animasyon aktarılmaz. Hareketi `film.js` içinde konum, dönüş, ölçek olarak ver; parça parça oynayacaksa ayrı GLB üret.

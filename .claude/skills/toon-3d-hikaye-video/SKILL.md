@@ -37,11 +37,13 @@ Komutları skill klasöründen çalıştır; `P` proje klasörüdür (skill klas
 
 **5. Zaman çizelgesi.** `node scripts/timeline.mjs P`. Ses ya da metin her değiştiğinde yinele. Uyarıları düzelt.
 
-**6. Sahneler.** `film.js`'yi yaz; olayları saniyeye değil sözcüğe bağla (`x.word('piyano')`), böylece ses değişince görüntü kaymaz. Her 2-3 sahnede bir `node scripts/still.mjs P --scenes --h 360` çalıştır ve **görüntüye gerçekten bak**. Hatalar kodda değil karede görünür: gölgede kalan yüz, kadraja giren direk, ele oturmayan nesne.
+**6. Sahneler.** `film.js`'yi yaz; olayları saniyeye değil sözcüğe bağla (`x.word('piyano')`), böylece ses değişince görüntü kaymaz. Her 2-3 sahnede bir `node scripts/still.mjs P --scenes --h 360` çalıştır ve **görüntüye gerçekten bak**. Hatalar kodda değil karede görünür: gölgede kalan yüz, kadraja giren direk, zemine gömülen ayak.
+
+Bir karakter eline bir şey alıyorsa ayrıca `node scripts/tutus.mjs P` çalıştır ve `build/tutus.jpg` içindeki yakın planlara bak. Kadraj genişken gözden kaçan bozuk tutuş, seyircinin ilk fark ettiği hatadır.
 
 **7. Taslak.** `node scripts/mix.mjs P` → `node scripts/render.mjs P --draft --h 360` (arka planda). 4 fps kontak sayfasıyla hareketi denetle, düzelt.
 
-**8. Final.** `node scripts/render.mjs P` arka planda (ekran kartı varsa başına `GPU=1`). Kartsız 4 çekirdekte 1080p60 ölçümü: 25 sn'lik örnek film `--workers 3 --nmax 12` ile 36 dk, yani bir dakikalık film ~1,5 saat. Kullanıcıya önceden söyle; `--fps 30` süreyi yarıya indirir. Sonra `node scripts/qa.mjs P`.
+**8. Final.** `node scripts/render.mjs P` arka planda (ekran kartı varsa başına `GPU=1`). Kartsız 4 çekirdekte 1080p60 ölçümü: 25 sn'lik örnek film `--workers 3 --nmax 12` ile 36 dk, yani bir dakikalık film ~1,5 saat. Kullanıcıya önceden söyle; `--fps 30` süreyi yarıya indirir. Render önce tutuş kontrolünü çalıştırır, hata varsa başlamaz. Teslimden sonra birkaç sahne değişirse `--only sahne1,sahne2` yalnız onları çizer. Sonra `node scripts/qa.mjs P`.
 
 **9. Teslim.** `video.mp4`, kapak karesi, başlık ve açıklama önerisi. Seriyse `seri.md` yaz: karakter ayarları (`cast`), `voice_id`, sayaç kuralı, kullanılan espriler.
 
@@ -51,6 +53,7 @@ Komutları skill klasöründen çalıştır; `P` proje klasörüdür (skill klas
 - **Espriden sonra bekle.** 0,5-1,5 sn boşluk olmadan vuruş duyulmaz. En sık yapılan hata budur.
 - **Müzik espride susar, sonra hiçbir şey olmamış gibi döner.**
 - **Yazı katmanı bulanmaz, 3B katman bulanır.** Motor bunu kendiliğinden yapar; yazıyı 3B sahneye koyma (tabela dışında).
+- **Eldeki nesneyi el tutar, sen yerleştirmezsin.** `h.hold(nesne, 'R')` nesnenin yüzeyini ölçer, parmakları ona göre büker, el ile nesneyi tek parça yapar. Yer değiştirmek için `h.bring('R', [x,y,z])`, içmek için `h.sip(k)`, küçük bir şey göstermek için `pose('show')` kullan. Tutulan nesneye `position`/`rotation` yazma, onu elde döndürme, elin yanına `x.put` ile koyma: nesne elin önünde ya da üstünde yüzer. Ayrıntı `motor-api.md` §6.
 - **Belirlenimci kal.** `Math.random` ve kareden kareye biriken durum, bulanıklık ve parçalı render'ı bozar.
 - **Özgün malzeme.** Örnek videolardaki karakteri, kanal adını, tişört simgesini, kupayı ve cümleleri kullanma. Kopyalanan şey üsluptur: ritim, ışık, kontur, kurgu, mizah kalıbı. Kullanıcı başkasına ait bir karakteri birebir isterse aynı tipte özgün bir karakter tasarla ve nedenini tek cümleyle söyle.
 - **Araç iddiasını olduğundan kesin sunma.** Kaynakların hangi programla yapıldığı kanıtlanamadı; `arac-tespiti.md` olasılık verir.
@@ -68,4 +71,5 @@ Kesme 26-37/dk · çekim ortancası 1,5-2,1 sn · 60 fps, 260° örtücü · kon
 | "Komik değil" | Kahramanın tepkisini azalt, sayıyı kesinleştir, vuruş öncesi boşluğu artır |
 | "Tarz tutmuyor" | `stil-analizi.md` §10 listesiyle 6 kareyi karşılaştır |
 | "Ses yapay" | Sesi değiştir; ünlem ve sıfatları sil; `speed` 0,95-1,05 |
+| "Eli / tutuşu garip" | `tutus.mjs` ile yakından bak; nesneye uygun tutuş türünü `userData.grip` ile ver (`motor-api.md` §6) |
 | "Efektler ucuz" | `foley.mjs` ile gerçek kayıt benzeri ses üret (kredi) |

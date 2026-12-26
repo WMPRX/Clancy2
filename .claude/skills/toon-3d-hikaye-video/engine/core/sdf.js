@@ -3,6 +3,7 @@
 import * as THREE from 'three';
 const smin = (a, b, k) => { if (k <= 0) return Math.min(a, b); const h = Math.max(k - Math.abs(a - b), 0) / k; return Math.min(a, b) - h * h * k * .25; };
 const V = THREE.Vector3;
+export { dist as sdfDist };
 function dist(p, x, y, z) {
   if (p.t === 'cap') { // capsule with two radii, optionally flattened in z
     const fz = p.fz ?? 1, bx = p.b[0] - p.a[0], by = p.b[1] - p.a[1], bz = (p.b[2] - p.a[2]) / fz, px = x - p.a[0], py = y - p.a[1], pz = (z - p.a[2]) / fz;
