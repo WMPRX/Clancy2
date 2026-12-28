@@ -1,5 +1,5 @@
 // texture gain between two renders of the same film: node doku.mjs eski.mp4 yeni.mp4 [--n 24] [--hedef 1.8]
-// Fine contrast is read only INSIDE surfaces: ink lines, captions and strong edges (in either film) are masked out, so contours cannot inflate the number.
+// Fine contrast is read only INSIDE surfaces: ink lines, the counter and strong edges (in either film) are masked out, so contours cannot inflate the number.
 import { execFileSync } from 'node:child_process'; import { arg } from './lib.mjs';
 const [A, B] = process.argv.slice(2, 4), n = +arg('n', 24), W = 1920, H = 1080, dur = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', A]);
 const grab = (f, t) => execFileSync('ffmpeg', ['-v', 'error', '-ss', t.toFixed(3), '-i', f, '-frames:v', '1', '-vf', `scale=${W}:${H},format=gray`, '-f', 'rawvideo', '-'], { maxBuffer: 1e8 });

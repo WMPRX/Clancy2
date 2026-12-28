@@ -23,13 +23,15 @@ Kalın mor-siyah konturlu, guaj boyalı gibi hafif lekeli, oyuncak oranlı 3B ç
 | Alan derinliği | Yok. Her şey nettir; ayrımı hareket bulanıklığı ve kontur yapar | gözlem |
 
 ## 3. Karakter tasarımı
-- Oran: kafa boyun ~1/3'ü, gövde kısa fasulye, bacaklar kısa, eller yuvarlak. Bütün dünya aynı iskeleti paylaşır; çeşitlilik saç silueti, burun, bıyık-sakal, ten ve kıyafetle gelir.
+- Oran: kafa boyun ~1/3'ü, gövde kısa fasulye, bacaklar kısa, eller yuvarlak. Kahraman istenirse `legs`, `headSize` gibi oran ayarlarıyla kalabalıktan bir baş uzun olur. Dünyanın kalanı aynı iskeleti paylaşır; çeşitlilik saç silueti, burun, bıyık-sakal, ten ve kıyafetle gelir.
 - Göz: yan yana büyük beyaz daireler, küçük siyah gözbebeği. **Göz kapağı en önemli oyuncudur.** Kapalı gözde bile altta ince koyu bir çizgi kalır.
-- Kahraman: göz kapağı yarı kapalı, kaşlardan biri biraz yukarıda, küçük kaymış gülümseme. Elinde hep aynı sıcak içecek vardır. Göğsünde küçük bir simge bulunur.
+- Kahraman: göz kapağı yarı kapalı, kaşlardan biri biraz yukarıda, küçük kaymış gülümseme. Kaynakta elinde hep aynı sıcak içecek vardır; bizim kahramanın elleri boştur, imzası burnuna inen güneş gözlüğünü tek parmakla düzeltmesidir.
 - Karşıtlar: büyük burun, kalın kaş, geniş gövde ya da kask-üniforma. Yakın planda gözleri tam açılır.
 - Uzak kalabalık: iki toplu iğne göz, sade gövde, 4-9 kıyafet rengi, 4-5 ten; hepsi aynı döngünün farklı fazında.
 
-**Özgünlük:** Kaynak kanalın karakterini, adını, tişört simgesini, kupasını ve repliklerini kullanma. Aynı *tip* (uykulu, tepkisiz, eşyasına düşkün) için kendi siluetini, saçını, kıyafetini ve nesneni tasarla. Örnek film bunun için hırkalı, kıvırcık saçlı, ince belli çay bardağı taşıyan bir karakter kullanır.
+**Özgünlük:** Kaynak kanalın karakterini, adını, tişört simgesini, kupasını ve repliklerini kullanma. Aynı *tip* (uykulu, tepkisiz, eşyasına düşkün) için kendi siluetini, saçını, kıyafetini ve nesneni tasarla. Örnek film bunun için uzun boylu, deri ceketli, havaya taranmış saçlı, elleri cebinde bir karakter kullanır; imza eşyası güneş gözlüğüdür.
+
+**Küresel okunurluk:** Mizah durumdan gelsin, yerel bilgiden değil. Para birimi, marka, yemek, semt ve ünlü adı kullanma; madeni para, piyano, telefon, taksi gibi her ülkede tanınan nesneler seç. Tabelada kısa uluslararası sözcükler yeter. Kullanıcı açıkça yerel hikâye isterse bu kural kalkar.
 
 ## 4. Dünya ve setler
 Az parça, okunaklı siluet, tek kaçış noktalı güçlü perspektif. Ayrıntı yüze ve öne harcanır.
@@ -57,14 +59,10 @@ Sahne içi yazılar espri taşır: abartılı uyarı tabelası, kamyonda marka g
 
 Kahraman sette olmayan bir renkte olmalı; en küçük ölçekte bile bulunabilsin.
 
-## 6. Yazı (altyazı kartları)
-- Yazı tipi Anton (OFL lisanslı, `assets/fonts/`). Tek satır, tamamı büyük harf, **kart başına 1-2 sözcük**, 12 karakteri geçmesin.
-- Ortada; boy ~98-104 px, büyük harf yüksekliği ~76 px, alt boşluk 72-76 px (1080p). **[ölçüm]**
-- Dolgu `#FFFDF8`, kontur `#1B1728` 6-8 px, 3 px aşağı gölge. Zemin kutusu yok.
-- Kart ömrü 0,30-0,70 sn; cümlenin son sözcüğü 0,7-1,0 sn kalabilir. Noktalama kartı böler. Espri boşluğunda kart yoktur.
-- Giriş: ~0,1 sn'lik küçük sıçrama. Kayma, karaoke, daktilo efekti yok.
-- Renk = anlam: **sarı** sayı, ödül, dikkat · **mercan kırmızı** tehlike · **yeşil** şans, iyi haber · **mor** saat, tarih, ilişki. Cümle başına en çok bir renkli kart.
-- Hareket bulanıklığı yazıya asla girmez; motor bunu ayrı katmanda çizer.
+## 6. Yazı
+- **Altyazı yok.** Anlatım yalnızca seste. Kaynak videolar sözü ekrana yazıyordu; bu skill bilerek yazmaz, böylece görüntü tek bir dile bağlı kalmaz.
+- Ekranda yalnızca sayaç (§7) ve sahne içi tabela (§4) yazı taşır. Yazı tipi Anton (OFL lisanslı, `assets/fonts/`).
+- Söz görüntüyü taşımıyorsa yazı ekleme, çekimi değiştir: önemli sayı sayaçta, önemli nesne yakın planda görünsün.
 
 ## 7. Sayaç (HUD)
 Sol üst (x 64, y 56). Zemin `#1B192A`, 6-7 px sıcak beyaz çerçeve, köşe 22-25 px, 8-10 px sert alt gölge. Küçük beyaz etiket + büyük sarı/yeşil değer + isteğe bağlı birim. İlk 5-10 saniyede girer ve filmin **oyun kuralını** söyler: saat, kalan düşman, gün sayısı. Değer yalnızca olay olduğunda değişir, değişirken 0,35 sn zıplar. Sayaç ikinci anlatıcıdır; anlatıcının söylemediği sonucu o söyler.
@@ -92,6 +90,6 @@ Yeni filmden 6 kare al ve sor:
 2. Göz kapağı ifadesi okunuyor mu?
 3. Kontur mor-siyah ve ekranda sabit mi?
 4. En az bir karede güneşli zemin üstünde uzun gölge var mı?
-5. Altyazı 1-2 sözcük, altta, bulanıksız mı?
+5. Sayaç okunuyor, başka ekran yazısı yok, değil mi?
 6. Ön, orta ve arka plan üç ayrı değerde mi?
 7. Kare durdurulduğunda bile espri anlaşılıyor mu?

@@ -15,7 +15,6 @@ Zamanı `script.json` ve gerçek ses belirler; `film.js` yalnızca "t anında ne
 { "title": "...", "lang": "tr", "fps": 60, "size": [1920, 1080],        // Shorts: [1080, 1920]
   "voice":  { "voice_id": "...", "model_id": "eleven_v4", "speed": 1.04, "settings": {} },
   "voices": { "mudur": { "voice_id": "..." } },
-  "colors": { "yellow": ["iki","bin","lira*"], "red": ["bomba*"], "green": ["şans*"], "purple": ["gece"] },   // * = ön ek; anlam rengi
   "scenes": [ {
     "id": "acilis",            // film.js içindeki sahne adı (başka ad için "use")
     "look": "morning",         // ışık-gök ayarı
@@ -25,8 +24,7 @@ Zamanı `script.json` ve gerçek ses belirler; `film.js` yalnızca "t anında ne
     "lead": 0.12, "gap": 0.38, "min": 1.5, "dur": 4,   // görüntü sözden önce; söz sonrası boşluk; en az süre; sabit süre (sözsüz sahne)
     "hud":   { "at": 0.05, "label": "PAZARTESİ", "value": "8:52", "unit": "", "color": "yellow" },   // yalnızca değişen alanları yaz; {"off":true} gizler
     "music": "ana",            // ya da { "at": -1.2, "to": "sus" }
-    "sfx":   [ { "n": "boom", "w": "kıyamet", "at": 0.02, "v": 0.9, "pan": 0, "d": 3 } ],
-    "caption": false           // bu sahnede altyazı yok
+    "sfx":   [ { "n": "boom", "w": "kıyamet", "at": 0.02, "v": 0.9, "pan": 0, "d": 3 } ]
   } ] }
 ```
 `at`: sahne içi saniye; **eksi değer sondan sayar**. `w` verilirse o sözcüğün söylendiği ana göre.
@@ -34,17 +32,17 @@ Zamanı `script.json` ve gerçek ses belirler; `film.js` yalnızca "t anında ne
 ## 3. `film.js`
 ```js
 export const look = 'morning';
-export const cast = { kahraman: { hairStyle: 'mop', top: '#6d8a66', topType: 'cardigan' } };
+export const cast = { kahraman: { hairStyle: 'quiff', top: '#33303f', topType: 'biker', legs: .30, shades: true } };   // tam ayar: examples/sakin-adam/film.js
 export async function preload() {}                       // isteğe bağlı: GLB yükleme
 export const scenes = {
   acilis(x) {                                            // bir kez: kur
     const s = x.add(x.street({ seed: 4 })), h = x.cast('kahraman');
     return t => {                                        // her alt karede: konumla
-      s.userData.update(t); h.at(-1.3, 0, 0, .1).pose('mug', t).face('deadpan'); x.blinks(h);
-      x.view({ at: [-1.3, 1.2, 0], d: 3, fov: 34 }, { at: [-1.3, 1.3, 0], d: 2, fov: 34 }, x.u, 'inOut');
+      s.userData.update(t); h.at(-1.3, 0, 0, .1).pose('pockets', t).face('deadpan'); h.shades(1); x.blinks(h);
+      x.view({ at: [-1.3, 1.45, 0], d: 3.3, fov: 34 }, { at: [-1.3, 1.6, 0], d: 2.1, fov: 34 }, x.u, 'inOut');
     };
   } };
-export function overlay(ctx2d, W, H, x, T) {}            // isteğe bağlı: bulanmayan 2B katman (şema, yazı kutusu)
+export function overlay(ctx2d, W, H, x, T) {}            // isteğe bağlı: bulanmayan 2B katman (şema, ölçü çizgisi)
 ```
 `examples/sakin-adam/film.js` 10 sahnelik çalışan örnektir; yeni filme ondan başla.
 
@@ -52,7 +50,7 @@ export function overlay(ctx2d, W, H, x, T) {}            // isteğe bağlı: bul
 | Alan | Anlam |
 |---|---|
 | `x.t`, `x.u`, `x.d` | sahne saniyesi, 0-1 ilerleme, süre |
-| `x.word('lira', n=0)` | sözcüğün sahne içi başlangıcı (küçük harfli ön ek araması) |
+| `x.word('para', n=0)` | sözcüğün sahne içi başlangıcı (küçük harfli ön ek araması) |
 | `x.seg(a, b, eğri)` | a→b arasında 0-1. Eğriler: `lin in out inOut soft expo whip back bounce` |
 | `x.pulse(a, süre)` | tek tepe 0→1→0 |
 | `x.cut([[0, (u,t,d)=>…], [1.2, …]])` | sahne içi çekim listesi; bulanıklık kesmeyi aşmaz |
@@ -70,25 +68,30 @@ export function overlay(ctx2d, W, H, x, T) {}            // isteğe bağlı: bul
 `x.view(A, B, u, eğri)`; A/B ya **yörünge** `{at, az, el, d, fov, roll}` ya **serbest** `{p, l, fov, roll}`. `az:0` kamera +Z'de, kahramanın yüzüne bakar; `az:Math.PI` arkasında. Açılar radyan. Tek argüman sabit plandır.
 
 ## 6. Karakter
-`x.cast('ad', {ek ayar})`. Ölçü ~1,72 m, +Z'ye bakar, +X karakterin **soludur**.
+`x.cast('ad', {ek ayar})`. Standart gövde ~1,72 m, örnek filmin kahramanı ~2,05 m; +Z'ye bakar, +X karakterin **soludur**.
 | Ayar | Değerler |
 |---|---|
-| `hairStyle` | mop spiky short flat bun long curly side |
-| `topType` | cardigan hoodie jacket shirt uniform vest tee |
+| `hairStyle` | quiff mop spiky short flat bun long curly side (`quiff`: yanları kısa, üstü havaya taranmış; `fade` yan rengi) |
+| `topType` | biker cardigan hoodie jacket shirt uniform vest tee (`biker`: önü açık deri ceket, fermuar ve cep çizili) |
 | `nose` | line ball big · `beard`: mustache full goatee (`beardC`) · `hat`: `{type:'cap'\|'beanie'\|'hard', color}` |
-| renk | skin hair top shirt pants shoes sole iris sclera blush lid tie stripe belt vest scarf emblem |
+| renk | skin hair top shirt pants shoes sole iris sclera blush lid tie stripe belt vest scarf emblem chain |
+| boy ve oran | `legs` bacağa eklenen metre (.30 uzun), `torso` gövdeye (.06), `neck`, `shoulders` (.02), `arms` çarpan (1.15), `slim` bel ve bacak inceliği (.84), `headSize` (.88). Hepsi 0/1 iken standart gövde |
+| aksesuar | `shades:true` güneş gözlüğü, `boots:true` topuklu bot |
 | biçim | bulk (.85-1.3) belly (0-1) scale headScale eyeR eyeGap glasses `res` (ağ yoğunluğu: baş rol 1, yardımcı .6) |
 
 | Yöntem | Kullanım |
 |---|---|
 | `at(x,y,z,ry)` | konum ve yön |
-| `pose(ad, t, o)` | stand mug sip walk run shamble march sit lie shock cheer point arms salute phone show reach. `o`: `ph` faz, `freq`, `stride`, `amp`, `mug:true`, `seat`, `side`, `dir` |
+| `pose(ad, t, o)` | stand pockets mug sip walk run shamble march sit lie shock cheer point arms salute phone show reach. `o`: `ph` faz, `freq`, `stride`, `amp`, `mug:true`, `pockets:true` (yürürken eller cepte), `seat`, `side`, `dir` |
 | `face(ad)`, `blend(a, b, k)` | deadpan smug asleep sip happy shock fear angry shout worry suspicious blank |
 | `gaze(x,y)`, `blink(a)`, `talk(a)` | -1..1 bakış; 0-1 kapak, ağız |
 | `arm('R', [x,y,z], dirsekYönü)`, `leg`, `spine(eğ, dön, yan)`, `headTo(yaw, pitch, roll)` | pozun üstüne ince ayar; hedef karakter uzayında |
 | `hand('L', 'relax'\|'grip'\|'open'\|'fist'\|'point', roll)` | el biçimi |
 | `hold(nesne, 'R')`, `drop(nesne)` | eline al, bırak. Kurulumda bir kez çağrılır |
 | `bring('R', [x,y,z], dirsekYönü)` | tutulan **nesneyi** o noktaya götürür; kolu ve bileği kendisi çözer |
+| `shades(k)` | gözlük: 0 gözde, 1 burna inmiş (gözler üstünden bakar), `null` çıkarılmış |
+| `fixShades(k, kayma, 'R')` | k 0→1: parmağı gözlüğün köprüsüne götürür; `kayma` = `shades` konumu. İmza hareket budur |
+| `touch('R', [x,y,z], k)` | işaret parmağının ucunu bir noktaya değdirir (düğme, ekran, burun) |
 | `sip(k, 'R')` | k 0→1: bardağı dudağa götürür ve eğer. `pose` ve `headTo`'dan sonra çağır |
 
 ### Nesne tutma
@@ -102,28 +105,31 @@ export function overlay(ctx2d, W, H, x, T) {}            // isteğe bağlı: bul
 | `two` | koli, top, tepsi, büyük her şey | iki yandan iki el, tepside parmaklar altta; motor göbeğe değmeyecek yere koyar, başka yer için `hold(kutu, 'R', {at:[0,.85,.40]})` |
 
 Otomatik seçim yanlışsa ya da nesne belli bir yerinden tutulacaksa nesneye yaz (ölçeksiz, nesnenin kendi uzayında):
-`obj.userData.grip = { type:'wrap', at:[0,-.2,0], r:.012, axis:'x', spin:.4 }`. `at` tutulan nokta, `r` sapın yarıçapı, `axis:'x'` ya da `'z'` yatay sap (çanta gibi elden sarkar), `spin` kulp yönü (kulptan tutulan testi, çaydanlık kendiliğinden öne döner). Elde görünmemesi gereken parçaya (çay tabağı) `userData.tableOnly = true`, ölçüme girmemesi gerekene `userData.noGrip = true` ver.
+`obj.userData.grip = { type:'wrap', at:[0,-.2,0], r:.012, axis:'x', spin:.4 }`. `at` tutulan nokta, `r` sapın yarıçapı, `axis:'x'` ya da `'z'` yatay sap (çanta gibi elden sarkar), `spin` kulp yönü (kulptan tutulan testi, sulama kabı kendiliğinden öne döner). Elde görünmemesi gereken parçaya (bardak altlığı) `userData.tableOnly = true`, ölçüme girmemesi gerekene `userData.noGrip = true` ver.
 
 ```js
-const cay = x.props.tea(), para = x.props.coin(); h.hold(cay, 'R'); h.hold(para, 'L');
+const kahve = x.props.coffee(), para = x.props.coin(); h.hold(kahve, 'R'); h.hold(para, 'L');
 return t => { h.at(0,0,0).pose('mug', t); h.sip(x.pulse(1.2, 1.1)); h.bring('L', [.33, 1.27, .25]); };
 ```
 - `pose('mug' | 'sip' | 'phone' | 'show')` tutulan nesneyi kendisi yerleştirir; bardak tutan kol sarkarsa motor onu göğse kaldırır. Elinde nesne yokken bu pozları verme, el boşluğu kavrar.
 - `arm()` ile kolu elle oynattıysan ardından `h._props()` çağır; `bring` bunu kendisi yapar.
+- **Karakter uzayının sıfırı ayak değil, omuza göre sabittir.** Uzun karakterde beden `h.J.drop` kadar yukarı kalkar; bardak, para, telefon gibi göğüs-yüz hedefleri her boyda aynı sayıyla çalışır. Yere ya da masaya göre hedef verirken bu payı çıkar: masa üstü `[.2, .86 - h.J.drop, .42]`. `leg()` ve `at()` her zaman zemine göredir. Kamera yüksekliğini de payla birlikte ver (yüz: standart gövdede ~1,3 m, örnek kahramanda ~1,6 m).
 - Karakter uzayında rahat yerler: bardak `[-.12,.945,.32]`, yüzün yanında para `[.33,1.27,.25]`, telefon `[.05,1.0,.40]`.
 - Elindekini gösteren plan: `x.view(x.insert(h, telefon, {d:.6, side:.15}))`. Kamera nesnenin tam karşısına geçer, karakterin başı o planda gizlenir.
 
-`node scripts/tutus.mjs P` filmdeki her tutuşu ~0,12 sn arayla ölçer ve yakın plan kontak sayfası çıkarır. Hata sınırları: parmak yüzeyden 4 mm'den uzak, el nesneye 10 mm'den çok giriyor, bilek 70°'den çok bükük, kol yetişmiyor, nesne kol yenine/gövdeye/kafaya 9 mm'den çok giriyor, sahne kodu nesneyi elden bağımsız oynatıyor, poz bardak tutuyor ama el boş. Sayılar geçse de `build/tutus.jpg`'ye bak: ölçüm temasın varlığını bilir, inandırıcılığını bilmez. İyi tutuşun neye benzediği `references/tutus-ornek.jpg` içinde (bardak, yudum, kupa, para, telefon, şemsiye, çanta, pankart, kart, çekiç, koli).
+`node scripts/tutus.mjs P` filmdeki her tutuşu ~0,12 sn arayla ölçer ve yakın plan kontak sayfası çıkarır. Hata sınırları: parmak yüzeyden 4 mm'den uzak, el nesneye 10 mm'den çok giriyor, bilek 70°'den çok bükük, kol yetişmiyor, nesne kol yenine/gövdeye/kafaya 9 mm'den çok giriyor, sahne kodu nesneyi elden bağımsız oynatıyor, poz bardak tutuyor ama el boş. Sayılar geçse de `build/tutus.jpg`'ye bak: ölçüm temasın varlığını bilir, inandırıcılığını bilmez. İyi tutuşun neye benzediği `references/tutus-ornek.jpg` içinde (karton bardak, yudum, kupa, para, telefon, şemsiye, çanta, pankart, kart, çekiç, koli, oyuncak).
 
 ## 7. Set ve nesneler
 Hepsi doğrudan `x` üstünde.
 - **Dış:** `street({len, seed, night, cars, jam, traffic, trees, lampsLeft, clear:[z1,z2], crosswalk, bikeLane, sunny, names})` → `userData.update(t)`. Kaldırım x<0, bisiklet yolu 0-1,8, yol 1,8-12,3; sokak -Z'ye uzanır. `building({w,h,d,style:'flat'|'glass',name})`, `house()`, `hedge(w,h,d)`, `busStop({text})`, `tree(n)`, `pine(n)`, `bush(n)`, `bench()`, `lampPost({on})`, `stringLights(a,b)`, `car({type:'sedan'|'taxi'|'bus'|'truck', color, text})` (+X'e bakar, `userData.roll(mesafe)`).
 - **İç:** `room({w,d,h,wall,wall2,floor,planks,checker,stripes,window,view,door,ceiling,open})`: `open` kaldırılacak duvarlar (`'front'` varsayılan). `carpet(w,d)`.
 - **Tabela/yazı:** `sign(['SATIR', ['RENKLİ','#f00']], {w,h,bg,fg,border,glow})`; `tex(w,h,çiz)` ile özel doku.
-- **Nesneler `x.props.*()`:** mug tea phone briefcase desk monitor chair woodChair table sofa bed cabinet plant box coin anvil piano clock umbrella trash bird. Saat: `userData.time(saat, dakika)`. Telefon: `phone({lines:[['8:52','#ffdf4d',104]]})`; ekran +Z yüzündedir, `hold` onu tutan kişinin gözüne çevirir.
+- **Nesneler `x.props.*()`:** mug coffee phone briefcase desk monitor chair woodChair table sofa bed cabinet plant box coin anvil piano clock umbrella trash bird. Saat: `userData.time(saat, dakika)`. Telefon: `phone({lines:[['8:52','#ffdf4d',104]]})`; ekran +Z yüzündedir, `hold` onu tutan kişinin gözüne çevirir.
 - **İlkel:** `box(w,h,d,{color},[x,y,z],[rx,ry,rz])`, `cyl(r1,r2,h,…)`, `ball(r,…,ölçek)`, `plane`, `group(...)`. Olmayan nesneyi 3-8 ilkelden kur: önce siluet, sonra bir ayırt edici parça.
 - **Organik biçim:** `import { sdfGeometry } from '/engine/core/sdf.js'`; yumuşak birleşen kapsül/elips/kutu listesi.
 - Ortak malzeme ayarları: `color map ink flat glow gloss opacity transparent cast receive paintScale soft side`. `ink:0` kontursuz.
+
+- **Tabelalar** her yerde okunsun diye uluslararası sözcüklerdir (CAFE, BOOKS, PIZZA, OPEN, TAXI). Yerel bir şehir isteniyorsa `street({names:[…]})`, `bus` ve `sign` metnini değiştir.
 
 ### Yüzey dokusu (`mat`)
 Her yüzeyin bir malzemesi vardır; desen ve kabartma `engine/core/surface.js` içinde metre cinsinden hesaplanır. Bu yüzden yakın planda bulanıklaşmaz, nesneyle birlikte hareket eder. Yeni bir nesne kurarken malzemeyi yaz: `box(1.2,.05,.6,{color:'#b5764a', mat:'wood'})`. Yazılmazsa hafif boya dokusu (`plain`) gelir.
@@ -131,7 +137,7 @@ Her yüzeyin bir malzemesi vardır; desen ve kabartma `engine/core/surface.js` i
 | Grup | `mat` |
 |---|---|
 | Karakter (kendiliğinden) | `skin hair knit cotton denim leather crowd` |
-| Mobilya, nesne | `wood lacquer metal weave ceramic clay paper gold leather plain` (`paper` + `variant:1` = oluklu karton) |
+| Mobilya, nesne | `wood lacquer metal weave ceramic clay paper gold leather plain` (`paper` + `variant:1` = oluklu karton, `leather` + `variant:1` = yumuşak giysi derisi) |
 | Araç | `carpaint glass` |
 | Dış mekân | `stone asphalt lane facade roof foliage leaf` |
 | İç mekân | `wall floor ceiling` |
@@ -141,7 +147,7 @@ Her yüzeyin bir malzemesi vardır; desen ve kabartma `engine/core/surface.js` i
 - `tex()` ile çizilen dokular 1,8 kat piksel yoğunluğuyla üretilir (`TEXK.k`); çizim kodunda ölçü değişmez.
 - Yeni desen eklersen her katmanı `FD(periyot)` ile çarp. Periyot ~3 pikselin altına inince katman söner; yoksa uzaklaşan yüzeyde hareli titreme olur (kot kumaşında yaşandı).
 - Ten bilerek neredeyse pürüzsüzdür: fazla kabartma yüzü zımpara gibi gösterir.
-- İki render'ı karşılaştırmak için `node scripts/doku.mjs eski.mp4 yeni.mp4`: kontur ve yazıyı dışarıda bırakıp yüzey içindeki ince kontrastı ölçer.
+- İki render'ı karşılaştırmak için `node scripts/doku.mjs eski.mp4 yeni.mp4`: konturu ve sayacı dışarıda bırakıp yüzey içindeki ince kontrastı ölçer.
 
 ## 8. Efektler
 `x.fx.*` nesne döndürür; `x.add` ile ekle, her karede `userData.update(t)`.
@@ -170,7 +176,7 @@ Yakın plana kalabalık kişisi sokma; öndeki 4-10 kişiyi `x.cast` ile yap.
 | `node scripts/foley.mjs P --sfx all --music all [--dry]` | isteğe bağlı gerçekçi ses (kredi harcar) |
 | `node scripts/mix.mjs P` | `build/mix.wav`, −14 LUFS |
 | `node scripts/render.mjs P --draft` · tam: `node scripts/render.mjs P` | taslak 540p30 · son `video.mp4`. Tutuş hatası varsa son render başlamaz (`--no-check` geçer) |
-| `node scripts/render.mjs P --only cay,harika` | yalnız adı geçen (ve süresi değişen) sahneleri çizer, gerisini önceki tam render'dan alır |
+| `node scripts/render.mjs P --only sakin,harika` | yalnız adı geçen (ve süresi değişen) sahneleri çizer, gerisini önceki tam render'dan alır |
 | `node scripts/qa.mjs P [video]` | teknik ve ritim denetimi |
 | `node scripts/preview.mjs P` | tarayıcıda canlı izleme |
 

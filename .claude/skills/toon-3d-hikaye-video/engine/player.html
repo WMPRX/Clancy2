@@ -8,7 +8,7 @@ try {
   const f = new FontFace('Anton', 'url(/assets/fonts/Anton-Regular.ttf)'); document.fonts.add(await f.load());
   const [{ Film }, mod, tl] = await Promise.all([import('/engine/core/film.js'), import('/@film/film.js'), fetch('/@film/timeline.json').then(r => r.json())]);
   const h = num('h', tl.size[1]), w = Math.round(h * tl.size[0] / tl.size[1] / 2) * 2, fps = num('fps', tl.fps);
-  await mod.preload?.();
+  await (await import('/engine/core/character.js')).loadAssets(); await mod.preload?.();
   const film = window.film = new Film(document.getElementById('c'), mod, tl, { w, h, fps, nMin: num('nmin', 4), nMax: num('nmax', 16), shadow: num('shadow', 2048) });
   window.total = Math.round(tl.total * fps);
   window.grab = async (i, type = 'image/jpeg', quality = .95) => { const info = film.frame(i); const b = await new Promise(r => film.canvas.toBlob(r, type, quality)); await fetch('/@frame/' + i, { method: 'POST', body: b }); return info; };

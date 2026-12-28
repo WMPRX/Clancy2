@@ -12,13 +12,13 @@
 
 ## Kareler bitince (`still.mjs --scenes`)
 - [ ] Yüz güneşte ve okunur; göz kapağı ifadesi belli
-- [ ] Alt %17 ve sol üst köşe boş
+- [ ] Sol üst köşe (sayaç) boş
 - [ ] Önünde direk, tabela, yarım kol yok
 - [ ] `tutus.mjs` hatasız ve `build/tutus.jpg`'ye bakıldı: parmaklar nesneyi sarıyor, nesne elin önünde ya da üstünde yüzmüyor, elde dönmüyor
 - [ ] Yeni kurulan nesnelere uygun `mat` verildi; 1080p tek karede yüzeyler malzemesine benziyor, kamera hareketinde titreyen desen yok (`motor-api.md` §7)
 - [ ] Peş peşe iki sahne aynı ölçekte değil
 - [ ] Ayaklar yere basıyor, nesne zemine gömülmüyor
-- [ ] Yazılar doğru yönde ve Türkçe karakterler tam
+- [ ] Tabela ve sayaç doğru yönde ve Türkçe karakterler tam
 
 ## Taslak bitince (`render.mjs --draft` + 4 fps kontak)
 ```bash
@@ -32,5 +32,5 @@ ffmpeg -i build/taslak.mp4 -vf "fps=4,scale=300:-1,tile=8x13:padding=2" -frames:
 
 ## Teslimden önce
 - [ ] `qa.mjs` içinde HATA yok; BAK satırları bilerek kabul edilmiş
-- [ ] Ses-görüntü eşliği üç noktada denetlendi (ilk söz, çarpma, yudum)
+- [ ] Ses-görüntü eşliği üç noktada denetlendi (ilk söz, çarpma, imza hareket)
 - [ ] Kapak karesi: `still.mjs P <sn> --h 1080 --n 16`

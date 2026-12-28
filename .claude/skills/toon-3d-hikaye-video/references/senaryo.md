@@ -3,7 +3,7 @@
 ## 1. Tek cümlelik öncül
 İki uç birbirine çarptırılır: **[kahramanın abartılı tek özelliği] + [ona en uygunsuz felaket]**.
 - Dünyanın en sakin adamı, şehrin en kötü gününde.
-- Türkiye'nin en unutkan kuryesi, bomba imha ekibinde.
+- Dünyanın en unutkan kuryesi, bomba imha ekibinde.
 - Hiç acelesi olmayan bir teyze, uzay istasyonundan kaçarken.
 
 Öncülü sınama: özellik, her sahnede yeni bir espri üretebiliyor mu? 10 tane yazamıyorsan öncülü değiştir. **Bütün şakalar bu tek özellikten doğar.**
@@ -12,7 +12,7 @@
 1. Tehlike gerçektir, herkes korkar. Kahraman durumu gündelik bir şey sanır ya da umursamaz.
 2. Her saldırı ona hizmete dönüşür (bıçaklar çiçeği düzeltir, kalabalık rüzgâr yapar).
 3. Uzmanlar başarısız olur, umursamayan kazanır.
-4. Kahraman yalnızca **çok küçük** bir kayba üzülür (çay, bir lira, asansör sırası). Filmin tek "dramatik" anı budur.
+4. Kahraman yalnızca **çok küçük** bir kayba üzülür (yere düşen bozuk para, çizilen gözlük, asansör sırası). Filmin tek "dramatik" anı budur.
 5. Anlatıcı kahramanın mantığını savunur, dünyanın saçmalığını raporlar.
 
 ## 3. Cümle kuralları
@@ -27,7 +27,7 @@
 | Süre | Ne olur |
 |---|---|
 | 0,0-3,5 | Soru ya da çarpışan iki uç, tek nefeste. Ekranda felaket **çoktan başlamıştır** |
-| 3,5-6 | Kahraman yakın plan, hiç umursamıyor, ilk yudum |
+| 3,5-6 | Kahraman yakın plan, hiç umursamıyor, gözlüğünü düzeltiyor |
 | 6-9 | İlk tehlike gelir, kendiliğinden işe yarar. Öncül gözle kanıtlanır |
 | 9-12 | Sayaç belirir: oyunun kuralı (saat, kalan düşman, gün) |
 | 12-15 | İlk tırmanma: sayı, uzman ya da süre sınırı |
@@ -47,10 +47,10 @@ Her kalıp: **kur → (boşluk) → vur → tut**. Süreler görüntüde ölçü
 | 6 | **Uzman düşer** | övgü 2 sn → 0,5 → tek sözcük | "Bu aracı hiçbir şey durduramaz. / Kırmızı ışık hariç." |
 | 7 | **Aşırı kesin ölçüm** | felaket → şema/ölçü çizgisi 1 sn | "Aralarında üç santim var. / Üç buçuk." |
 | 8 | **Bürokratik ciddiyet** | tabela/form eki 1 sn | Yıkılmış binada görevli hâlâ sıra numarası verir |
-| 9 | **Ölçek tersliği** | dev yıkım 2 sn → sessizlik 0,6 → `clink` | Gökdelen devrilir, tek ses bardağın tabağa değmesi |
-| 10 | **Küçük kayıp, büyük dram** | müzik kesilir, 2,5 sn yavaş yaklaşma | "Çayı soğumuş. / Bunu unutmayacak." |
+| 9 | **Ölçek tersliği** | dev yıkım 2 sn → sessizlik 0,6 → `clink` | Gökdelen devrilir, tek ses gözlük sapının tık diye kapanması |
+| 10 | **Küçük kayıp, büyük dram** | müzik kesilir, 2,5 sn yavaş yaklaşma | "Gözlüğü çizilmiş. / Bunu unutmayacak." |
 | 11 | **Arka plan şakası** | ön planda sakin yüz, arkada olay; hiç anılmaz | Aynı adam üç sahnede hâlâ direkte asılı |
-| 12 | **Geri çağırma** | 30-60 sn sonra aynı söz, yeni anlam | Başta "bir lira", finalde otopark ücreti: bir lira |
+| 12 | **Geri çağırma** | 30-60 sn sonra aynı söz, yeni anlam | Başta "madeni para", finalde otopark ücreti: tam bir madeni para |
 | 13 | **Seyirci daveti** | 1 sn soru, cevap verilmez | "Tahmin edin kim kazandı." |
 | 14 | **Sahne içi abone şakası** | tabela/kamyon/kod ekranı, en çok 2 | "ABONE NAKLİYAT · YİNE GELİRİZ" |
 
@@ -69,13 +69,13 @@ Peş peşe aynı kalıbı kullanma. Dakikada 8-12 vuruş olsun, en az biri tamam
 
 - Mekân en çok 45-60 saniyede bir değişsin. Her yeni mekân bir öncekinden daha pahalı, yüksek ya da kalabalık görünsün.
 - Sayaç her perdede en az bir kez belirgin biçimde değişsin.
-- Bir nesne (içecek) bütün felaketlerden sağ çıkar; kaybolursa filmin olayı budur.
+- Bir nesne (gözlük) bütün felaketlerden sağ çıkar; kaybolursa filmin olayı budur.
 
 ## 7. Diyalog
 En çok %10-15. Tek sözcüklük cevaplar ya da bağıran otorite. Kahraman cevabını ertelenmiş ve en önemsiz noktadan verir. Bağıran kişiden hemen sonra anlatıcı aynı sakin tonla sürer.
 
 ## 8. Final
-Felaket çözülür ama kahraman farkına varmaz. Son söz ilk cümleyi ya da sayacı yeniden anlamlandırır. Son 2-6 saniye anlatımsızdır: imza yudum, yan bakış, arkada süren küçük bir iş. Son kare ilk kareye bağlanabiliyorsa döngü kurulur.
+Felaket çözülür ama kahraman farkına varmaz. Son söz ilk cümleyi ya da sayacı yeniden anlamlandırır. Son 2-6 saniye anlatımsızdır: imza hareket (gözlük), yan bakış, arkada süren küçük bir iş. Son kare ilk kareye bağlanabiliyorsa döngü kurulur.
 
 ## 9. Doldurulacak şablon
 ```

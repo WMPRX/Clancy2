@@ -40,7 +40,10 @@ void surf(vec3 p,vec3 n,vec3 V,float px,float mk,inout vec3 base,inout float glo
   float an=atan(p.x,p.z+.02), rr=length(p.xz)+.03, el=p.y*3.; float a=fbm(vec3(cos(an)*9.,sin(an)*9.,el*1.1)), s=fbm(vec3(cos(an)*34.,sin(an)*34.,el*1.6+a*2.)), f=fbm(vec3(cos(an)*96.,sin(an)*96.,el*2.4+a*3.));
   float st=smoothstep(.34,.66,s); base*=.70+.50*st+.44*(f-.5)*FD(.006); float band=exp(-pow((n.y-.62+(a-.5)*.5)*4.2,2.)); base=mix(base,base*1.35+vec3(.07,.045,.02),band*smoothstep(.45,.62,f*.5+s*.5)*.85); H=st*.0042+(f-.5)*.0022*FD(.006);
 #elif MAT==7
-  vec2 u=tp(p,n); float c=fbm(p*150.)*FD(.010), a=fbm(p*14.+uId), cr=abs(fbm(vec3(u*70.,uId))-.5); base*=1.+.18*(a-.5)+.16*(c-.5*FD(.010))-.16*(1.-smoothstep(.0,.04,cr))*FD(.02); H=(c-.5)*.0012-(1.-smoothstep(0.,.05,cr))*.0010*FD(.02); glo=max(glo,.10);
+  if(uVar>.5){ // garment leather: smooth, soft creases and sheen; painted parts (shirt, zip, chain) keep a plain cloth look
+   float a=fbm(p*11.+uId), g=fbm(p*190.)*FD(.008)+.5*(1.-FD(.008)), wr=fbm(vec3(p.x*13.,p.y*30.,p.z*13.)+uId), sh=smoothstep(.56,.72,wr);
+   base*=mix(1.+.10*(a-.5)+.07*(wr-.5),1.+.22*(a-.5)+.14*(g-.5)+.30*sh,mk); H=mix((wr-.5)*.006,(wr-.5)*.012+(g-.5)*.0005,mk); glo=mix(0.,max(glo,.16),mk); } else {
+  vec2 u=tp(p,n); float c=fbm(p*150.)*FD(.010), a=fbm(p*14.+uId), cr=abs(fbm(vec3(u*70.,uId))-.5); base*=1.+.18*(a-.5)+.16*(c-.5*FD(.010))-.16*(1.-smoothstep(.0,.04,cr))*FD(.02); H=(c-.5)*.0012-(1.-smoothstep(0.,.05,cr))*.0010*FD(.02); glo=max(glo,.10); }
 #elif MAT==8
   H=woodH(p,px,base);
 #elif MAT==9

@@ -7,7 +7,7 @@
 |---|---|---|
 | Savrulan kamerada kenarların 10-23 px aralıkla düzenli çoğalması (öz ilinti tepeleri 0,69-0,88) | Bulanıklık, sahnenin ~16 alt karede yeniden çizilip ortalanmasıdır | Güçlü |
 | Kontur kalınlığının uzakta bile ~1,4 px'in altına inmemesi | Ekran uzayında kontur ya da telafili kabuk kontur | Güçlü |
-| Altyazı ve sayacın hiç bulanmaması, renk filtresinden etkilenmemesi | Yazı ayrı katman (After Effects, Remotion, Canvas ya da kurgu programı) | Güçlü |
+| Ekran yazısının ve sayacın hiç bulanmaması, renk filtresinden etkilenmemesi | Yazı ayrı katman (After Effects, Remotion, Canvas ya da kurgu programı) | Güçlü |
 | 60 benzersiz kare/sn, yüzlerce planda bozulmayan karakter ve mekân | Yapay zekâ videosu değil, denetimli 3B sahne (~%98) | Güçlü |
 | Saç/ten sınırındaki hafif tırtık, tek parça şişkin gövdeler | Voksel remesh ya da SDF ile birleştirilmiş ağlar, köşe rengi | Orta |
 | Tekrarlı pencere dokuları, kutu-silindir evler | Yordamsal doku ve parça kütüphanesi | Orta |

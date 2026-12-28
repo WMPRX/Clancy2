@@ -1,6 +1,6 @@
 ---
 name: toon-3d-hikaye-video
-description: Kalın mürekkep konturlu, guaj dokulu 3B çizgi film tarzında, kuru (deadpan) anlatıcılı, hızlı kurgulu komik hikâye videolarını baştan sona üretir - senaryo, Türkçe seslendirme, Three.js 3B sahne, isteğe bağlı Blender varlığı, kelime kelime altyazı, sayaç, efekt, müzik ve 1080p60 MP4. Kullanıcı "toon tarzı video", "3D çizgi film hikâye", "şu üç videonun tarzında", "sakin adam tarzı", "umursamaz kahraman felakette", "What if tarzı animasyon", "three.js ile animasyon video", "komik anlatıcılı 3B YouTube videosu / Shorts" dediğinde ya da bir öncül verip bu görünümde film, bölüm, seri, kapak karesi veya tek sahne istediğinde mutlaka bu skill'i kullan; skill adını söylemese bile. Mevcut bir filmin senaryosunu, karakterini, kamerasını, müziğini değiştirmek için de kullan.
+description: Kalın mürekkep konturlu, guaj dokulu 3B çizgi film tarzında, kuru (deadpan) anlatıcılı, hızlı kurgulu komik hikâye videolarını baştan sona üretir - senaryo, Türkçe seslendirme, Three.js 3B sahne, isteğe bağlı Blender varlığı, sayaç, efekt, müzik ve 1080p60 MP4. Kullanıcı "toon tarzı video", "3D çizgi film hikâye", "şu üç videonun tarzında", "sakin adam tarzı", "umursamaz kahraman felakette", "What if tarzı animasyon", "three.js ile animasyon video", "komik anlatıcılı 3B YouTube videosu / Shorts" dediğinde ya da bir öncül verip bu görünümde film, bölüm, seri, kapak karesi veya tek sahne istediğinde mutlaka bu skill'i kullan; skill adını söylemese bile. Mevcut bir filmin senaryosunu, karakterini, kamerasını, müziğini değiştirmek için de kullan.
 ---
 
 # Toon 3B hikâye videosu
@@ -48,21 +48,21 @@ Bir karakter eline bir şey alıyorsa ayrıca `node scripts/tutus.mjs P` çalı�
 **9. Teslim.** `video.mp4`, kapak karesi, başlık ve açıklama önerisi. Seriyse `seri.md` yaz: karakter ayarları (`cast`), `voice_id`, sayaç kuralı, kullanılan espriler.
 
 ## Değişmez kurallar ve nedenleri
-- **Kahraman tepki vermez.** Göz kapağı, bakış ve yudum yeter; büyük jest esprinin zeminini yok eder.
-- **Cümle başına tek bilgi, ekranda en çok iki sözcük.** Seyirci hem okur hem izler; uzun kart görseli öldürür.
+- **Kahraman tepki vermez.** Göz kapağı, bakış ve tek parmakla gözlük düzeltmek yeter; büyük jest esprinin zeminini yok eder.
+- **Altyazı yok, cümle başına tek bilgi.** Anlatımı ses taşır, ekran görüntünündür; söylenen sözü ekrana yazma. Ekrandaki tek yazı sayaç ve sahne içi tabeladır.
 - **Espriden sonra bekle.** 0,5-1,5 sn boşluk olmadan vuruş duyulmaz. En sık yapılan hata budur.
 - **Müzik espride susar, sonra hiçbir şey olmamış gibi döner.**
-- **Yazı katmanı bulanmaz, 3B katman bulanır.** Motor bunu kendiliğinden yapar; yazıyı 3B sahneye koyma (tabela dışında).
+- **Sayaç bulanmaz, 3B katman bulanır.** Motor bunu kendiliğinden yapar; sayacı 3B sahneye koyma.
 - **Eldeki nesneyi el tutar, sen yerleştirmezsin.** `h.hold(nesne, 'R')` nesnenin yüzeyini ölçer, parmakları ona göre büker, el ile nesneyi tek parça yapar. Yer değiştirmek için `h.bring('R', [x,y,z])`, içmek için `h.sip(k)`, küçük bir şey göstermek için `pose('show')` kullan. Tutulan nesneye `position`/`rotation` yazma, onu elde döndürme, elin yanına `x.put` ile koyma: nesne elin önünde ya da üstünde yüzer. Ayrıntı `motor-api.md` §6.
 - **Belirlenimci kal.** `Math.random` ve kareden kareye biriken durum, bulanıklık ve parçalı render'ı bozar.
 - **Özgün malzeme.** Örnek videolardaki karakteri, kanal adını, tişört simgesini, kupayı ve cümleleri kullanma. Kopyalanan şey üsluptur: ritim, ışık, kontur, kurgu, mizah kalıbı. Kullanıcı başkasına ait bir karakteri birebir isterse aynı tipte özgün bir karakter tasarla ve nedenini tek cümleyle söyle.
 - **Araç iddiasını olduğundan kesin sunma.** Kaynakların hangi programla yapıldığı kanıtlanamadı; `arac-tespiti.md` olasılık verir.
 
 ## Stil sayıları (cepte)
-Kesme 26-37/dk · çekim ortancası 1,5-2,1 sn · 60 fps, 260° örtücü · kontur `#1D1528`, kahraman 3-4 px · altyazı Anton, `#FFFDF8`, alttan ~74 px · sarı sayı, kırmızı tehlike, yeşil şans, mor zaman · çarpmada 0,10-0,33 sn donma · −14 LUFS · 98-120 BPM · Türkçe 105-150 sözcük/dk.
+Kesme 26-37/dk · çekim ortancası 1,5-2,1 sn · 60 fps, 260° örtücü · kontur `#1D1528`, kahraman 3-4 px · sayaç Anton, sarı değer, iyi haberde yeşil · çarpmada 0,10-0,33 sn donma · −14 LUFS · 98-120 BPM · Türkçe 105-150 sözcük/dk.
 
 ## Dikey (Shorts/Reels)
-`"size": [1080, 1920]`. Kahramanı ortada tut, `fov`'u %20-30 artır, yan yana iki kişi yerine önde-arkada diz. Motor altyazıyı ekranın ~%74'üne, sayacı üstten ~%7'ye kendiliğinden taşır; platform düğmelerinin geldiği alt %20 ve sağ kenarı boş bırak.
+`"size": [1080, 1920]`. Kahramanı ortada tut, `fov`'u %20-30 artır, yan yana iki kişi yerine önde-arkada diz. Motor sayacı üstten ~%7'ye kendiliğinden taşır; platform düğmelerinin geldiği alt %20 ve sağ kenarı boş bırak.
 
 ## Geri bildirimi çevirme
 | Kullanıcı der ki | Yap |

@@ -30,7 +30,7 @@ Hafif, sinsi, hafif salınımlı komedi altlığı. Pizzicato kontrbas, off-beat
 | Sessizlik | `sus` | Espriden hemen önce 0,4-1,2 sn |
 | Final düğmesi | `son` | 3 nota + küçük ciyak |
 
-**Kural:** müzik esprinin *anında* susar, espri bittikten 0,2-0,5 sn sonra hiçbir şey olmamış gibi geri gelir. Felaket neşeli müzikle, kırılan bardak karanlık müzikle anlatılır.
+**Kural:** müzik esprinin *anında* susar, espri bittikten 0,2-0,5 sn sonra hiçbir şey olmamış gibi geri gelir. Felaket neşeli müzikle, çizilen gözlük karanlık müzikle anlatılır.
 
 ## 3. Efektler
 Az ve seçici. Dakikada ~12-25 belirgin vuruş yeter; en yüksek olanlar anlatım boşluğuna denk gelir.
@@ -40,7 +40,7 @@ Az ve seçici. Dakikada ~12-25 belirgin vuruş yeter; en yüksek olanlar anlatı
 | `whoosh` / `whip` | Hızlı kamera, savurma, kesme | Harekete 2-3 kare önce başlar |
 | `pop` | Sayaç, tabela, nesne belirmesi | Tam karede |
 | `tick`, `click` | Küçük ayrıntı, saat | Sözcük aralarında |
-| `slurp`, `clink` | İmza yudum | **Anlatım bittikten sonra**, tek başına |
+| `glint` (gözlük), içecek varsa `slurp`, `clink` | İmza hareket | **Anlatım bittikten sonra**, tek başına |
 | `ding`, `coin`, `glint` | Şans, ödül, küçük nesne | Sözcüğün üstünde |
 | `boom`, `thud`, `crash`, `debris` | Çarpma | Donma karesinin ilk karesinde |
 | `boing`, `scratch`, `fall`, `sting` | Çizgi film vurgusu | Filmde en çok 1-3 kez |

@@ -36,7 +36,7 @@ Mercek (dikey görüş açısı): yakın 32-38, orta 38-42, geniş/kalabalık 44
 
 ## 4. Kompozisyon
 - Kahraman ortada ya da üçte birde; gözler kadrajın üst %35-45'inde.
-- **Alt %17 altyazıya aittir.** El, nesne ve yüz oraya girmesin. Sol üst köşe sayacındır.
+- **Sol üst köşe sayacındır.** Yüz, el ve nesne oraya girmesin. Altyazı olmadığı için alt kenar kadraja açıktır.
 - Üç katman kur: önde kesik bir nesne, ortada kahraman, arkada olay.
 - Yol, koridor, kalabalık sırası kahramana doğru perspektif çizgisi oluştursun.
 - Işık: gövdenin en az yarısı güneşte olsun. Yüz tümüyle gölgede kalıyorsa güneşi ya da `ry`'yi değiştir.
@@ -47,7 +47,7 @@ Mercek (dikey görüş açısı): yakın 32-38, orta 38-42, geniş/kalabalık 44
 |---|---|
 | Varsayılan | `deadpan`: kapaklar yarı kapalı, tek kaş hafif yukarı |
 | İşler yolunda (felaket) | `smug`, 1-2° baş eğimi |
-| İmza yudum | kapak iner 0,25 sn → bardak dudakta 0,5 sn → iner → `deadpan`. `slurp` tek başına duyulur |
+| İmza hareket (gözlük) | gözlük burunda → parmak köprüye 0,4 sn → tek itişte yerine 0,2 sn → el iner → `deadpan`. `glint` tek başına duyulur |
 | Tehlike geldi | Yalnızca gözler kayar; baş 0,3-0,5 sn sonra döner |
 | Tek gerçek duygu | `blank`: gözler tam açık, 0,5-1,5 sn, müzik yok |
 | Uyku | `asleep`, nefes hareketi |
@@ -68,10 +68,10 @@ Nötr 0,4-0,8 sn → uyarı → algılama 0,2-0,5 → ani değişim 0,15-0,4 →
 ## 8. Hazır çekim tarifleri
 Aşağıdakiler `film.js` sahnesinin `return t => {...}` bölümüne girer; `h` kahraman, `P` konumudur.
 
-**A. Kayıtsız yudum (3 sn)**
+**A. Kayıtsız gözlük düzeltme (3 sn)**
 ```js
-const s = x.seg(D-.95, D-.70) * (1 - x.seg(D-.18, D));
-h.pose('mug', t); h.headTo(0, -.12*s, 0); h.sip(s); h.blend('deadpan','sip',s);   // kurulumda: h.hold(x.props.tea(), 'R')
+const s = x.seg(D-1.35, D-.95) * (1 - x.seg(D-.42, D-.08)), it = x.seg(D-.92, D-.70, 'out');
+h.pose('pockets', t).face('deadpan'); h.headTo(0, -.05*s, 0); h.fixShades(s, 1 - it);   // karakterde shades:true olmalı
 x.view({ at:P, az:.10, el:.02, d:3, fov:34 }, { at:P, az:.02, d:1.95, fov:34 }, x.u, 'inOut');
 ```
 **B. Ölçek açılımı (2-3 sn):** kahramanın sırtından başla, `inOut` ile 4 m'den 27 m'ye çık, `el` .1→.6. `x.crowdGrid({nx:16, nz:125})`.
@@ -84,7 +84,7 @@ x.view({ at:P, az:.10, el:.02, d:3, fov:34 }, { at:P, az:.02, d:1.95, fov:34 }, 
 **I. Hızlı montaj (3 sn):** `x.cut` ile 5-6 × 0,5 sn, her birinde aynı kadraj, değişen mekân/nesne.
 **J. Şema (2 sn):** kuşbakışı, ölçü çizgisi ve kısa etiket (`x.sign`), kamera sabit.
 **K. Yavaş dram (2,5 sn):** kırılan küçük nesne önde; kahraman arkada; `d` 2,4→1,5; müzik `karanlik`.
-**L. Final (3-6 sn):** sabit ikili plan, arkada süren iş, yudum, yan bakış, `son`.
+**L. Final (3-6 sn):** sabit ikili plan, arkada süren iş, gözlük düzeltme, gözlük üstünden yan bakış, `son`.
 
 ## 9. Sık hatalar
 - Kameranın sürekli aynı hızda süzülmesi: hareketin bir **sebebi** ve durduğu bir an olmalı.

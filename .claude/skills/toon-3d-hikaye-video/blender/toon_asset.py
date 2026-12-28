@@ -2,7 +2,7 @@
   blender -b -P toon_asset.py -- recipe.json out.glb        (Blender 4.2+)
   python toon_asset.py recipe.json out.glb                  (pip install bpy)
   blender -b my.blend -P toon_asset.py -- --export out.glb  (export your own model as it is)
-recipe.json: {"voxel":0.012,"smooth":6,"tris":14000,"parts":[{"t":"sphere|cube|cylinder|cone|torus|tube","at":[x,y,z],"size":[sx,sy,sz],"rot":[deg],"color":"#hex","bevel":0.02,"points":[[x,y,z],...],"r":0.02,"keep":false}]}
+recipe.json: {"voxel":0.012,"smooth":6,"tris":14000,"parts":[{"t":"sphere|cube|cylinder|cone|torus|tube","at":[x,y,z],"size":[sx,sy,sz],"rot":[deg],"color":"#hex","bevel":0.02,"points":[[x,y,z],...],"r":0.02,"seg":40,"keep":false}]}
 Coordinates are Three.js style: Y up, +Z towards the camera, metres. keep=true parts stay sharp (not melted into the remesh)."""
 import bpy, sys, json, math
 from mathutils import Vector, kdtree
@@ -16,7 +16,7 @@ B = lambda p: Vector((p[0], -p[2], p[1]))  # Three.js (Y up) -> Blender (Z up)
 
 def part(p):
     o, t = bpy.ops.mesh, p['t']; s = p.get('size', [1, 1, 1])
-    if t == 'sphere': o.primitive_uv_sphere_add(segments=40, ring_count=24, radius=.5)
+    if t == 'sphere': o.primitive_uv_sphere_add(segments=p.get('seg', 40), ring_count=round(p.get('seg', 40) * .6), radius=.5)
     elif t == 'cube': o.primitive_cube_add(size=1)
     elif t == 'cylinder': o.primitive_cylinder_add(vertices=48, radius=.5, depth=1)
     elif t == 'cone': o.primitive_cone_add(vertices=48, radius1=.5, radius2=.5 * p.get('top', .5), depth=1)
@@ -52,8 +52,9 @@ def build(R):
     return out
 def export(f): bpy.ops.export_scene.gltf(filepath=f, export_format='GLB', export_yup=True, export_apply=True, export_vertex_color='ACTIVE', export_all_vertex_colors=True, export_animations=False)
 
-a = argv()
-if a and a[0] == '--export': export(a[1])
-elif len(a) >= 2:
-    o = build(json.load(open(a[0], encoding='utf8'))); export(a[1]); print('TAMAM', a[1], sum(len(x.data.polygons) for x in o), 'yüz')
-else: print(__doc__)
+if __name__ == '__main__':
+    a = argv()
+    if a and a[0] == '--export': export(a[1])
+    elif len(a) >= 2:
+        o = build(json.load(open(a[0], encoding='utf8'))); export(a[1]); print('TAMAM', a[1], sum(len(x.data.polygons) for x in o), 'yüz')
+    else: print(__doc__)

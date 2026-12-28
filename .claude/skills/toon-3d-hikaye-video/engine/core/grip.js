@@ -46,7 +46,7 @@ function flat(T, c) {
   for (let i = 0; i < 3; i++) { const q = y + (1 - i) * .030; P.push(...chain('parmak' + (i + 1), c, [[-.012, q, z0 - .024], [-(w + .006), q + .003, z0 - .012], [-(w + .0155), q + .005, z1 - .002], [-(w + .003), q + .007, z1 + .0125]], FR * 1.04, FR * .86)); }
   return { P, W: V3(.020, y - .016 - WR, z0 - .058), need: ['parmak1', 'parmak2', 'başparmak'] };
 }
-// both hands: this builds the right one, the left one is built from the mirrored object, so lopsided things (a teapot) are touched on both sides
+// both hands: this builds the right one, the left one is built from the mirrored object, so lopsided things (a watering can) are touched on both sides
 function two(T, c, g) {
   const b = box3(T), side = (y, z) => { const h = cast(T, V3(-.9, y, z), V3(1, 0, 0)); return h < .9 + 1e-6 ? .9 - h : null; }, front = (x, y) => { const h = cast(T, V3(x, y, .9), V3(0, 0, -1)); return h < 1.8 ? .9 - h : null; };
   if (b.max.y - b.min.y < .075) { // tray, board: fingers underneath, thumb on top

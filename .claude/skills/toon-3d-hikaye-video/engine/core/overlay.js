@@ -1,12 +1,10 @@
-// Captions and HUD: drawn after the 3D average, so they never blur. Sizes are for 1920x1080 and scale with height;
+// HUD counter and iris: drawn after the 3D average, so they never blur. Sizes are for 1920x1080 and scale with height;
 // portrait (Shorts/Reels) scales with width instead and keeps clear of the platform's own buttons and title.
 const port = (W, H) => H > W, scale = (W, H) => port(W, H) ? W / 1080 * 1.12 : H / 1080;
 const F = 'Anton, Impact, sans-serif', DARK = '#1b1728';
 export const COL = { white: '#fffdf8', yellow: '#ffdf4d', red: '#ff6f6b', green: '#86ee6d', purple: '#c3a0ff', blue: '#7cc6ff' };
 const rr = (x, a, b, w, h, r) => { x.beginPath(); x.roundRect(a, b, w, h, r); };
 const back = t => { t = Math.min(1, Math.max(0, t)); const c = 1.9; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
-export function caption(x, W, H, card, t) { if (!card) return; const k = scale(W, H), age = t - card.s, s = .86 + .14 * back(age / .10); x.save(); x.translate(W / 2, H * (card.y ?? (port(W, H) ? .735 : .889))); x.scale(k * s, k * s); x.font = `${card.size ?? 98}px ${F}`; x.textAlign = 'center'; x.textBaseline = 'alphabetic'; const w = x.measureText(card.text).width, m = Math.min(1, (port(W, H) ? W * .88 / k : 1500) / w); x.scale(m, m); x.lineJoin = 'round'; x.miterLimit = 2;
-  x.strokeStyle = DARK; x.lineWidth = 17; x.strokeText(card.text, 0, 41); x.strokeText(card.text, 0, 38); x.fillStyle = COL[card.color] ?? card.color ?? COL.white; x.fillText(card.text, 0, 38); x.restore(); }
 // hud: {label, value, unit, color, at} ; layout 'row' = number then unit on the baseline, like a game counter
 export function hud(x, W, H, h, t) { if (!h) return; const k = scale(W, H), pop = h.pop != null ? Math.max(0, 1 - (t - h.pop) / .35) : 0; x.save(); x.translate((port(W, H) ? 48 : 64) * k, port(W, H) ? H * .075 : 56 * k); x.scale(k, k); x.font = `33px ${F}`; const lw = x.measureText(h.label ?? '').width; x.font = `90px ${F}`; const v = String(h.value ?? ''), vw = v ? x.measureText(v).width : 0; x.font = `36px ${F}`; const u = h.unit ?? '', uw = u ? x.measureText(u).width + 14 : 0; const w = Math.max(lw, vw + uw) + 82, hh = v ? 158 : 84;
   const a = Math.min(1, (t - (h.from ?? -9)) / .18); x.translate(0, (1 - back(a)) * -260); x.fillStyle = 'rgba(20,16,30,.95)'; rr(x, 0, 9, w, hh, 24); x.fill(); x.fillStyle = '#1b192a'; rr(x, 0, 0, w, hh, 24); x.fill(); x.lineWidth = 6.5; x.strokeStyle = '#fffaf0'; rr(x, 3, 3, w - 6, hh - 6, 21); x.stroke();
