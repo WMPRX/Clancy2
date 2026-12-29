@@ -1,3 +1,6 @@
 node_modules/
 build/
 *.part
+__pycache__/
+*.wav
+/video*.mp4

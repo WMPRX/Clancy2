@@ -4,7 +4,7 @@ import fs from 'node:fs'; import crypto from 'node:crypto'; import { execFileSyn
 export const VOICES = { N: 'JBFqnCBsd6RMkjVDRZzb', W: 'pqHfZKP75CvOlQylNhV4', V: 'pNInz6obpgDQGcFmaJgB', T: 'XrExE9yKIg1WjnnlVkGX', R: 'cgSgspJ2msm6clMCkdW9', A: 'bIHbv24MWmeRgasZH58o', L: 'cjVigY5qzO86Huf0OWal' };
 const D = import.meta.dirname + '/build'; fs.mkdirSync(D, { recursive: true });
 export const parca = () => Object.entries(M).flatMap(([id, s]) => { const o = []; let v = 'N'; for (const x of s.split(/(\|\w\|)/)) { const m = x.match(/^\|(\w)\|$/); if (m) v = m[1]; else if (x.trim()) { const seg = []; let a = null; for (const y of x.trim().split(/(\{[^}]*\})/)) { const q = y.match(/^\{(.*)\}$/); if (q) a = q[1]; else if (y.trim()) { seg.push({ a, t: y.trim() }); a = null; } } o.push({ v, seg, text: seg.map(q => q.t).join(' ') }); } } return o.map((p, k) => ({ id: `${id}.${k}`, sc: id, k, ...p })); });
-if (process.argv[1].endsWith('ses.mjs')) {
+if (process.argv[1]?.endsWith('ses.mjs')) {
   const i = process.argv.indexOf('--only'), only = i > 0 ? process.argv[i + 1].split(',') : null, P = parca(), hash = p => crypto.createHash('sha1').update(JSON.stringify([p.text, VOICES[p.v]])).digest('hex').slice(0, 12);
   const todo = P.filter(p => (!only || only.includes(p.sc)) && !(fs.existsSync(`${D}/${p.id}.json`) && JSON.parse(fs.readFileSync(`${D}/${p.id}.json`)).hash === hash(p)));
   console.log(todo.length, 'parça,', todo.reduce((a, p) => a + p.text.length, 0), 'karakter'); if (process.argv.includes('--dry')) process.exit();
