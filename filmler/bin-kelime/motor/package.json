@@ -1,0 +1,7 @@
+{
+  "name": "toon-3d-hikaye-video",
+  "private": true,
+  "type": "module",
+  "description": "Three.js cel-shaded story-film engine (headless, frame by frame)",
+  "dependencies": { "three": "0.188.0" }
+}

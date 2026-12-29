@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>toon film</title>
+<style>body{margin:0;background:#17131f;color:#eee;font:14px sans-serif}canvas{display:block;max-width:100vw;max-height:88vh;margin:auto}#ui{padding:8px;display:flex;gap:8px}#ui input[type=range]{flex:1}</style>
+<canvas id="c"></canvas><div id="ui"><button id="p">▶</button><input id="r" type="range" min="0" value="0"><span id="s"></span><audio id="a" preload="auto"></audio></div>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/","toon/":"/engine/core/"}}</script>
+<script type="module">
+const q = new URLSearchParams(location.search), num = (k, d) => q.has(k) ? +q.get(k) : d;
+try {
+  const f = new FontFace('Anton', 'url(/assets/fonts/Anton-Regular.ttf)'); document.fonts.add(await f.load());
+  const [{ Film }, mod, tl] = await Promise.all([import('/engine/core/film.js'), import('/@film/film.js'), fetch('/@film/timeline.json').then(r => r.json())]);
+  const h = num('h', tl.size[1]), w = Math.round(h * tl.size[0] / tl.size[1] / 2) * 2, fps = num('fps', tl.fps);
+  await (await import('/engine/core/character.js')).loadAssets(); await mod.preload?.();
+  const film = window.film = new Film(document.getElementById('c'), mod, tl, { w, h, fps, nMin: num('nmin', 4), nMax: num('nmax', 16), shadow: num('shadow', 2048) });
+  window.total = Math.round(tl.total * fps);
+  window.grab = async (i, type = 'image/jpeg', quality = .95) => { const info = film.frame(i); const b = await new Promise(r => film.canvas.toBlob(r, type, quality)); await fetch('/@frame/' + i, { method: 'POST', body: b }); return info; };
+  if (!q.has('headless')) { const r = document.getElementById('r'), s = document.getElementById('s'), a = document.getElementById('a'), p = document.getElementById('p'); r.max = total - 1; const show = () => { const i = film.frame(+r.value, { n: num('n', 2) }); s.textContent = (r.value / fps).toFixed(2) + ' s · ' + i.scene; }; r.oninput = show; show(); a.src = '/@film/build/mix.wav'; let on = false, t0; p.onclick = () => { on = !on; p.textContent = on ? '❚❚' : '▶'; t0 = performance.now() - r.value / fps * 1000; if (on) { a.currentTime = r.value / fps; a.play().catch(() => {}); loop(); } else a.pause(); }; const loop = () => { if (!on) return; r.value = Math.floor((performance.now() - t0) / 1000 * fps); show(); requestAnimationFrame(loop); }; }
+  window.ready = true;
+} catch (e) { window.failed = e.stack || String(e); document.body.append(window.failed); console.error(window.failed); }
+</script>

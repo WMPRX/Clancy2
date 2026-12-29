@@ -1,0 +1,3045 @@
+{
+ "title": "Bin Kelime",
+ "lang": "tr",
+ "fps": 60,
+ "size": [
+  1920,
+  1080
+ ],
+ "voices": {
+  "N": {
+   "voice_id": "5nr6ATQepuidiLb6OT3B",
+   "speed": 1.05
+  },
+  "W": {
+   "voice_id": "mF7tIc9VLrznhGooGjaT",
+   "speed": 1
+  },
+  "V": {
+   "voice_id": "Q2IX97JeHBY3vNGzgM5s",
+   "speed": 0.98
+  },
+  "T": {
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "speed": 1.12
+  },
+  "R": {
+   "voice_id": "aEJD8mYP0nuof1XHShVY",
+   "speed": 1
+  },
+  "A": {
+   "voice_id": "dNjajZuUYmsgcT357Rhg",
+   "speed": 1
+  },
+  "L": {
+   "voice_id": "Q5n6GDIjpN0pLOlycRFT",
+   "speed": 1
+  }
+ },
+ "scenes": [
+  {
+   "id": "sabah",
+   "look": "morning",
+   "gap": 0.45,
+   "lead": 1.3,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur'un yaşadığı şehirde sabah altıda herkesin boynundaki ince metal halka tık diye sıfırlanır ve ekranda aynı sayı yanar: 1000."
+    }
+   ],
+   "say": "Arthur'un yaşadığı şehirde sabah altıda herkesin boynundaki ince metal halka tık diye sıfırlanır ve ekranda aynı sayı yanar: 1000.",
+   "sfx": [
+    {
+     "n": "wind",
+     "at": 0,
+     "d": 5,
+     "v": 0.6
+    },
+    {
+     "n": "gong",
+     "at": 0.25,
+     "v": 0.6
+    },
+    {
+     "n": "click",
+     "w": "tık",
+     "v": 1.2
+    },
+    {
+     "n": "ding",
+     "w": "1000",
+     "v": 0.6
+    }
+   ],
+   "music": "gizem"
+  },
+  {
+   "id": "eksilir",
+   "look": "day",
+   "gap": 0.3,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Ağzından çıkan her kelime o sayıyı bir azaltır."
+    }
+   ],
+   "say": "Ağzından çıkan her kelime o sayıyı bir azaltır.",
+   "sfx": [
+    {
+     "n": "tick",
+     "at": 0.3
+    },
+    {
+     "n": "tick",
+     "at": 0.8
+    },
+    {
+     "n": "tick",
+     "at": 1.3
+    },
+    {
+     "n": "tick",
+     "at": 1.8
+    }
+   ],
+   "music": "ana"
+  },
+  {
+   "id": "ekmek",
+   "look": "warm",
+   "gap": 0.3,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Ekmek istersin, 999 olur."
+    }
+   ],
+   "say": "Ekmek istersin, 999 olur.",
+   "sfx": [
+    {
+     "n": "pop",
+     "w": "999"
+    }
+   ]
+  },
+  {
+   "id": "saka",
+   "look": "day",
+   "gap": 0.45,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Bir şaka yapıp güldürürsün, 980'e inersin."
+    }
+   ],
+   "say": "Bir şaka yapıp güldürürsün, 980'e inersin.",
+   "sfx": [
+    {
+     "n": "kahkaha",
+     "at": 0.6,
+     "v": 0.5
+    },
+    {
+     "n": "pop",
+     "w": "980"
+    }
+   ]
+  },
+  {
+   "id": "sifir",
+   "look": "day",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Sıfıra değdiğin an halkanın kenarındaki kırmızı ışık yanar ve boğazın kilitlenir."
+    }
+   ],
+   "say": "Sıfıra değdiğin an halkanın kenarındaki kırmızı ışık yanar ve boğazın kilitlenir.",
+   "sfx": [
+    {
+     "n": "buzz",
+     "w": "kırmızı",
+     "v": 0.7
+    },
+    {
+     "n": "kilit",
+     "w": "kilitlenir"
+    }
+   ],
+   "music": {
+    "at": -0.75,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "nefes",
+   "look": "night",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Ertesi sabah altıya kadar tek bir ses bile çıkaramazsın. Fısıldamaya çalışsan boğazından yalnızca hava çıkar."
+    }
+   ],
+   "say": "Ertesi sabah altıya kadar tek bir ses bile çıkaramazsın. Fısıldamaya çalışsan boğazından yalnızca hava çıkar.",
+   "sfx": [
+    {
+     "n": "wind",
+     "at": 0,
+     "d": 6,
+     "v": 0.5
+    },
+    {
+     "n": "nefes",
+     "w": "yalnızca",
+     "v": 0.8
+    }
+   ],
+   "music": "gizem"
+  },
+  {
+   "id": "tabela",
+   "look": "day",
+   "gap": 0.2,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Şehirdeki her duvarda, her otobüs durağında aynı sarı tabela asılıdır:"
+    }
+   ],
+   "say": "Şehirdeki her duvarda, her otobüs durağında aynı sarı tabela asılıdır:",
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": 0.1,
+     "v": 0.5
+    },
+    {
+     "n": "pop",
+     "w": "aynı"
+    }
+   ],
+   "music": "ana"
+  },
+  {
+   "id": "tabela2",
+   "look": "day",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "\"Kullanılmayan kelimeler sabah silinir. Silinmeden paraya çevirin.\""
+    }
+   ],
+   "say": "\"Kullanılmayan kelimeler sabah silinir. Silinmeden paraya çevirin.\"",
+   "sfx": [
+    {
+     "n": "coin",
+     "w": "paraya",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "gevezelik",
+   "look": "night",
+   "gap": 0.25,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Millet bu yüzden geceleri ya boş yere gevezelik eder"
+    }
+   ],
+   "say": "Millet bu yüzden geceleri ya boş yere gevezelik eder",
+   "sfx": [
+    {
+     "n": "babil",
+     "at": 0.1,
+     "d": 2.4,
+     "v": 0.7
+    }
+   ],
+   "music": "sinsi"
+  },
+  {
+   "id": "gise",
+   "look": "night",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "ya da kelime gişelerine koşar, kalan kelimelerini satıp ekmek parası kazanır."
+    }
+   ],
+   "say": "ya da kelime gişelerine koşar, kalan kelimelerini satıp ekmek parası kazanır.",
+   "sfx": [
+    {
+     "n": "run",
+     "at": 0,
+     "d": 1.2,
+     "v": 0.4
+    },
+    {
+     "n": "kasa",
+     "w": "ekmek"
+    }
+   ]
+  },
+  {
+   "id": "zengin",
+   "look": "indoor",
+   "gap": 0.55,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Zenginler, avukatlar ve televizyon spikerleri de o kelimeleri satın alıp sabahtan akşama kadar konuşur."
+    }
+   ],
+   "say": "Zenginler, avukatlar ve televizyon spikerleri de o kelimeleri satın alıp sabahtan akşama kadar konuşur.",
+   "sfx": [
+    {
+     "n": "babil",
+     "w": "satın",
+     "d": 2.8,
+     "v": 0.6
+    },
+    {
+     "n": "whoosh",
+     "w": "avukatlar",
+     "v": 0.4
+    },
+    {
+     "n": "whoosh",
+     "w": "televizyon",
+     "v": 0.4
+    }
+   ],
+   "music": "lounge"
+  },
+  {
+   "id": "tekkisi",
+   "look": "day",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "On yıldır herkesin yaptığını yapmayan tek kişi Arthur'du."
+    }
+   ],
+   "say": "On yıldır herkesin yaptığını yapmayan tek kişi Arthur'du.",
+   "sfx": [
+    {
+     "n": "steps",
+     "at": 0,
+     "d": 3,
+     "v": 0.5
+    }
+   ],
+   "music": "ana"
+  },
+  {
+   "id": "yuzkelime",
+   "look": "day",
+   "gap": 0.45,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur günde en fazla yüz kelime harcıyor, kalan dokuz yüzü de satmıyordu."
+    }
+   ],
+   "say": "Arthur günde en fazla yüz kelime harcıyor, kalan dokuz yüzü de satmıyordu.",
+   "sfx": [
+    {
+     "n": "tick",
+     "w": "yüz"
+    }
+   ]
+  },
+  {
+   "id": "cimri",
+   "look": "day",
+   "gap": 0.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Alt Mahalle'de herkes ona \"cimri çocuk\" derdi. Kimisi aklının biraz kaçık olduğunu düşünürdü."
+    }
+   ],
+   "say": "Alt Mahalle'de herkes ona \"cimri çocuk\" derdi. Kimisi aklının biraz kaçık olduğunu düşünürdü.",
+   "sfx": [
+    {
+     "n": "boing",
+     "w": "kaçık",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "cop",
+   "look": "dusk",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Nasılsa sabah silinecekti. İnsan parasını niye çöpe atardı?"
+    }
+   ],
+   "say": "Nasılsa sabah silinecekti. İnsan parasını niye çöpe atardı?",
+   "sfx": [
+    {
+     "n": "coin",
+     "w": "parasını",
+     "v": 0.5
+    },
+    {
+     "n": "coin",
+     "w": "çöpe",
+     "v": 0.6
+    },
+    {
+     "n": "clink",
+     "w": "atardı",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "kimse",
+   "look": "night",
+   "gap": 1.3,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur'un o on yıl boyunca aslında ne biriktirdiğini kimse bilmiyordu. Arthur bile."
+    }
+   ],
+   "say": "Arthur'un o on yıl boyunca aslında ne biriktirdiğini kimse bilmiyordu. Arthur bile.",
+   "sfx": [
+    {
+     "n": "wind",
+     "at": 0,
+     "d": 6,
+     "v": 0.4
+    },
+    {
+     "n": "glint",
+     "at": -0.95,
+     "v": 0.6
+    }
+   ],
+   "music": [
+    {
+     "at": 0,
+     "to": "gizem"
+    }
+   ]
+  },
+  {
+   "id": "komik",
+   "look": "day",
+   "gap": 0.35,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Şehirdeki günlük hayat dışarıdan bakınca komik görünürdü."
+    }
+   ],
+   "say": "Şehirdeki günlük hayat dışarıdan bakınca komik görünürdü.",
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 0.5,
+     "v": 0.5
+    }
+   ],
+   "music": "gun"
+  },
+  {
+   "id": "firinci",
+   "look": "warm",
+   "gap": 0.45,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Fırıncılar fiyatları kara tahtaya yazar, müşteriler parmağıyla gösterip başını sallardı."
+    }
+   ],
+   "say": "Fırıncılar fiyatları kara tahtaya yazar, müşteriler parmağıyla gösterip başını sallardı.",
+   "sfx": [
+    {
+     "n": "type",
+     "at": 0.2,
+     "d": 1.2,
+     "v": 0.3
+    },
+    {
+     "n": "pop",
+     "w": "parmağıyla",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "ciftler",
+   "look": "indoor",
+   "gap": 0.75,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Çiftler kavga edecekleri zaman salonun ortasında bağırmaz, mutfak kapısının altından katlanmış notlar iterdi."
+    }
+   ],
+   "say": "Çiftler kavga edecekleri zaman salonun ortasında bağırmaz, mutfak kapısının altından katlanmış notlar iterdi.",
+   "sfx": [
+    {
+     "n": "kagit",
+     "w": "katlanmış"
+    },
+    {
+     "n": "kagit",
+     "w": "iterdi"
+    },
+    {
+     "n": "kagit",
+     "at": -0.55
+    }
+   ]
+  },
+  {
+   "id": "doktor",
+   "look": "indoor",
+   "gap": 0.55,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Doktorlar lafı hiç uzatmazdı:"
+    },
+    {
+     "v": "L",
+     "t": "\"Ateşin var. İki gün yat. Şurubu al.\""
+    }
+   ],
+   "say": "Doktorlar lafı hiç uzatmazdı: \"Ateşin var. İki gün yat. Şurubu al.\"",
+   "sfx": [
+    {
+     "n": "pop",
+     "w": "şurubu",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "ogretmen",
+   "look": "indoor",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Öğretmenler derste her kelimeyi hesaplayarak konuşurdu:"
+    },
+    {
+     "v": "T",
+     "t": "\"Defter aç. Sayfa yirmi.\""
+    }
+   ],
+   "say": "Öğretmenler derste her kelimeyi hesaplayarak konuşurdu: \"Defter aç. Sayfa yirmi.\"",
+   "sfx": [
+    {
+     "n": "knock",
+     "at": 0.15,
+     "v": 0.4
+    },
+    {
+     "n": "kagit",
+     "w": "sayfa",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "uzunsoru",
+   "look": "indoor",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Uzun soru soran öğrenciye kimse iyi gözle bakmazdı, çünkü cevap öğretmenin bütün öğleden sonrasını bitirebilirdi."
+    }
+   ],
+   "say": "Uzun soru soran öğrenciye kimse iyi gözle bakmazdı, çünkü cevap öğretmenin bütün öğleden sonrasını bitirebilirdi.",
+   "sfx": [
+    {
+     "n": "scratch",
+     "w": "kimse",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "kavga",
+   "look": "day",
+   "gap": 0.3,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Sokakta tartışan iki adamdan biri lafının ortasında kilitlenince diğeri sırıtarak yürüyüp giderdi."
+    }
+   ],
+   "say": "Sokakta tartışan iki adamdan biri lafının ortasında kilitlenince diğeri sırıtarak yürüyüp giderdi.",
+   "sfx": [
+    {
+     "n": "babil",
+     "at": 0,
+     "d": 1.9,
+     "v": 0.8
+    },
+    {
+     "n": "buzz",
+     "w": "kilitlenince",
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "kaldirim",
+   "look": "day",
+   "gap": 0.9,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Kilitlenen de kaldırımda elini kolunu sallayıp dururdu."
+    }
+   ],
+   "say": "Kilitlenen de kaldırımda elini kolunu sallayıp dururdu.",
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": 0.5,
+     "v": 0.3
+    },
+    {
+     "n": "whoosh",
+     "at": 1.1,
+     "v": 0.3
+    }
+   ],
+   "music": {
+    "at": -0.6,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "dede",
+   "look": "sunset",
+   "gap": 0.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur bu düzene karşı durmayı on iki yaşında dedesinden öğrendi."
+    }
+   ],
+   "say": "Arthur bu düzene karşı durmayı on iki yaşında dedesinden öğrendi.",
+   "sfx": [
+    {
+     "n": "room",
+     "at": 0,
+     "d": 4,
+     "v": 0.4
+    }
+   ],
+   "music": "umut"
+  },
+  {
+   "id": "atolye",
+   "look": "warm",
+   "gap": 0.45,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Dedesi Walter eskiden saat kulesinin altındaki atölyede çalışmıştı. Boyunlardaki sayaçların ilk parçalarını birleştiren ustalardan biriydi."
+    }
+   ],
+   "say": "Dedesi Walter eskiden saat kulesinin altındaki atölyede çalışmıştı. Boyunlardaki sayaçların ilk parçalarını birleştiren ustalardan biriydi.",
+   "sfx": [
+    {
+     "n": "saat",
+     "at": 0,
+     "d": 7,
+     "v": 0.5
+    },
+    {
+     "n": "clink",
+     "w": "birleştiren",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "cikarildi",
+   "look": "storm",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "İşten çıkarılınca Alt Mahalle'de küçük bir eve yerleşmişti."
+    }
+   ],
+   "say": "İşten çıkarılınca Alt Mahalle'de küçük bir eve yerleşmişti.",
+   "sfx": [
+    {
+     "n": "slam",
+     "at": 0.1,
+     "v": 0.5
+    },
+    {
+     "n": "rain",
+     "at": 0,
+     "d": 5,
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "pekkon",
+   "look": "indoor",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Walter pek konuşmazdı. Gün boyu söyledikleri birkaç kelimeyi geçmezdi:"
+    },
+    {
+     "v": "W",
+     "t": "\"Ye.\" \"Otur.\" \"Yaz.\" \"Acele etme.\""
+    }
+   ],
+   "say": "Walter pek konuşmazdı. Gün boyu söyledikleri birkaç kelimeyi geçmezdi: \"Ye.\" \"Otur.\" \"Yaz.\" \"Acele etme.\"",
+   "sfx": [
+    {
+     "n": "pop",
+     "w": "ye",
+     "v": 0.4
+    },
+    {
+     "n": "pop",
+     "w": "otur",
+     "v": 0.4
+    },
+    {
+     "n": "pop",
+     "w": "yaz",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "kurallar",
+   "look": "warm",
+   "gap": 0.35,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur'un on iki yaşına bastığı akşam dedesi onu masaya oturttu ve eski bir defterin kenarına iki kısa kural yazdı:"
+    }
+   ],
+   "say": "Arthur'un on iki yaşına bastığı akşam dedesi onu masaya oturttu ve eski bir defterin kenarına iki kısa kural yazdı:",
+   "sfx": [
+    {
+     "n": "kalem",
+     "w": "yazdı",
+     "v": 0.8
+    }
+   ],
+   "music": "gizem"
+  },
+  {
+   "id": "kural12",
+   "look": "warm",
+   "gap": 0.8,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Günde yüz kelimeyi geçme. Gişeye tek kelime bile satma."
+    }
+   ],
+   "say": "Günde yüz kelimeyi geçme. Gişeye tek kelime bile satma.",
+   "sfx": [
+    {
+     "n": "kalem",
+     "at": 0,
+     "v": 0.7
+    },
+    {
+     "n": "kalem",
+     "w": "gişeye",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "look": "warm",
+   "gap": 1.1,
+   "parts": [
+    {
+     "v": "N",
+     "t": "\"Neden?\" diye itiraz etti Arthur. Walter masanın öbür ucundan uzun uzun baktı ve tek kelime etti:"
+    },
+    {
+     "v": "W",
+     "t": "\"Lazım.\""
+    }
+   ],
+   "say": "\"Neden?\" diye itiraz etti Arthur. Walter masanın öbür ucundan uzun uzun baktı ve tek kelime etti: \"Lazım.\"",
+   "sfx": [
+    {
+     "n": "saat",
+     "at": 1.4,
+     "d": 4,
+     "v": 0.5
+    }
+   ],
+   "music": {
+    "at": -1.7,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "zor",
+   "look": "indoor",
+   "gap": 0.3,
+   "parts": [
+    {
+     "v": "N",
+     "t": "İlk yıllar çok zor geçti. Okulda çocuklar Arthur'u kızdırmak için uğraşırdı."
+    }
+   ],
+   "say": "İlk yıllar çok zor geçti. Okulda çocuklar Arthur'u kızdırmak için uğraşırdı.",
+   "sfx": [
+    {
+     "n": "kahkaha",
+     "w": "çocuklar",
+     "v": 0.4
+    }
+   ],
+   "music": "sinsi"
+  },
+  {
+   "id": "ense",
+   "look": "indoor",
+   "gap": 0.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Biri ensesine vurur, diğeri defterini saklar, sonra gülerek sayacının düşmesini beklerlerdi."
+    }
+   ],
+   "say": "Biri ensesine vurur, diğeri defterini saklar, sonra gülerek sayacının düşmesini beklerlerdi.",
+   "sfx": [
+    {
+     "n": "sapla",
+     "w": "vurur",
+     "v": 0.8
+    },
+    {
+     "n": "whoosh",
+     "w": "saklar",
+     "v": 0.4
+    },
+    {
+     "n": "kahkaha",
+     "w": "gülerek",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "yumruk",
+   "look": "indoor",
+   "gap": 0.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur tartışmaya girse sayacı eriyecekti. Yumruğunu sıkar, ağzını açmadan sırasına otururdu."
+    }
+   ],
+   "say": "Arthur tartışmaya girse sayacı eriyecekti. Yumruğunu sıkar, ağzını açmadan sırasına otururdu.",
+   "sfx": [
+    {
+     "n": "heart",
+     "w": "yumruğunu",
+     "v": 0.7
+    },
+    {
+     "n": "heart",
+     "w": "ağzını",
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "dokuzyuz",
+   "look": "indoor",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Bazı çocuklar ona \"Dokuz Yüz\" lakabını taktı."
+    }
+   ],
+   "say": "Bazı çocuklar ona \"Dokuz Yüz\" lakabını taktı.",
+   "sfx": [
+    {
+     "n": "kahkaha",
+     "at": 1.2,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "nora1",
+   "look": "warm",
+   "gap": 0.35,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Alt kattaki fırında çalışan Nora da onu anlamaya çalışırdı. Arthur her sabah tek bir somun ekmek alırdı."
+    }
+   ],
+   "say": "Alt kattaki fırında çalışan Nora da onu anlamaya çalışırdı. Arthur her sabah tek bir somun ekmek alırdı.",
+   "sfx": [
+    {
+     "n": "zil",
+     "at": 0.05,
+     "v": 0.6
+    }
+   ],
+   "music": "umut"
+  },
+  {
+   "id": "nora2",
+   "look": "warm",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Nora bazen sıcak bir poğaça uzatıp laf açardı:"
+    },
+    {
+     "v": "R",
+     "t": "\"Bugün hava çok soğuk, sizin ev ısınıyor mu?\""
+    }
+   ],
+   "say": "Nora bazen sıcak bir poğaça uzatıp laf açardı: \"Bugün hava çok soğuk, sizin ev ısınıyor mu?\"",
+   "sfx": [
+    {
+     "n": "pop",
+     "w": "poğaça",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "nora3",
+   "look": "warm",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur gülümser, peçeteye \"İyi\" yazıp tezgâha bırakır ve çıkardı. Nora onu utangaç sanıyordu."
+    }
+   ],
+   "say": "Arthur gülümser, peçeteye \"İyi\" yazıp tezgâha bırakır ve çıkardı. Nora onu utangaç sanıyordu.",
+   "sfx": [
+    {
+     "n": "kalem",
+     "w": "peçeteye",
+     "v": 0.6
+    },
+    {
+     "n": "zil",
+     "w": "çıkardı",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "zaturre",
+   "look": "night",
+   "gap": 0.45,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur on altı yaşında ağır bir zatürre geçirdi. İki hafta ateşler içinde yattı."
+    }
+   ],
+   "say": "Arthur on altı yaşında ağır bir zatürre geçirdi. İki hafta ateşler içinde yattı.",
+   "sfx": [
+    {
+     "n": "rain",
+     "at": 0,
+     "d": 7,
+     "v": 0.5
+    },
+    {
+     "n": "okuruk",
+     "at": 1.4,
+     "v": 0.6
+    }
+   ],
+   "music": "huzun"
+  },
+  {
+   "id": "ilac",
+   "look": "night",
+   "gap": 0.45,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Doktorun yazdığı ilaçlar iki aylık kazançtan pahalıydı. Arthur çoğu zaman uyuduğu için ağzından tek hece bile çıkmıyordu."
+    }
+   ],
+   "say": "Doktorun yazdığı ilaçlar iki aylık kazançtan pahalıydı. Arthur çoğu zaman uyuduğu için ağzından tek hece bile çıkmıyordu.",
+   "sfx": [
+    {
+     "n": "clink",
+     "w": "ilaçlar",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "yorgun",
+   "look": "morning",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Sonunda ayağa kalktığında dedesinin yüzünde tuhaf bir yorgunluk vardı."
+    }
+   ],
+   "say": "Sonunda ayağa kalktığında dedesinin yüzünde tuhaf bir yorgunluk vardı.",
+   "sfx": []
+  },
+  {
+   "id": "kirmiziw",
+   "look": "day",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Sonra bir şeyi fark etti: Walter'ın halkası artık her gün öğlen olmadan kırmızı yanıyordu."
+    }
+   ],
+   "say": "Sonra bir şeyi fark etti: Walter'ın halkası artık her gün öğlen olmadan kırmızı yanıyordu.",
+   "sfx": [
+    {
+     "n": "saat",
+     "at": 0,
+     "d": 3,
+     "v": 0.4
+    },
+    {
+     "n": "buzz",
+     "w": "kırmızı",
+     "v": 0.45
+    }
+   ],
+   "music": [
+    {
+     "at": 0,
+     "to": "huzun"
+    }
+   ]
+  },
+  {
+   "id": "gisew",
+   "look": "morning",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Dedesi bir ay boyunca sabah erkenden gişeye gidip kelimelerini satmış, eczanenin borcunu öyle kapatmıştı."
+    }
+   ],
+   "say": "Dedesi bir ay boyunca sabah erkenden gişeye gidip kelimelerini satmış, eczanenin borcunu öyle kapatmıştı.",
+   "sfx": [
+    {
+     "n": "kasa",
+     "w": "satmış",
+     "v": 0.6
+    },
+    {
+     "n": "coin",
+     "w": "kapatmıştı",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "dusundu",
+   "look": "warm",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur o gün ilk kez kendi kelimelerini satmayı düşündü."
+    }
+   ],
+   "say": "Arthur o gün ilk kez kendi kelimelerini satmayı düşündü.",
+   "sfx": [
+    {
+     "n": "coin",
+     "at": 1,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "bozma",
+   "look": "warm",
+   "gap": 1.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur masadaki bozuklukları sayarken Walter elini onun bileğine koydu, başını iki yana salladı ve gözlerinin içine baktı:"
+    },
+    {
+     "v": "W",
+     "t": "\"Bozma.\""
+    }
+   ],
+   "say": "Arthur masadaki bozuklukları sayarken Walter elini onun bileğine koydu, başını iki yana salladı ve gözlerinin içine baktı: \"Bozma.\"",
+   "sfx": [
+    {
+     "n": "coin",
+     "at": 0.4,
+     "v": 0.4
+    },
+    {
+     "n": "coin",
+     "at": 1.1,
+     "v": 0.3
+    },
+    {
+     "n": "thud",
+     "w": "bileğine",
+     "v": 0.3
+    }
+   ],
+   "music": {
+    "at": -2.1,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "yillar",
+   "look": "day",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Yıllar böyle aktı. Arthur yirmi iki yaşında mahalledeki bisikletçide çıraklık yapıyordu."
+    }
+   ],
+   "say": "Yıllar böyle aktı. Arthur yirmi iki yaşında mahalledeki bisikletçide çıraklık yapıyordu.",
+   "sfx": [
+    {
+     "n": "cark",
+     "at": 0.4,
+     "v": 0.5
+    },
+    {
+     "n": "clink",
+     "w": "çıraklık",
+     "v": 0.4
+    }
+   ],
+   "music": "gun"
+  },
+  {
+   "id": "ekranbak",
+   "look": "night",
+   "gap": 0.45,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Gece yatmadan önce boynundaki ekrana bakardı: 920. Bazen 945."
+    }
+   ],
+   "say": "Gece yatmadan önce boynundaki ekrana bakardı: 920. Bazen 945.",
+   "sfx": [
+    {
+     "n": "pop",
+     "w": "920",
+     "v": 0.5
+    },
+    {
+     "n": "pop",
+     "w": "945",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "onyil",
+   "look": "day",
+   "gap": 0.8,
+   "parts": [
+    {
+     "v": "N",
+     "t": "On yıl boyunca bir gün bile dokuz yüzün altına düşmedi, gişenin kapısından bir kez bile içeri girmedi."
+    }
+   ],
+   "say": "On yıl boyunca bir gün bile dokuz yüzün altına düşmedi, gişenin kapısından bir kez bile içeri girmedi.",
+   "sfx": [
+    {
+     "n": "steps",
+     "at": 0,
+     "d": 5,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "pazartesi",
+   "look": "morning",
+   "gap": 0.8,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Her şey o pazartesi sabahı değişti."
+    }
+   ],
+   "say": "Her şey o pazartesi sabahı değişti.",
+   "sfx": [
+    {
+     "n": "gong",
+     "at": 0.2,
+     "v": 0.7
+    }
+   ],
+   "music": [
+    {
+     "at": 0,
+     "to": "gerilim"
+    }
+   ]
+  },
+  {
+   "id": "vance1",
+   "look": "morning",
+   "gap": 0.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Meydandaki dev ekranda Başkan Vance göründü."
+    }
+   ],
+   "say": "Meydandaki dev ekranda Başkan Vance göründü.",
+   "sfx": [
+    {
+     "n": "fanfar",
+     "at": 0.5,
+     "v": 0.5
+    }
+   ],
+   "music": "lounge"
+  },
+  {
+   "id": "vance2",
+   "look": "indoor",
+   "gap": 0.55,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Vance ile meclis üyelerinin gişelerden her ay binlerce kelime topladığı söylenirdi. Bu yüzden konuşurken hiç acele etmezlerdi."
+    }
+   ],
+   "say": "Vance ile meclis üyelerinin gişelerden her ay binlerce kelime topladığı söylenirdi. Bu yüzden konuşurken hiç acele etmezlerdi.",
+   "sfx": [
+    {
+     "n": "kasa",
+     "w": "binlerce",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "vance3",
+   "look": "indoor",
+   "gap": 0.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Vance yarım saat boyunca çayını yudumlayıp havadan sudan bahsetti, sonra asıl haberi verdi:"
+    }
+   ],
+   "say": "Vance yarım saat boyunca çayını yudumlayıp havadan sudan bahsetti, sonra asıl haberi verdi:",
+   "sfx": [
+    {
+     "n": "slurp",
+     "w": "yudumlayıp",
+     "v": 0.8
+    },
+    {
+     "n": "clink",
+     "w": "havadan",
+     "v": 0.5
+    }
+   ],
+   "music": {
+    "at": -0.6,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "yikim",
+   "look": "morning",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Alt Mahalle'deki evler eskiydi ve perşembe gecesi yıkılacaktı. Yerine büyük bir park ve cam ofisler yapılacaktı."
+    }
+   ],
+   "say": "Alt Mahalle'deki evler eskiydi ve perşembe gecesi yıkılacaktı. Yerine büyük bir park ve cam ofisler yapılacaktı.",
+   "sfx": [
+    {
+     "n": "boom",
+     "w": "yıkılacaktı",
+     "v": 0.8
+    },
+    {
+     "n": "rise",
+     "w": "cam",
+     "v": 0.4
+    }
+   ],
+   "music": "karanlik"
+  },
+  {
+   "id": "ucgun",
+   "look": "morning",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Herkesin eşyalarını toplamak için üç günü vardı."
+    }
+   ],
+   "say": "Herkesin eşyalarını toplamak için üç günü vardı.",
+   "sfx": [
+    {
+     "n": "boom",
+     "w": "üç",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "karisti",
+   "look": "morning",
+   "gap": 0.3,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Meydan bir anda karıştı. İnsanlar bağırmaya başladı."
+    }
+   ],
+   "say": "Meydan bir anda karıştı. İnsanlar bağırmaya başladı.",
+   "sfx": [
+    {
+     "n": "crowd",
+     "at": 0,
+     "d": 5,
+     "v": 1.3
+    }
+   ],
+   "music": "kosu"
+  },
+  {
+   "id": "kirmizilar",
+   "look": "dusk",
+   "gap": 0.8,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Beş dakika geçmeden bağıranların boğazı kilitlendi, kalabalığın içinde kırmızı ışıklar tek tek yandı."
+    }
+   ],
+   "say": "Beş dakika geçmeden bağıranların boğazı kilitlendi, kalabalığın içinde kırmızı ışıklar tek tek yandı.",
+   "sfx": [
+    {
+     "n": "crowd",
+     "at": 0,
+     "d": 2.4,
+     "v": 1.2
+    },
+    {
+     "n": "kilit",
+     "w": "kilitlendi",
+     "v": 0.9
+    },
+    {
+     "n": "beep1",
+     "w": "kırmızı"
+    },
+    {
+     "n": "beep1",
+     "w": "ışıklar"
+    },
+    {
+     "n": "beep1",
+     "w": "tek"
+    },
+    {
+     "n": "beep1",
+     "w": "yandı"
+    }
+   ],
+   "music": {
+    "w": "kilitlendi",
+    "to": "gerilim"
+   }
+  },
+  {
+   "id": "ogretmen1",
+   "look": "morning",
+   "gap": 0.3,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Emekli bir öğretmen, elinde sararmış bir kitapçıkla bir bankın üstüne çıktı. Sayacında yalnızca otuz iki kelime kalmıştı. Hızlı hızlı konuştu:"
+    }
+   ],
+   "say": "Emekli bir öğretmen, elinde sararmış bir kitapçıkla bir bankın üstüne çıktı. Sayacında yalnızca otuz iki kelime kalmıştı. Hızlı hızlı konuştu:",
+   "sfx": [
+    {
+     "n": "step",
+     "w": "üstüne",
+     "v": 0.8
+    }
+   ],
+   "music": [
+    {
+     "at": 0,
+     "to": "gizem"
+    }
+   ]
+  },
+  {
+   "id": "tuzuk1",
+   "look": "morning",
+   "gap": 0.2,
+   "parts": [
+    {
+     "v": "T",
+     "t": "\"Kuruluş tüzüğü. Yüz yıl önce yazılan madde hâlâ geçerli."
+    }
+   ],
+   "say": "\"Kuruluş tüzüğü. Yüz yıl önce yazılan madde hâlâ geçerli.",
+   "sfx": []
+  },
+  {
+   "id": "tuzuk2",
+   "look": "morning",
+   "gap": 0.2,
+   "parts": [
+    {
+     "v": "T",
+     "t": "Perşembe akşamı sekizde bir vatandaş meydandaki kürsüye çıkıp tüzüğün koruma maddesini baştan sona okuyabilir. Avukatların sorularına da tek başına cevap verirse yıkım durur.\""
+    }
+   ],
+   "say": "Perşembe akşamı sekizde bir vatandaş meydandaki kürsüye çıkıp tüzüğün koruma maddesini baştan sona okuyabilir. Avukatların sorularına da tek başına cevap verirse yıkım durur.\"",
+   "sfx": [
+    {
+     "n": "riser",
+     "at": -1.6,
+     "d": 1.5,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "kilitlendi",
+   "look": "morning",
+   "gap": 0.9,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Son kelimeyi söyler söylemez boğazı kilitlendi."
+    }
+   ],
+   "say": "Son kelimeyi söyler söylemez boğazı kilitlendi.",
+   "sfx": [
+    {
+     "n": "buzz",
+     "at": 0.05,
+     "v": 0.6
+    },
+    {
+     "n": "kilit",
+     "w": "kilitlendi"
+    }
+   ],
+   "music": {
+    "at": 0,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "kahkaha",
+   "look": "indoor",
+   "gap": 0.45,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Ertesi sabah Başkan Vance televizyonda kahkaha attı. O maddeyi bilen çoktu ama kullanabilen çıkmamıştı."
+    }
+   ],
+   "say": "Ertesi sabah Başkan Vance televizyonda kahkaha attı. O maddeyi bilen çoktu ama kullanabilen çıkmamıştı.",
+   "sfx": [
+    {
+     "n": "gulus",
+     "at": 0.8,
+     "v": 0.9
+    }
+   ],
+   "music": "lounge"
+  },
+  {
+   "id": "dortbin",
+   "look": "indoor",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Çünkü koruma maddesi tam dört bin iki yüz kelimeydi."
+    }
+   ],
+   "say": "Çünkü koruma maddesi tam dört bin iki yüz kelimeydi.",
+   "sfx": [
+    {
+     "n": "kagit",
+     "at": 0.4
+    },
+    {
+     "n": "thud",
+     "w": "dört",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "onbin",
+   "look": "indoor",
+   "gap": 0.45,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Başkanın avukatları itiraz edip soru yağmuruna tutunca konuşma sekiz bin, hatta on bin kelimeyi bulabiliyordu."
+    }
+   ],
+   "say": "Başkanın avukatları itiraz edip soru yağmuruna tutunca konuşma sekiz bin, hatta on bin kelimeyi bulabiliyordu.",
+   "sfx": [
+    {
+     "n": "babil",
+     "at": 0,
+     "d": 5,
+     "v": 0.6
+    },
+    {
+     "n": "pop",
+     "w": "sekiz",
+     "v": 0.5
+    },
+    {
+     "n": "pop",
+     "w": "hatta",
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "indirilen",
+   "look": "dusk",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Bin kelimelik hakkı olan bir vatandaş daha dördüncü sayfaya gelemeden kilitlenip sahneden indiriliyordu."
+    }
+   ],
+   "say": "Bin kelimelik hakkı olan bir vatandaş daha dördüncü sayfaya gelemeden kilitlenip sahneden indiriliyordu.",
+   "sfx": [
+    {
+     "n": "buzz",
+     "w": "kilitlenip",
+     "v": 0.7
+    },
+    {
+     "n": "steps",
+     "w": "sahneden",
+     "d": 1.4,
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "ikikat",
+   "look": "day",
+   "gap": 0.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Vance işi iyice sağlama almak için salıdan perşembeye kadar bütün gişelerde fiyatları iki katına çıkardı."
+    }
+   ],
+   "say": "Vance işi iyice sağlama almak için salıdan perşembeye kadar bütün gişelerde fiyatları iki katına çıkardı.",
+   "sfx": [
+    {
+     "n": "kasa",
+     "w": "iki",
+     "v": 0.9
+    },
+    {
+     "n": "pop",
+     "w": "fiyatları",
+     "v": 0.5
+    }
+   ],
+   "music": "sinsi"
+  },
+  {
+   "id": "sira",
+   "look": "dusk",
+   "gap": 0.45,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Paraya sıkışan mahalleli sıraya girip kelimelerini sattı."
+    }
+   ],
+   "say": "Paraya sıkışan mahalleli sıraya girip kelimelerini sattı.",
+   "sfx": [
+    {
+     "n": "kasa",
+     "w": "sattı",
+     "v": 0.6
+    },
+    {
+     "n": "steps",
+     "at": 0,
+     "d": 2.5,
+     "v": 0.3
+    }
+   ]
+  },
+  {
+   "id": "teksos",
+   "look": "dusk",
+   "gap": 0.8,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Vance, perşembe akşamı meydanda itiraz edecek tek bir ses bile kalsın istemiyordu."
+    }
+   ],
+   "say": "Vance, perşembe akşamı meydanda itiraz edecek tek bir ses bile kalsın istemiyordu.",
+   "sfx": [
+    {
+     "n": "wind",
+     "at": 0,
+     "d": 5,
+     "v": 0.6
+    }
+   ],
+   "music": "karanlik"
+  },
+  {
+   "id": "carsamba",
+   "look": "warm",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Çarşamba gecesi Arthur eve döndüğünde mutfağın ışığı açıktı. Walter masanın başında oturuyordu."
+    }
+   ],
+   "say": "Çarşamba gecesi Arthur eve döndüğünde mutfağın ışığı açıktı. Walter masanın başında oturuyordu.",
+   "sfx": [
+    {
+     "n": "door",
+     "at": 0.1,
+     "v": 0.6
+    },
+    {
+     "n": "saat",
+     "at": 0,
+     "d": 6,
+     "v": 0.4
+    }
+   ],
+   "music": {
+    "at": 0,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "defter",
+   "look": "warm",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Önünde deri kaplı, köşeleri yıpranmış kalın bir defter vardı. Yıllardır sakladığı o defteri ilk kez Arthur'un önüne itti."
+    }
+   ],
+   "say": "Önünde deri kaplı, köşeleri yıpranmış kalın bir defter vardı. Yıllardır sakladığı o defteri ilk kez Arthur'un önüne itti.",
+   "sfx": [
+    {
+     "n": "surt",
+     "w": "önüne",
+     "v": 0.7
+    }
+   ],
+   "music": "gizem"
+  },
+  {
+   "id": "planlar",
+   "look": "warm",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Sararmış sayfalarda kurşun kalemle çizilmiş devreler, dişliler ve eski saat kulesinin damgası vardı. Bunlar, sayaçların kırk yıl önce çizilmiş ilk planlarıydı."
+    }
+   ],
+   "say": "Sararmış sayfalarda kurşun kalemle çizilmiş devreler, dişliler ve eski saat kulesinin damgası vardı. Bunlar, sayaçların kırk yıl önce çizilmiş ilk planlarıydı.",
+   "sfx": [
+    {
+     "n": "kagit",
+     "at": 0.05
+    },
+    {
+     "n": "kagit",
+     "w": "dişliler"
+    },
+    {
+     "n": "kagit",
+     "w": "bunlar"
+    }
+   ]
+  },
+  {
+   "id": "bogaz",
+   "look": "warm",
+   "gap": 0.45,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Walter boğazını temizledi. Yılların sessizliğinden sonra sesi çatallı çıktı ama bu kez kendini tutmadı:"
+    }
+   ],
+   "say": "Walter boğazını temizledi. Yılların sessizliğinden sonra sesi çatallı çıktı ama bu kez kendini tutmadı:",
+   "sfx": [
+    {
+     "n": "ohom",
+     "at": 0.35,
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "yalan",
+   "look": "warm",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "W",
+     "t": "\"Sabah silinir yazısı yalan, Arthur. Sabah olunca ekran sadece günlük bin hakkını gösterir."
+    }
+   ],
+   "say": "\"Sabah silinir yazısı yalan, Arthur. Sabah olunca ekran sadece günlük bin hakkını gösterir.",
+   "sfx": [
+    {
+     "n": "boom",
+     "w": "yalan",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "hafiza",
+   "look": "warm",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "W",
+     "t": "Gişeye tek kelime bile satmadıysan ve günü dokuz yüzün üstünde bitirdiysen, o gece kalan kelimelerin iç hafızaya yazılır.\""
+    }
+   ],
+   "say": "Gişeye tek kelime bile satmadıysan ve günü dokuz yüzün üstünde bitirdiysen, o gece kalan kelimelerin iç hafızaya yazılır.\"",
+   "sfx": [
+    {
+     "n": "glint",
+     "w": "iç",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "nereye",
+   "look": "warm",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur donup kaldı."
+    },
+    {
+     "v": "A",
+     "t": "\"Nereye yazılır?\""
+    }
+   ],
+   "say": "Arthur donup kaldı. \"Nereye yazılır?\"",
+   "sfx": []
+  },
+  {
+   "id": "icine",
+   "look": "warm",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "W",
+     "t": "\"Boynundaki halkanın içine. Kimse görmez. Sıfıra indiğinde kilit devreye girmez, onun yerine içerideki sayı yanar."
+    }
+   ],
+   "say": "\"Boynundaki halkanın içine. Kimse görmez. Sıfıra indiğinde kilit devreye girmez, onun yerine içerideki sayı yanar.",
+   "sfx": [
+    {
+     "n": "cark",
+     "at": 0.2,
+     "v": 0.5
+    },
+    {
+     "n": "glint",
+     "w": "yanar",
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "zenginbilir",
+   "look": "indoor",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "W",
+     "t": "Zenginlerin çocukları bunu bilir. Televizyondaki adamlar gişeden aldıkları kelimelerle konuşmuyor, kendi birikimlerini harcıyorlar."
+    }
+   ],
+   "say": "Zenginlerin çocukları bunu bilir. Televizyondaki adamlar gişeden aldıkları kelimelerle konuşmuyor, kendi birikimlerini harcıyorlar.",
+   "sfx": [
+    {
+     "n": "kahkaha",
+     "at": 0.3,
+     "v": 0.3
+    },
+    {
+     "n": "whoosh",
+     "w": "televizyondaki",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "yoksul",
+   "look": "night",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "W",
+     "t": "Yoksullara da 'sabah silinir' diye tabela asıyorlar ki millet akşamdan gişeye koşsun, birikimini sıfırlasın. Bir kez bile satarsan iç hafıza silinir.\""
+    }
+   ],
+   "say": "Yoksullara da 'sabah silinir' diye tabela asıyorlar ki millet akşamdan gişeye koşsun, birikimini sıfırlasın. Bir kez bile satarsan iç hafıza silinir.\"",
+   "sfx": [
+    {
+     "n": "knock",
+     "w": "tabela",
+     "v": 0.6
+    },
+    {
+     "n": "run",
+     "w": "koşsun",
+     "d": 1.2,
+     "v": 0.5
+    },
+    {
+     "n": "buzz",
+     "at": -1,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "pekisen",
+   "look": "warm",
+   "gap": 0.8,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur'un gözleri deftere, sonra dedesinin boynuna kaydı."
+    },
+    {
+     "v": "A",
+     "t": "\"Peki sen?\""
+    }
+   ],
+   "say": "Arthur'un gözleri deftere, sonra dedesinin boynuna kaydı. \"Peki sen?\"",
+   "sfx": [],
+   "music": {
+    "at": 0,
+    "to": "huzun"
+   }
+  },
+  {
+   "id": "hastalandi",
+   "look": "warm",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Walter acı acı gülümsedi."
+    },
+    {
+     "v": "W",
+     "t": "\"Sen hastalandığında yirmi beş yıllık birikimim vardı. İlaç parasını denkleştiremeyince gişeye gittim. İlk kelimeyi sattığım an hepsi silindi."
+    }
+   ],
+   "say": "Walter acı acı gülümsedi. \"Sen hastalandığında yirmi beş yıllık birikimim vardı. İlaç parasını denkleştiremeyince gişeye gittim. İlk kelimeyi sattığım an hepsi silindi.",
+   "sfx": [
+    {
+     "n": "kasa",
+     "w": "sattığım",
+     "v": 0.4
+    },
+    {
+     "n": "silin",
+     "w": "hepsi",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "pisman",
+   "look": "warm",
+   "gap": 1.1,
+   "parts": [
+    {
+     "v": "W",
+     "t": "Pişman değilim. Ama senin on yılın duruyor.\""
+    }
+   ],
+   "say": "Pişman değilim. Ama senin on yılın duruyor.\"",
+   "sfx": [],
+   "music": {
+    "at": -1.3,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "hesap",
+   "look": "warm",
+   "gap": 0.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur yutkundu. Kalbi küt küt atmaya başladı. Hızlıca hesap yaptı."
+    }
+   ],
+   "say": "Arthur yutkundu. Kalbi küt küt atmaya başladı. Hızlıca hesap yaptı.",
+   "sfx": [
+    {
+     "n": "heart",
+     "w": "kalbi"
+    },
+    {
+     "n": "heart",
+     "w": "küt",
+     "at": 0.6
+    },
+    {
+     "n": "heart",
+     "w": "hızlıca"
+    }
+   ],
+   "music": "gerilim"
+  },
+  {
+   "id": "hesap2",
+   "look": "warm",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "On yıl, yaklaşık üç bin altı yüz elli gün ederdi. Yuvarlak hesap üç bin altı yüz gün olsun. Her gün en az dokuz yüz kelime kenara koyduysa..."
+    }
+   ],
+   "say": "On yıl, yaklaşık üç bin altı yüz elli gün ederdi. Yuvarlak hesap üç bin altı yüz gün olsun. Her gün en az dokuz yüz kelime kenara koyduysa...",
+   "sfx": [
+    {
+     "n": "kalem",
+     "at": 0.3
+    },
+    {
+     "n": "kalem",
+     "w": "yuvarlak"
+    },
+    {
+     "n": "kalem",
+     "w": "her"
+    }
+   ]
+  },
+  {
+   "id": "ucmilyon",
+   "look": "warm",
+   "gap": 1,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Bu, üç milyon iki yüz kırk binden fazla kelime demekti. Üç milyon!"
+    }
+   ],
+   "say": "Bu, üç milyon iki yüz kırk binden fazla kelime demekti. Üç milyon!",
+   "sfx": [
+    {
+     "n": "riser",
+     "at": 0,
+     "d": 1.2,
+     "v": 0.4
+    },
+    {
+     "n": "boom",
+     "at": -1.9,
+     "v": 0.7
+    }
+   ],
+   "music": {
+    "at": -1,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "yarin",
+   "look": "warm",
+   "gap": 1,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Walter elini defterin üzerine koydu."
+    },
+    {
+     "v": "W",
+     "t": "\"Yarın akşam sekizde kürsüye çıkacaksın. Sıfıra inince korkma. Nefes al ve okumaya devam et.\""
+    }
+   ],
+   "say": "Walter elini defterin üzerine koydu. \"Yarın akşam sekizde kürsüye çıkacaksın. Sıfıra inince korkma. Nefes al ve okumaya devam et.\"",
+   "sfx": [
+    {
+     "n": "thud",
+     "w": "üzerine",
+     "v": 0.4
+    }
+   ],
+   "music": "umut"
+  },
+  {
+   "id": "meydan",
+   "look": "dusk",
+   "gap": 0.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Perşembe akşamı saat sekize çeyrek kala Alt Mahalle meydanı tıklım tıklımdı."
+    }
+   ],
+   "say": "Perşembe akşamı saat sekize çeyrek kala Alt Mahalle meydanı tıklım tıklımdı.",
+   "sfx": [
+    {
+     "n": "crowd",
+     "at": 0,
+     "d": 6,
+     "v": 0.4
+    },
+    {
+     "n": "gong",
+     "at": 0.3,
+     "v": 0.5
+    }
+   ],
+   "music": "gerilim"
+  },
+  {
+   "id": "cogukirmizi",
+   "look": "dusk",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Çoğu kişinin boynundaki ışık kırmızıydı. Ya gün içinde bağırıp kelimelerini bitirmişler ya da iki kat paraya kanıp gişede satmışlardı."
+    }
+   ],
+   "say": "Çoğu kişinin boynundaki ışık kırmızıydı. Ya gün içinde bağırıp kelimelerini bitirmişler ya da iki kat paraya kanıp gişede satmışlardı.",
+   "sfx": [
+    {
+     "n": "beep1",
+     "w": "ışık",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "noraon",
+   "look": "dusk",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Nora en ön sırada Walter'ın koluna girmiş, endişeyle sahneye bakıyordu."
+    }
+   ],
+   "say": "Nora en ön sırada Walter'ın koluna girmiş, endişeyle sahneye bakıyordu.",
+   "sfx": []
+  },
+  {
+   "id": "kursu",
+   "look": "dusk",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur tahta merdivenleri çıkıp pirinç kürsünün arkasına geçti. Cam muhafazasından çıkarılan kuruluş tüzüğü önünde açık duruyordu."
+    }
+   ],
+   "say": "Arthur tahta merdivenleri çıkıp pirinç kürsünün arkasına geçti. Cam muhafazasından çıkarılan kuruluş tüzüğü önünde açık duruyordu.",
+   "sfx": [
+    {
+     "n": "tahta",
+     "at": 0,
+     "d": 2,
+     "v": 0.9
+    },
+    {
+     "n": "kagit",
+     "w": "açık",
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "balkon",
+   "look": "dusk",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Belediye binasının balkonunda Başkan Vance ve altı avukatı vardı. Her avukatın sayacında gişeden yeni alınmış binlerce kelime hazır bekliyordu."
+    }
+   ],
+   "say": "Belediye binasının balkonunda Başkan Vance ve altı avukatı vardı. Her avukatın sayacında gişeden yeni alınmış binlerce kelime hazır bekliyordu.",
+   "sfx": [
+    {
+     "n": "beep1",
+     "w": "binlerce",
+     "v": 0.5
+    }
+   ],
+   "music": "karanlik"
+  },
+  {
+   "id": "cesur",
+   "look": "dusk",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Vance mikrofonuna eğilip gülümsedi:"
+    },
+    {
+     "v": "V",
+     "t": "\"Bir cesurumuz daha çıktı. Bakalım kaç dakika sürecek?\""
+    }
+   ],
+   "say": "Vance mikrofonuna eğilip gülümsedi: \"Bir cesurumuz daha çıktı. Bakalım kaç dakika sürecek?\"",
+   "sfx": [
+    {
+     "n": "cizirti",
+     "at": 0.8,
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "ilkcumle",
+   "look": "dusk",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur boğazını temizledi ve tüzüğün ilk cümlesini okudu. Sesi meydandaki hoparlörlerde yankılandı."
+    }
+   ],
+   "say": "Arthur boğazını temizledi ve tüzüğün ilk cümlesini okudu. Sesi meydandaki hoparlörlerde yankılandı.",
+   "sfx": [
+    {
+     "n": "ohom",
+     "at": 0.4,
+     "v": 0.5
+    },
+    {
+     "n": "cizirti",
+     "w": "hoparlörlerde",
+     "v": 0.3
+    }
+   ],
+   "music": "gerilim"
+  },
+  {
+   "id": "inmeye",
+   "look": "dusk",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Boynundaki beyaz sayılar inmeye başladı: 999, 998, 997."
+    }
+   ],
+   "say": "Boynundaki beyaz sayılar inmeye başladı: 999, 998, 997.",
+   "sfx": [
+    {
+     "n": "tick",
+     "w": "999",
+     "v": 1.2
+    },
+    {
+     "n": "tick",
+     "w": "998",
+     "v": 1.2
+    },
+    {
+     "n": "tick",
+     "w": "997",
+     "v": 1.2
+    }
+   ]
+  },
+  {
+   "id": "besyuz",
+   "look": "dusk",
+   "gap": 0.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Kimse kıpırdamıyordu. Arthur sakin bir tonda sayfaları çevirdi. Beş yüzüncü kelimede avukatlar devreye girdi."
+    }
+   ],
+   "say": "Kimse kıpırdamıyordu. Arthur sakin bir tonda sayfaları çevirdi. Beş yüzüncü kelimede avukatlar devreye girdi.",
+   "sfx": [
+    {
+     "n": "kagit",
+     "w": "çevirdi"
+    },
+    {
+     "n": "beep1",
+     "w": "avukatlar",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "itiraz",
+   "look": "dusk",
+   "gap": 0.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur kurallar gereği her itirazı yanıtlamak zorundaydı. Bir avukat üçüncü maddeyi sordu. Bir başkası yüz yıl önceki imza tarihini sorguladı."
+    }
+   ],
+   "say": "Arthur kurallar gereği her itirazı yanıtlamak zorundaydı. Bir avukat üçüncü maddeyi sordu. Bir başkası yüz yıl önceki imza tarihini sorguladı.",
+   "sfx": [
+    {
+     "n": "whip",
+     "w": "bir",
+     "v": 0.4
+    },
+    {
+     "n": "whip",
+     "w": "başkası",
+     "v": 0.4
+    }
+   ],
+   "music": "kosu"
+  },
+  {
+   "id": "ikiavukat",
+   "look": "dusk",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "İki avukat arka arkaya aynı cümleyi tekrarlatıp durdu. Amaçları belliydi: Arthur'un bin kelimesini erkenden bitirmek."
+    }
+   ],
+   "say": "İki avukat arka arkaya aynı cümleyi tekrarlatıp durdu. Amaçları belliydi: Arthur'un bin kelimesini erkenden bitirmek.",
+   "sfx": [
+    {
+     "n": "babil",
+     "at": 0,
+     "d": 2.8,
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "hizla",
+   "look": "dusk",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur her soruya kısa ve net cevap verip okumaya döndü. Sayılar hızla düştü. 200. 120. 40."
+    }
+   ],
+   "say": "Arthur her soruya kısa ve net cevap verip okumaya döndü. Sayılar hızla düştü. 200. 120. 40.",
+   "sfx": [
+    {
+     "n": "thud",
+     "w": "200",
+     "v": 0.7
+    },
+    {
+     "n": "thud",
+     "w": "120",
+     "v": 0.8
+    },
+    {
+     "n": "thud",
+     "w": "40",
+     "v": 1
+    }
+   ],
+   "music": {
+    "at": 0,
+    "to": "gerilim"
+   }
+  },
+  {
+   "id": "alkis",
+   "look": "dusk",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Başkan Vance balkonun korkuluğuna yaklaştı ve ağır ağır alkışlamaya başladı."
+    }
+   ],
+   "say": "Başkan Vance balkonun korkuluğuna yaklaştı ve ağır ağır alkışlamaya başladı.",
+   "sfx": [
+    {
+     "n": "alkis1",
+     "w": "ağır"
+    },
+    {
+     "n": "alkis1",
+     "w": "ağır",
+     "at": 0.75
+    },
+    {
+     "n": "alkis1",
+     "w": "ağır",
+     "at": 1.5
+    },
+    {
+     "n": "alkis1",
+     "w": "ağır",
+     "at": 2.2
+    }
+   ],
+   "music": {
+    "at": 0,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "guzel",
+   "look": "dusk",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "V",
+     "t": "\"Güzel denedin delikanlı,\""
+    },
+    {
+     "v": "N",
+     "t": "dedi mikrofona."
+    },
+    {
+     "v": "V",
+     "t": "\"Ama önünde daha on sayfa var. Deden gibi sen de birazdan susacaksın.\""
+    }
+   ],
+   "say": "\"Güzel denedin delikanlı,\" dedi mikrofona. \"Ama önünde daha on sayfa var. Deden gibi sen de birazdan susacaksın.\"",
+   "sfx": [],
+   "music": "karanlik"
+  },
+  {
+   "id": "ic",
+   "look": "dusk",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Meydandan derin bir iç çekiş yükseldi. Nora gözlerini kapattı."
+    }
+   ],
+   "say": "Meydandan derin bir iç çekiş yükseldi. Nora gözlerini kapattı.",
+   "sfx": [
+    {
+     "n": "iccek",
+     "at": 0.5,
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "uciki",
+   "look": "dusk",
+   "gap": 1,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Sayaçta son sayılar göründü: 3, 2, 1, 0."
+    }
+   ],
+   "say": "Sayaçta son sayılar göründü: 3, 2, 1, 0.",
+   "sfx": [
+    {
+     "n": "heart",
+     "w": "3"
+    },
+    {
+     "n": "heart",
+     "w": "2"
+    },
+    {
+     "n": "heart",
+     "w": "1"
+    },
+    {
+     "n": "boom",
+     "w": "0",
+     "v": 0.7
+    }
+   ],
+   "music": {
+    "at": -1.4,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "sustu",
+   "look": "dusk",
+   "gap": 0.8,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Herkes sustu. Güvenlik görevlileri sahneye doğru bir adım attı. Vance zaferle gülümsüyordu."
+    }
+   ],
+   "say": "Herkes sustu. Güvenlik görevlileri sahneye doğru bir adım attı. Vance zaferle gülümsüyordu.",
+   "sfx": [
+    {
+     "n": "wind",
+     "at": 0,
+     "d": 7,
+     "v": 0.6
+    },
+    {
+     "n": "step",
+     "w": "adım",
+     "v": 1.1
+    }
+   ]
+  },
+  {
+   "id": "nefesaldi",
+   "look": "dusk",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur derin bir nefes aldı, parmağını bir sonraki satıra koydu ve sesini hiç alçaltmadan okumaya devam etti."
+    }
+   ],
+   "say": "Arthur derin bir nefes aldı, parmağını bir sonraki satıra koydu ve sesini hiç alçaltmadan okumaya devam etti.",
+   "sfx": [
+    {
+     "n": "iccek",
+     "at": 0.3,
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "yanmadi",
+   "look": "dusk",
+   "gap": 0.9,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Kırmızı ışık yanmadı. Boğazı kilitlenmedi."
+    }
+   ],
+   "say": "Kırmızı ışık yanmadı. Boğazı kilitlenmedi.",
+   "sfx": [
+    {
+     "n": "heart",
+     "at": 0.1
+    },
+    {
+     "n": "heart",
+     "at": 1
+    },
+    {
+     "n": "heart",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "id": "altin",
+   "look": "dusk",
+   "gap": 1.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Meydandaki dev ekran Arthur'un boynuna yaklaştı. Beyaz sıfır söndü ve metal halkanın bütün ön yüzünde yedi haneli, altın sarısı bir sayı yandı: 3.241.480."
+    }
+   ],
+   "say": "Meydandaki dev ekran Arthur'un boynuna yaklaştı. Beyaz sıfır söndü ve metal halkanın bütün ön yüzünde yedi haneli, altın sarısı bir sayı yandı: 3.241.480.",
+   "sfx": [
+    {
+     "n": "riser",
+     "w": "metal",
+     "d": 2.6,
+     "v": 0.5
+    },
+    {
+     "n": "altin",
+     "w": "altın"
+    },
+    {
+     "n": "boom",
+     "w": "3.241",
+     "v": 0.6
+    }
+   ],
+   "music": {
+    "w": "3.241",
+    "at": -0.1,
+    "to": "zafer"
+   }
+  },
+  {
+   "id": "birkelime",
+   "look": "dusk",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur bir kelime daha okudu. Sayı 3.241.479 oldu."
+    }
+   ],
+   "say": "Arthur bir kelime daha okudu. Sayı 3.241.479 oldu.",
+   "sfx": [
+    {
+     "n": "tick",
+     "w": "3.241",
+     "v": 1.4
+    }
+   ]
+  },
+  {
+   "id": "buz",
+   "look": "dusk",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Meydan buz kesti. Alt Mahalle'de kimse o halkalarda yedi haneli bir ekran olduğunu bilmiyordu."
+    }
+   ],
+   "say": "Meydan buz kesti. Alt Mahalle'de kimse o halkalarda yedi haneli bir ekran olduğunu bilmiyordu.",
+   "sfx": [
+    {
+     "n": "iccek",
+     "at": 0.1,
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "mikrofon",
+   "look": "dusk",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Başkan Vance'in gülümsemesi yüzünde dondu, mikrofon elinden kayıp düştü."
+    }
+   ],
+   "say": "Başkan Vance'in gülümsemesi yüzünde dondu, mikrofon elinden kayıp düştü.",
+   "sfx": [
+    {
+     "n": "mikdus",
+     "w": "düştü"
+    }
+   ],
+   "music": {
+    "at": -0.9,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "imkansiz",
+   "look": "dusk",
+   "gap": 0.8,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Avukatlardan biri ekrana yaklaşıp gözlüğünü düzeltti:"
+    },
+    {
+     "v": "L",
+     "t": "\"Bu imkânsız...\""
+    }
+   ],
+   "say": "Avukatlardan biri ekrana yaklaşıp gözlüğünü düzeltti: \"Bu imkânsız...\"",
+   "sfx": [
+    {
+     "n": "glint",
+     "w": "gözlüğünü",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "durmadi",
+   "look": "night",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur durmadı. Bir buçuk saat boyunca koruma maddesini tek bir harf atlamadan okudu, her soruyu tek tek cevapladı."
+    }
+   ],
+   "say": "Arthur durmadı. Bir buçuk saat boyunca koruma maddesini tek bir harf atlamadan okudu, her soruyu tek tek cevapladı.",
+   "sfx": [
+    {
+     "n": "kagit",
+     "at": 0.3
+    },
+    {
+     "n": "kagit",
+     "w": "koruma"
+    },
+    {
+     "n": "kagit",
+     "w": "soruyu"
+    }
+   ],
+   "music": "zafer"
+  },
+  {
+   "id": "defterc",
+   "look": "night",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Madde bitince tüzüğü kenara koyup dedesinin deri kaplı defterini çıkardı."
+    }
+   ],
+   "say": "Madde bitince tüzüğü kenara koyup dedesinin deri kaplı defterini çıkardı.",
+   "sfx": [
+    {
+     "n": "surt",
+     "w": "kenara",
+     "v": 0.5
+    },
+    {
+     "n": "thud",
+     "w": "defterini",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "bitmedi",
+   "look": "night",
+   "gap": 1,
+   "parts": [
+    {
+     "v": "A",
+     "t": "\"Bitmedi,\""
+    },
+    {
+     "v": "N",
+     "t": "dedi."
+    }
+   ],
+   "say": "\"Bitmedi,\" dedi.",
+   "sfx": [],
+   "music": {
+    "at": 0,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "gercek",
+   "look": "night",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Ve şehir, gerçeği ilk kez bütün hoparlörlerden duydu. Arthur saat kulesindeki planları ve gişelerde birikimlerin nasıl silindiğini anlattı."
+    }
+   ],
+   "say": "Ve şehir, gerçeği ilk kez bütün hoparlörlerden duydu. Arthur saat kulesindeki planları ve gişelerde birikimlerin nasıl silindiğini anlattı.",
+   "sfx": [
+    {
+     "n": "cizirti",
+     "at": 0.3,
+     "v": 0.4
+    }
+   ],
+   "music": "zafer"
+  },
+  {
+   "id": "gercek2",
+   "look": "night",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Başkan Vance ile meclis üyelerinin kendi çocuklarını neden bu masala inandırmadığını açıkladı. Defterdeki sayıları, tarihleri ve imza sahiplerini tek tek okudu."
+    }
+   ],
+   "say": "Başkan Vance ile meclis üyelerinin kendi çocuklarını neden bu masala inandırmadığını açıkladı. Defterdeki sayıları, tarihleri ve imza sahiplerini tek tek okudu.",
+   "sfx": [
+    {
+     "n": "kagit",
+     "w": "defterdeki"
+    }
+   ]
+  },
+  {
+   "id": "yuzdebir",
+   "look": "night",
+   "gap": 0.9,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Konuşması bittiğinde boynundaki altın sayı 3.229.410'u gösteriyordu. Üç milyondan fazla kelimenin yüzde birini bile harcamamıştı."
+    }
+   ],
+   "say": "Konuşması bittiğinde boynundaki altın sayı 3.229.410'u gösteriyordu. Üç milyondan fazla kelimenin yüzde birini bile harcamamıştı.",
+   "sfx": [
+    {
+     "n": "altin",
+     "w": "3.229",
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "guvenlik",
+   "look": "night",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Saat ona doğru güvenlik görevlileri silahlarını ve coplarını indirip birbirlerine baktı. Çoğunun boynundaki ışık kırmızı yanıyordu, çünkü Vance onlara maaşlarını kelimelerini satmaları şartıyla ödüyordu."
+    }
+   ],
+   "say": "Saat ona doğru güvenlik görevlileri silahlarını ve coplarını indirip birbirlerine baktı. Çoğunun boynundaki ışık kırmızı yanıyordu, çünkü Vance onlara maaşlarını kelimelerini satmaları şartıyla ödüyordu.",
+   "sfx": [
+    {
+     "n": "tahtadus",
+     "w": "indirip",
+     "v": 0.7
+    },
+    {
+     "n": "beep1",
+     "w": "kırmızı",
+     "v": 0.5
+    }
+   ],
+   "music": "umut"
+  },
+  {
+   "id": "iptal",
+   "look": "night",
+   "gap": 0.7,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Alt Mahalle'deki yıkım o gece resmen iptal edildi."
+    }
+   ],
+   "say": "Alt Mahalle'deki yıkım o gece resmen iptal edildi.",
+   "sfx": [
+    {
+     "n": "gavel",
+     "w": "iptal"
+    },
+    {
+     "n": "cheer",
+     "w": "edildi",
+     "d": 2.4,
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "sivisti",
+   "look": "night",
+   "gap": 0.4,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Başkan Vance balkon kapısından kimseye görünmeden sıvıştı."
+    }
+   ],
+   "say": "Başkan Vance balkon kapısından kimseye görünmeden sıvıştı.",
+   "sfx": [
+    {
+     "n": "door",
+     "at": 0.8,
+     "v": 0.5
+    },
+    {
+     "n": "steps",
+     "at": 1.3,
+     "d": 1.6,
+     "v": 0.5
+    }
+   ],
+   "music": "sinsi"
+  },
+  {
+   "id": "istifa",
+   "look": "morning",
+   "gap": 0.9,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Ertesi gün avukatları da istifa dilekçelerini bırakıp şehirden ayrıldı. Ellerindeki kelimeler itibarlarını kurtarmaya yetmiyordu."
+    }
+   ],
+   "say": "Ertesi gün avukatları da istifa dilekçelerini bırakıp şehirden ayrıldı. Ellerindeki kelimeler itibarlarını kurtarmaya yetmiyordu.",
+   "sfx": [
+    {
+     "n": "kagit",
+     "w": "dilekçelerini"
+    },
+    {
+     "n": "engine",
+     "w": "şehirden",
+     "d": 2.5,
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "sokuldu",
+   "look": "day",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "İki hafta sonra şehrin her köşesindeki sarı tabelalar söküldü."
+    }
+   ],
+   "say": "İki hafta sonra şehrin her köşesindeki sarı tabelalar söküldü.",
+   "sfx": [
+    {
+     "n": "gicir",
+     "at": 1,
+     "v": 0.5
+    },
+    {
+     "n": "crash",
+     "w": "söküldü",
+     "v": 0.5
+    }
+   ],
+   "music": "umut"
+  },
+  {
+   "id": "tartiyordu",
+   "look": "day",
+   "gap": 0.6,
+   "parts": [
+    {
+     "v": "N",
+     "t": "İnsanlar artık gişelere koşmuyor, konuşurken cümlelerini tartıyordu. Birbirlerine bağırmak yerine sessizliklerini bir hazine gibi saklıyorlardı."
+    }
+   ],
+   "say": "İnsanlar artık gişelere koşmuyor, konuşurken cümlelerini tartıyordu. Birbirlerine bağırmak yerine sessizliklerini bir hazine gibi saklıyorlardı.",
+   "sfx": [
+    {
+     "n": "glint",
+     "w": "hazine",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "cumartesi",
+   "look": "sunset",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Bir cumartesi öğleden sonra Arthur alt kattaki fırına indi. Nora iki sıcak çay alıp pencere kenarındaki masaya oturdu."
+    }
+   ],
+   "say": "Bir cumartesi öğleden sonra Arthur alt kattaki fırına indi. Nora iki sıcak çay alıp pencere kenarındaki masaya oturdu.",
+   "sfx": [
+    {
+     "n": "zil",
+     "at": 0.2,
+     "v": 0.5
+    },
+    {
+     "n": "clink",
+     "w": "çay",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "soyleyecek",
+   "look": "sunset",
+   "gap": 0.8,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur'un boynunda hafifçe parlayan altın sayılara bakıp güldü:"
+    },
+    {
+     "v": "R",
+     "t": "\"Yıllardır bana peçeteye tek kelime yazıp durdun. Şimdi söyleyecek bir şeyin var mı?\""
+    }
+   ],
+   "say": "Arthur'un boynunda hafifçe parlayan altın sayılara bakıp güldü: \"Yıllardır bana peçeteye tek kelime yazıp durdun. Şimdi söyleyecek bir şeyin var mı?\"",
+   "sfx": []
+  },
+  {
+   "id": "yudum",
+   "look": "sunset",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Arthur çayından bir yudum aldı. İlk kez sayacına bakmadan, acele etmeden konuşmaya başladı."
+    }
+   ],
+   "say": "Arthur çayından bir yudum aldı. İlk kez sayacına bakmadan, acele etmeden konuşmaya başladı.",
+   "sfx": [
+    {
+     "n": "slurp",
+     "w": "yudum",
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "hicsusmadi",
+   "look": "dusk",
+   "gap": 2,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Hava kararana kadar da hiç susmadı."
+    }
+   ],
+   "say": "Hava kararana kadar da hiç susmadı.",
+   "sfx": [
+    {
+     "n": "babil",
+     "w": "susmadı",
+     "d": 2.4,
+     "v": 0.3
+    }
+   ]
+  },
+  {
+   "id": "soru1",
+   "look": "night",
+   "gap": 0.5,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Sen bu şehirde yaşasaydın ne yapardın?"
+    }
+   ],
+   "say": "Sen bu şehirde yaşasaydın ne yapardın?",
+   "sfx": [
+    {
+     "n": "wind",
+     "at": 0,
+     "d": 4,
+     "v": 0.4
+    }
+   ],
+   "music": "gizem"
+  },
+  {
+   "id": "soru2",
+   "look": "night",
+   "gap": 3.2,
+   "parts": [
+    {
+     "v": "N",
+     "t": "Kalan kelimelerini her akşam satar mıydın, yoksa on yıl susup sıranın sana gelmesini mi beklerdin?"
+    }
+   ],
+   "say": "Kalan kelimelerini her akşam satar mıydın, yoksa on yıl susup sıranın sana gelmesini mi beklerdin?",
+   "sfx": [
+    {
+     "n": "click",
+     "at": -2.7,
+     "v": 1.2
+    },
+    {
+     "n": "ding",
+     "at": -2.55,
+     "v": 0.5
+    }
+   ],
+   "music": {
+    "at": -2.6,
+    "to": "son"
+   }
+  }
+ ]
+}
