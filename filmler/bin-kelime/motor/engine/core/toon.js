@@ -149,9 +149,9 @@ void main(){
   #endif
   vec3 base=uColor*vCol; float a=uOpacity, mk=1.; float ink=uInk; float id=uId; float flat_=uFlat; vec3 N=normalize(vN)*(gl_FrontFacing?1.:-1.);
   /*SURFACE*/
-  ivec2 sz=textureSize(uCacheD,0); vec2 q=(vPrev.xy/vPrev.w*.5+.5)*vec2(sz); ivec2 b=ivec2(floor(q)), hi=sz-1;
+  ivec2 sz=textureSize(uCacheD,0); vec2 q=(vPrev.xy/vPrev.w*.5+.5)*vec2(sz); q=clamp(q,vec2(.5),vec2(sz)-.5); ivec2 b=ivec2(floor(q)), hi=sz-1; // a strip that just came in from outside continues the paint at the picture edge
   #define SAME(o) (floor(texelFetch(uCacheD,clamp(b+o,ivec2(0),hi),0).x)==floor(id)?1.:0.)
-  float w0=SAME(ivec2(0)), w1=SAME(ivec2(3,1)), w2=SAME(ivec2(-3,-1)), w3=SAME(ivec2(-1,5)), w4=SAME(ivec2(1,-5)); vec2 o=w0>.5?vec2(0.):w1>.5?vec2(3.,1.):w2>.5?vec2(-3.,-1.):w3>.5?vec2(-1.,5.):vec2(1.,-5.); float ok=max(max(w0,max(w1,w2)),max(w3,w4))*step(.01,vPrev.w)*step(0.,q.x)*step(0.,q.y)*step(q.x,float(sz.x))*step(q.y,float(sz.y));
+  float w0=SAME(ivec2(0)), w1=SAME(ivec2(3,1)), w2=SAME(ivec2(-3,-1)), w3=SAME(ivec2(-1,5)), w4=SAME(ivec2(1,-5)); vec2 o=w0>.5?vec2(0.):w1>.5?vec2(3.,1.):w2>.5?vec2(-3.,-1.):w3>.5?vec2(-1.,5.):vec2(1.,-5.); float ok=max(max(w0,max(w1,w2)),max(w3,w4))*step(.01,vPrev.w);
   float fog=smoothstep(uFogRange.x,uFogRange.y,vZ); vec3 far_=mix(base*mix(uShade,uKey,.8),uFog,fog*.92*uFogK);
   o0=vec4(mix(far_,textureLod(uCacheC,(q+o)/vec2(sz),0.).rgb,ok),1.);
   o1=vec4(id+ink*.01, vZ, N.x*.5+.5+floor((N.y*.5+.5)*255.)*2., fog);

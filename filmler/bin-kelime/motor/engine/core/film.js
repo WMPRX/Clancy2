@@ -53,10 +53,11 @@ export class Film {
     const L = this.eval(a).clone(), far = x.cam.position.clone().add(L.clone().sub(x.cam.position).multiplyScalar(3)).add(V3([1, 1, 0])), p0 = pr(L), q0 = pr(far), t0 = tracks(); this.eval(b); const t1 = tracks(); const p1 = pr(L), q1 = pr(far); const mv = Math.max(Math.hypot(p1[0] - p0[0], p1[1] - p0[1]), Math.hypot(q1[0] - q0[0], q1[1] - q0[1]), x.st.motion * this.H / 1080, ...t0.map((p, i) => p && t1[i] ? Math.hypot(p[0] - t1[i][0], p[1] - t1[i][1]) : 0)); // fastest thing on screen decides the sub-frame count
     // work shared between neighbouring frames: surfaces keep their painted colour while they barely move, an almost still picture also shares its samples
     const l = this.eval(T); const iz = this.iz(), old = this.son, near = this.hizli !== false && !o.full && !o.n && old && old.k === k && old.i === i - 1 && T - 1 / this.fps >= sc.t0, go = near ? iz.fark(old.iz) : 1e9, gs = near && old.s ? iz.fark(old.s.iz) : 1e9, H = this.H / 1080;
-    const slow = go < .8 * H && mv < 1.6 * H && x.st.motion === 0, reuse = gs < (slow ? 1.5 : 6) * H && old.s.yas < (slow ? 3 : 1);
+    const slow = go < .8 * H && mv < 1.6 * H && x.st.motion === 0, reuse = gs < 3 * H && old.s.yas < 1;
     const n = o.n ?? (slow ? 2 : Math.round(clamp(Math.ceil(mv / (7 * H)), this.nMin, this.nMax))), still = mv < .6 && x.st.motion === 0, j0 = slow ? (old.j ?? 0) : 0; R.begin(slow); R.shadowRange = x.st.range; R.ink.material.uniforms.uInkMul.value = x.st.ink;
-    if (!reuse) R.shade(x.scene, x.cam, V3(x.st.focus ?? [l.x, 0, l.z]), o.full);
-    this.son = { k, i, iz, j: (j0 + 2) % 4, s: reuse ? { iz: old.s.iz, yas: old.s.yas + 1 } : { iz, yas: 0 } };
+    // painted halfway between this frame and the next, so both sit equally far from it and the texture never pulses from frame to frame
+    let si = iz; if (!reuse) { let m = l; const Ts = T + .5 / this.fps, cift = this.hizli !== false && !o.full && !o.n && Ts < sc.t1 - 1e-4; if (cift) { m = this.eval(Ts); si = this.iz(); if (si.fark(iz) >= 3 * H) { m = this.eval(T); si = iz; } } R.shade(x.scene, x.cam, V3(x.st.focus ?? [m.x, 0, m.z]), o.full); if (si !== iz) this.eval(T); }
+    this.son = { k, i, iz, j: (j0 + 2) % 4, s: reuse ? { iz: old.s.iz, yas: old.s.yas + 1 } : { iz: si, yas: 0 } };
     for (let s = 0; s < n; s++) { const q = s + j0; if (!still) this.eval(clamp(a + (b - a) * (n > 1 ? s / (n - 1) : .5), sc.t0, sc.t1 - 1e-4)); R.sub(x.scene, x.cam, ((q * .754877) % 1) - .5, ((q * .569840 + .3) % 1) - .5, q); }
     if (!still) this.eval(T);
     const g = R.grade.material.uniforms, st = x.st; g.uSpeed.value = st.speed; g.uSpeedC.value.set(...st.speedC); g.uFlash.value = st.flash; g.uFade.value = st.fade; R.end();
