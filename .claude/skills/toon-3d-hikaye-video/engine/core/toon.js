@@ -94,21 +94,22 @@ void main(){
   #endif
   if(uPass>.5){ o0=vec4(gl_FragCoord.z,0.,0.,1.); o1=vec4(0.); return; }
   /*DETAIL*/
+  vec3 c=base; if(uGlow<1.){ // a fully glowing surface shows its own colour: no light, shadow or paint to work out
   // gouache: broad blotches + dry-brush streaks, fixed to the object so nothing swims
   vec3 q=vO*uPaintScale; float blot=texture(uFbm,(q*1.6+id*3.7)/16.).r, streak=texture(uFbm,(q*vec3(2.2,9.,2.2)+id)/16.).r;
   float paint=((blot-.5)*.15+(streak-.5)*.045)*uPaint*(1.-flat_);
-  float nl=dot(Nb,uSun); float sh=mix(1.,shadow(vW,N),uRecv);
-  float lit=smoothstep(-.10,.26,nl+(blot-.5)*.22)*sh;           // one soft step, edge broken up by the paint
+  float nl=dot(Nb,uSun); float lit=smoothstep(-.10,.26,nl+(blot-.5)*.22); if(lit>0.&&uRecv>0.) lit*=mix(1.,shadow(vW,N),uRecv); // a side turned away from the sun needs no shadow lookup
+           // one soft step, edge broken up by the paint
   lit=mix(lit,1.,max(flat_,uSoft));
   vec3 amb=mix(uAmbBot,uAmbTop,N.y*.5+.5);
-  vec3 c=base*mix(uShade,uKey,lit)*mix(amb,vec3(1.),flat_*.6);
+  c=base*mix(uShade,uKey,lit)*mix(amb,vec3(1.),flat_*.6);
   c*=1.+paint; c+=paint*.12*vec3(.5,.1,-.4);                     // warm in the light blotches, cool in the dark
   float rel=mix((Nb.y-N.y)*.45,dot(Nb-N,uSun),lit); c*=1.+clamp(rel*1.15,-.42,.42)*(1.-flat_); c+=addc*mix(.45,1.,lit);   // relief stays readable in full light and in shade
   vec3 V=normalize(cameraPosition-vW);
   float rim=pow(1.-max(dot(N,V),0.),3.)*(1.-flat_); c+=rim*lit*.10*uKey;
   if(glo>0.){vec3 hv=normalize(V+uSun); c+=glo*smoothstep(.93,.97,max(dot(Nb,hv),0.)+(streak-.5)*.05)*lit;}
   for(int i=0;i<uLamps;i++){vec3 d=uLampPos[i].xyz-vW; float r=uLampPos[i].w; float k=max(0.,1.-length(d)/r); k*=k; c+=base*uLampCol[i]*k*(.55+.45*max(dot(N,normalize(d)),0.));}
-  c=mix(c,base,uGlow);
+  c=mix(c,base,uGlow); }
   float fog=smoothstep(uFogRange.x,uFogRange.y,vZ); c=mix(c,uFog,fog*.92*uFogK);
   o0=vec4(c,a);
   #ifdef TRANS
@@ -195,7 +196,7 @@ export class ToonRenderer {
       { blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor, transparent: true });
     this.grade = pass(GRADE, { tC: { value: this.acc.texture }, uN: { value: 1 }, uVig: { value: .42 }, uSat: { value: 1.06 }, uCon: { value: 1.03 }, uGrain: { value: .014 },
       uFade: { value: 0 }, uTime: G.uTime, uSpeed: { value: 0 }, uSpeedC: { value: new THREE.Vector2(.5, .5) }, uAspect: { value: w / h }, uTint: { value: new THREE.Color(1, 1, 1) }, uFlash: { value: 0 }, uFlashCol: { value: new THREE.Color('#fff') } });
-    this.inkS = this.sc(this.ink); this.gradeS = this.sc(this.grade); this.shadowRange = 14;
+    this.prepass = /swiftshader|llvmpipe/i.test(this.gpu); this.inkS = this.sc(this.ink); this.gradeS = this.sc(this.grade); this.shadowRange = 14;
   }
   look(L) { // apply a lighting preset
     G.uKey.value.set(L.key); G.uShade.value.set(L.shade); G.uAmbTop.value.set(L.ambTop); G.uAmbBot.value.set(L.ambBot); G.uFog.value.set(L.fog);
@@ -210,15 +211,22 @@ export class ToonRenderer {
     G.uShadowMat.value.multiplyMatrices(s.projectionMatrix, s.matrixWorldInverse);
     const hid = []; scene.traverseVisible(o => { const m = Array.isArray(o.material) ? o.material[0] : o.material; if (o.isMesh && (!m.userData.toon || !m.userData.cast || o.userData.noShadow)) hid.push(o); });
     hid.forEach(o => o.visible = false); G.uPass.value = 1; G.uShadowMap.value = this.dummy;
-    this.r.setRenderTarget(this.sm); this.r.setClearColor(0xffffff, 1); this.r.clear(); this.r.render(scene, s);
+    this.r.setRenderTarget(this.sm); this.r.setClearColor(0xffffff, 1); this.r.clear(); this.cull(scene, s); this.r.render(scene, s);
     hid.forEach(o => o.visible = true); G.uPass.value = 0; G.uShadowMap.value = this.sm.texture;
+  }
+  cull(scene, cam) { cam.updateMatrixWorld(); scene.traverseVisible(o => o.userData.cull?.(cam)); }
+  // Depth first, colour second: each pixel runs the (expensive) surface shader once instead of once per layer. Same picture, much less work in software.
+  depthPass(scene, cam) {
+    const hid = [], ms = new Set(); scene.traverseVisible(o => { if (!o.isMesh) return; const m = o.material; if (!Array.isArray(m) && m.userData.toon && m.depthWrite && m.depthTest && !m.transparent && !('CUT' in m.defines) && m.depthFunc === THREE.LessEqualDepth) ms.add(m); else hid.push([o, o.layers.mask]); });
+    hid.forEach(([o]) => { o.layers.mask = 0; }); ms.forEach(m => { m.colorWrite = false; }); G.uPass.value = 1; this.r.render(scene, cam); G.uPass.value = 0;
+    hid.forEach(([o, k]) => { o.layers.mask = k; }); ms.forEach(m => { m.colorWrite = true; m.depthFunc = THREE.EqualDepth; }); return ms;
   }
   begin() { this.n = 0; this.r.setRenderTarget(this.acc); this.r.setClearColor(0, 0); this.r.clear(); }
   sub(scene, cam, focus, jx = 0, jy = 0, shadow = true) {
     if (shadow) this.shadowPass(scene, focus);
     G.uShRot.value.set(Math.cos(this.n * .7854 + .3), Math.sin(this.n * .7854 + .3)).multiplyScalar(.7 + .6 * ((this.n * .618) % 1));
     cam.setViewOffset(this.w, this.h, jx, jy, this.w, this.h); cam.updateMatrixWorld();
-    this.r.setRenderTarget(this.main); this.r.setClearColor(this.bg ?? 0x888888, 0); this.r.clear(); this.r.render(scene, cam);
+    this.r.setRenderTarget(this.main); this.r.setClearColor(this.bg ?? 0x888888, 0); this.r.clear(); this.cull(scene, cam); const pre = this.prepass ? this.depthPass(scene, cam) : null; this.r.render(scene, cam); pre?.forEach(m => { m.depthFunc = THREE.LessEqualDepth; });
     const iu = this.ink.material.uniforms; iu.uDir.value.forEach((d, i) => { const a = i < 4 ? i * Math.PI / 2 + this.n * .4854 : i * Math.PI / 4 + .39 + this.n * .4854; d.set(Math.cos(a), Math.sin(a)); }); iu.uRad.value = .80 + .45 * ((this.n * .618 + .3) % 1); // rotate and breathe the kernel: soft line edges after averaging
     this.r.setRenderTarget(this.acc); this.r.render(this.inkS, this.cam0); this.n++; cam.clearViewOffset();
   }
