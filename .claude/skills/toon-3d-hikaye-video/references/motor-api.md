@@ -77,6 +77,7 @@ export function overlay(ctx2d, W, H, x, T) {}            // isteğe bağlı: bul
 | renk | skin hair top shirt pants shoes sole iris sclera blush lid tie stripe belt vest scarf emblem chain |
 | boy ve oran | `legs` bacağa eklenen metre (.30 uzun), `torso` gövdeye (.06), `neck`, `shoulders` (.02), `arms` çarpan (1.15), `slim` bel ve bacak inceliği (.84), `headSize` (.88). Hepsi 0/1 iken standart gövde |
 | aksesuar | `shades:true` güneş gözlüğü, `boots:true` topuklu bot |
+| sporcu | `bare:true` çıplak gövde (`topType:'tee'`, `top` = ten), `shorts:true` şort, `bruise:[x,y,yarıçap,güç]` morluk, `bandage:[y0,y1]` sargı; çalışırken `c.cloth.uBruise.value.w` ile değişir |
 | biçim | bulk (.85-1.3) belly (0-1) scale headScale eyeR eyeGap glasses `res` (ağ yoğunluğu: baş rol 1, yardımcı .6) |
 
 | Yöntem | Kullanım |

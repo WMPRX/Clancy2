@@ -1,0 +1,2667 @@
+{
+ "title": "Acı hissetmeyen dövüşçü",
+ "lang": "tr",
+ "fps": 60,
+ "size": [
+  1920,
+  1080
+ ],
+ "voice": {
+  "voice_id": "5nr6ATQepuidiLb6OT3B",
+  "model_id": "eleven_v4",
+  "speed": 1
+ },
+ "musicPrompts": {
+  "gerilim": [
+   "Instrumental only, no vocals. Cinematic underscore for a narrated animated drama; leaves space for a speaking voice, starts immediately, steady level, loopable. Tense boxing-arena suspense, 92 BPM, low pulsing synth bass, muted taiko heartbeat, thin string ostinato.",
+   60
+  ],
+  "sessizlik": [
+   "Instrumental only, no vocals. Cinematic underscore for a narrated animated drama; leaves space for a speaking voice, starts immediately, steady level, loopable. Very sparse and eerie: soft low drone, distant single piano notes, a feeling of silence inside the body.",
+   60
+  ],
+  "huzun": [
+   "Instrumental only, no vocals. Cinematic underscore for a narrated animated drama; leaves space for a speaking voice, starts immediately, steady level, loopable. Intimate melancholic felt piano with soft cello, slow, tender.",
+   60
+  ],
+  "merak": [
+   "Instrumental only, no vocals. Cinematic underscore for a narrated animated drama; leaves space for a speaking voice, starts immediately, steady level, loopable. Curious light pizzicato strings, marimba and soft clarinet, 104 BPM, gently quirky.",
+   60
+  ],
+  "cocuk": [
+   "Instrumental only, no vocals. Cinematic underscore for a narrated animated drama; leaves space for a speaking voice, starts immediately, steady level, loopable. Childhood memory: celesta, music box and warm strings, sweet but slightly uneasy, 88 BPM.",
+   60
+  ],
+  "okul": [
+   "Instrumental only, no vocals. Cinematic underscore for a narrated animated drama; leaves space for a speaking voice, starts immediately, steady level, loopable. Playful schoolyard groove, plucked bass, hand claps, muted guitar, 112 BPM.",
+   45
+  ],
+  "antrenman": [
+   "Instrumental only, no vocals. Cinematic underscore for a narrated animated drama; leaves space for a speaking voice, starts immediately, steady level, loopable. Driving training montage, 122 BPM, punchy drums, gritty electric bass, staccato strings, determined.",
+   75
+  ],
+  "umut": [
+   "Instrumental only, no vocals. Cinematic underscore for a narrated animated drama; leaves space for a speaking voice, starts immediately, steady level, loopable. Hopeful determined build, piano arpeggio, warm strings and light percussion, 100 BPM.",
+   75
+  ],
+  "dovus": [
+   "Instrumental only, no vocals. Cinematic underscore for a narrated animated drama; leaves space for a speaking voice, starts immediately, steady level, loopable. Intense fight music, 138 BPM, hybrid orchestral drums, distorted bass, staccato strings.",
+   75
+  ],
+  "zafer": [
+   "Instrumental only, no vocals. Cinematic underscore for a narrated animated drama; leaves space for a speaking voice, starts immediately, steady level, loopable. Triumphant heroic release, big drums, brass and strings, 128 BPM.",
+   45
+  ],
+  "son": [
+   "Instrumental only, no vocals. Cinematic underscore for a narrated animated drama; leaves space for a speaking voice, starts immediately, steady level, loopable. Reflective emotional closing, piano and strings, slowly growing warmth then a gentle resolved ending, 76 BPM.",
+   75
+  ]
+ },
+ "sfxPrompts": {
+  "crowd": [
+   "Indoor boxing arena crowd murmur and scattered shouts, wide, steady, no clear words",
+   10
+  ],
+  "cheer": [
+   "Indoor arena crowd erupts in cheering and applause",
+   5
+  ],
+  "gasp": [
+   "Large arena crowd gasps \"ohh\" all at once in shock",
+   1.6
+  ],
+  "gasp1": [
+   "One man gasps quietly in surprise, close",
+   0.8
+  ],
+  "punch": [
+   "One heavy boxing glove punch hitting a body, deep thud with leather slap, movie impact",
+   0.8
+  ],
+  "bell": [
+   "Boxing ring bell struck once, bright ring",
+   2
+  ],
+  "bag": [
+   "One heavy punch on a leather punching bag with chain rattle",
+   0.8
+  ],
+  "fizzle": [
+   "Electric signal fizzles out and dies, short",
+   1
+  ],
+  "sizzle": [
+   "Short hot pan sizzle",
+   1.2
+  ],
+  "tumble": [
+   "Child tumbles down wooden stairs, soft cartoon thumps",
+   1.4
+  ],
+  "water": [
+   "Gentle bath water splashing",
+   2
+  ],
+  "squeak": [
+   "Rusty playground swing squeaks once",
+   1
+  ],
+  "scribble": [
+   "Pencil writing quickly on paper",
+   1.4
+  ],
+  "page": [
+   "Turning a large thick book page",
+   0.8
+  ],
+  "schoolbell": [
+   "Old school bell rings briefly",
+   1.4
+  ],
+  "kickball": [
+   "Football kicked hard once in a gym hall",
+   0.6
+  ],
+  "anvil": [
+   "Hammer strikes an anvil once, metallic ring",
+   1.4
+  ],
+  "riptear": [
+   "Fabric ripped open quickly",
+   0.8
+  ],
+  "whistle": [
+   "Coach whistle, one sharp blow",
+   0.9
+  ],
+  "ironclank": [
+   "Gym barbell weight plates clank once",
+   0.8
+  ],
+  "drip": [
+   "Single water drop, clear, slight echo",
+   0.7
+  ],
+  "zip": [
+   "Shoelace pulled loose quickly",
+   0.6
+  ],
+  "pump": [
+   "Blood pressure cuff bulb squeezed twice, air hiss",
+   0.9
+  ],
+  "slip": [
+   "Shoe slips on wet stone, short squeak",
+   0.6
+  ],
+  "railing": [
+   "Body hits a metal railing, dull metallic clang",
+   1.2
+  ],
+  "ribtick": [
+   "One dull muffled bone crack inside the body, single tick",
+   0.6
+  ],
+  "chairroll": [
+   "Office chair rolls on a hard floor, short",
+   0.9
+  ],
+  "vibrate": [
+   "Smartwatch vibration buzz, two short pulses",
+   0.8
+  ],
+  "ice": [
+   "Bag of ice cubes crunches and settles",
+   0.9
+  ],
+  "breath": [
+   "One deep slow exhale of a tired man, close",
+   1.4
+  ],
+  "ropes": [
+   "Body falls against boxing ring ropes, creak and stretch",
+   1
+  ],
+  "hospital": [
+   "Heart rate monitor, slow calm beeps",
+   4
+  ],
+  "switch": [
+   "Large heavy electrical switch flipped once",
+   0.6
+  ],
+  "rain": [
+   "Steady rain on stone steps outside",
+   9
+  ],
+  "engine": [
+   "Car engine accelerating steadily, interior distance",
+   8
+  ],
+  "steps": [
+   "Footsteps of one person walking on a hard floor, steady pace",
+   4
+  ],
+  "run": [
+   "One person running on a hard floor",
+   4
+  ],
+  "splash": [
+   "Person plunges into cold water",
+   1.4
+  ],
+  "heart": [
+   "Single deep heartbeat, lub dub",
+   0.9
+  ],
+  "glass": [
+   "Thin glass cracks slowly",
+   1.2
+  ]
+ },
+ "scenes": [
+  {
+   "id": "adin",
+   "look": "arena",
+   "say": "Adın Arthur.",
+   "gap": 0.35,
+   "music": "gerilim",
+   "sfx": [
+    {
+     "n": "crowd",
+     "at": 0,
+     "v": 0.8,
+     "d": 4
+    },
+    {
+     "n": "boom",
+     "at": 0.02,
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "karsi",
+   "look": "arena",
+   "say": "Ringin ortasındasın, karşında da iki yıldır kimsenin yenemediği Kerem duruyor.",
+   "gap": 0.3,
+   "sfx": [
+    {
+     "n": "crowd",
+     "at": 0,
+     "v": 0.8,
+     "d": 7
+    },
+    {
+     "n": "whoosh",
+     "w": "karşında",
+     "v": 0.6
+    },
+    {
+     "n": "boom",
+     "w": "kerem",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "yumruk",
+   "look": "arena",
+   "say": "Sağ elini savuruyor, yumruk sol kaburgana gömülüyor.",
+   "gap": 0.35,
+   "sfx": [
+    {
+     "n": "whoosh",
+     "w": "savuruyor",
+     "v": 0.9
+    },
+    {
+     "n": "punch",
+     "w": "gömülüyor",
+     "v": 1.3,
+     "at": 0.1
+    },
+    {
+     "n": "crowd",
+     "at": 0,
+     "v": 0.6,
+     "d": 5
+    }
+   ]
+  },
+  {
+   "id": "ah",
+   "look": "arena",
+   "say": "Salondakiler hep birden \"Ah!\" diye irkiliyor.",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "gasp",
+     "w": "ah",
+     "v": 0.9
+    }
+   ]
+  },
+  {
+   "id": "kirpma",
+   "look": "arena",
+   "say": "Sen gözünü bile kırpmıyorsun.",
+   "gap": 1.2,
+   "music": {
+    "at": 0,
+    "to": "sus"
+   },
+   "hud": {
+    "at": 0.3,
+    "from": 0.3,
+    "label": "AĞRI",
+    "value": "0",
+    "unit": "/ 10"
+   },
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 0.3,
+     "v": 0.6
+    },
+    {
+     "n": "heart",
+     "at": -1.05,
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "hissettin",
+   "look": "bosluk",
+   "say": "Darbeyi hissettin aslında, göğsüne bir şeyin çarptığını biliyorsun.",
+   "gap": 0.3,
+   "music": "sessizlik",
+   "sfx": [
+    {
+     "n": "heart",
+     "w": "çarptığını",
+     "v": 0.9
+    }
+   ]
+  },
+  {
+   "id": "sinyal",
+   "look": "bosluk",
+   "say": "Ama beynine gitmesi gereken o keskin yanma sinyali bir türlü gelmiyor.",
+   "gap": 0.6,
+   "sfx": [
+    {
+     "n": "riser",
+     "at": 0.4,
+     "v": 0.5,
+     "d": 2.6
+    },
+    {
+     "n": "fizzle",
+     "w": "gelmiyor",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "eldiven",
+   "look": "arena",
+   "say": "Kerem geri çekilip önce eldivenine, sonra sana bakıyor.",
+   "gap": 0.3,
+   "hud": {
+    "off": true
+   },
+   "sfx": [
+    {
+     "n": "steps",
+     "at": 0.1,
+     "v": 0.5,
+     "d": 1.1
+    },
+    {
+     "n": "crowd",
+     "at": 0,
+     "v": 0.6,
+     "d": 5
+    }
+   ]
+  },
+  {
+   "id": "yenilmez",
+   "look": "arena",
+   "say": "Salondaki herkesin aklından aynı şey geçiyor: Arthur yenilmez.",
+   "gap": 0.55,
+   "music": "gerilim",
+   "sfx": [
+    {
+     "n": "cheer",
+     "w": "arthur",
+     "v": 0.9,
+     "d": 3
+    }
+   ]
+  },
+  {
+   "id": "kirilgan",
+   "look": "arena",
+   "say": "Yanılıyorlar. O salondaki en kırılgan insan belki de sensin.",
+   "gap": 0.9,
+   "music": "huzun",
+   "sfx": [
+    {
+     "n": "glass",
+     "w": "kırılgan",
+     "v": 0.35
+    }
+   ]
+  },
+  {
+   "id": "araba",
+   "look": "day",
+   "say": "Uyarı lambaları sökülmüş bir araba düşün.",
+   "gap": 0.3,
+   "music": "merak",
+   "sfx": [
+    {
+     "n": "engine",
+     "at": 0,
+     "v": 0.8,
+     "d": 4
+    },
+    {
+     "n": "click",
+     "w": "sökülmüş",
+     "v": 0.8
+    },
+    {
+     "n": "click",
+     "w": "bir",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "motor",
+   "look": "day",
+   "say": "Lambayı sökünce motor bozulmaktan vazgeçmiyor ki. Sen de kaputtan duman çıkana kadar hızlanıyorsun.",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "n": "engine",
+     "at": 0,
+     "v": 1,
+     "d": 8
+    },
+    {
+     "n": "fizzle",
+     "w": "duman",
+     "v": 0.9
+    },
+    {
+     "n": "boom",
+     "at": -0.6,
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "cipa",
+   "look": "bosluk",
+   "say": "Bunun gerçek hayatta bir adı var: CIPA, yani doğuştan ağrı duyarsızlığı ve terleyememe.",
+   "tts": "Bunun gerçek hayatta bir adı var: Ce-İ-Pe-A, yani doğuştan ağrı duyarsızlığı ve terleyememe.",
+   "gap": 0.35,
+   "music": "sessizlik",
+   "sfx": [
+    {
+     "n": "boom",
+     "w": "cıpa",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "nadir",
+   "look": "bosluk",
+   "say": "Çok nadir görülüyor.",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": 0,
+     "v": 0.6
+    },
+    {
+     "n": "ding",
+     "at": -0.6,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "belirti",
+   "look": "bosluk",
+   "say": "Bununla doğunca acıyı hissetmiyorsun, sıcağı soğuğu doğru algılayamıyorsun, vücudun ısındığında da kendini soğutamıyorsun.",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "thud",
+     "w": "hissetmiyorsun",
+     "v": 0.7
+    },
+    {
+     "n": "fire",
+     "w": "sıcağı",
+     "v": 0.7,
+     "d": 1.2
+    },
+    {
+     "n": "wind",
+     "w": "soğuğu",
+     "v": 0.8,
+     "d": 1.6
+    },
+    {
+     "n": "beep",
+     "w": "ısındığında",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "nasil",
+   "look": "bosluk",
+   "say": "Peki sen bu bedenle ringe kadar nasıl geldin?",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "n": "riser",
+     "at": -1.6,
+     "v": 0.6,
+     "d": 1.5
+    },
+    {
+     "n": "whoosh",
+     "at": -0.35,
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "dort",
+   "look": "evin",
+   "say": "Dört yaşındasın.",
+   "gap": 0.3,
+   "music": "cocuk",
+   "hud": {
+    "at": 0.05,
+    "from": 0.05,
+    "off": false,
+    "label": "YAŞ",
+    "value": "4",
+    "unit": ""
+   },
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 0.05,
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "firin",
+   "look": "evin",
+   "say": "Annen mutfağa bir giriyor ki avucun fırından yeni çıkmış tepsinin üstünde.",
+   "gap": 0.45,
+   "sfx": [
+    {
+     "n": "door",
+     "at": 0.1,
+     "v": 0.6
+    },
+    {
+     "n": "sizzle",
+     "w": "avucun",
+     "v": 0.7
+    },
+    {
+     "n": "sting",
+     "w": "üstünde",
+     "v": 0.35
+    }
+   ]
+  },
+  {
+   "id": "kabarcik",
+   "look": "evin",
+   "say": "Ağlamıyorsun bile, parmaklarında çıkan kabarcıklara merakla bakıyorsun.",
+   "gap": 0.6,
+   "sfx": [
+    {
+     "n": "pop",
+     "w": "kabarcıklara",
+     "v": 0.3
+    }
+   ]
+  },
+  {
+   "id": "merdiven",
+   "look": "evin",
+   "say": "Altı yaşında merdivenden düşüyorsun, kalkıp tekrar tırmanıyorsun.",
+   "gap": 0.35,
+   "hud": {
+    "at": 0.05,
+    "value": "6"
+   },
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 0.05,
+     "v": 0.6
+    },
+    {
+     "n": "tumble",
+     "w": "merdivenden",
+     "v": 0.9
+    },
+    {
+     "n": "steps",
+     "w": "tekrar",
+     "v": 0.7,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "banyo",
+   "look": "evin",
+   "say": "Akşam seni yıkarken baban donup kalıyor, çünkü sağ bileğin iki katına çıkmış.",
+   "gap": 0.35,
+   "sfx": [
+    {
+     "n": "water",
+     "at": 0,
+     "v": 0.5
+    },
+    {
+     "n": "sting",
+     "w": "bileğin",
+     "v": 0.35
+    }
+   ]
+  },
+  {
+   "id": "rontgen",
+   "look": "loslu",
+   "say": "Röntgende kırık görünüyor.",
+   "gap": 0.3,
+   "music": {
+    "at": 0,
+    "to": "huzun"
+   },
+   "sfx": [
+    {
+     "n": "click",
+     "at": 0.05,
+     "v": 0.8
+    },
+    {
+     "n": "buzz",
+     "at": 0.08,
+     "v": 0.2
+    }
+   ]
+  },
+  {
+   "id": "salincak",
+   "look": "day",
+   "say": "Sen o kırıkla iki saat salıncakta sallanmışsın.",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "n": "squeak",
+     "at": 0.1,
+     "v": 0.7
+    },
+    {
+     "n": "squeak",
+     "at": 1.5,
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "dil",
+   "look": "evin",
+   "say": "Yedi yaşında yemek yerken dilinin ucunu çiğniyorsun ve bunu ancak ağzına metalik bir tat gelince fark ediyorsun.",
+   "gap": 0.4,
+   "music": "cocuk",
+   "hud": {
+    "at": 0.05,
+    "value": "7"
+   },
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 0.05,
+     "v": 0.6
+    },
+    {
+     "n": "clink",
+     "at": 0.7,
+     "v": 0.4
+    },
+    {
+     "n": "ding",
+     "w": "metalik",
+     "v": 0.35
+    }
+   ]
+  },
+  {
+   "id": "kol",
+   "look": "sabah",
+   "say": "Geceleri saatlerce aynı pozisyonda yattığın için sabahları kolun mosmor oluyor.",
+   "gap": 0.3,
+   "sfx": [
+    {
+     "n": "tick",
+     "at": 0.4,
+     "v": 0.5
+    },
+    {
+     "n": "tick",
+     "at": 0.9,
+     "v": 0.5
+    },
+    {
+     "n": "tick",
+     "at": 1.4,
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "yine",
+   "look": "sabah",
+   "say": "Canın yine yanmıyor.",
+   "gap": 0.7
+  },
+  {
+   "id": "kurallar",
+   "look": "aksam",
+   "say": "O yüzden evin kuralları baştan yazılıyor.",
+   "gap": 0.3,
+   "music": "merak",
+   "hud": {
+    "off": true
+   },
+   "sfx": [
+    {
+     "n": "scribble",
+     "at": 0.5,
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "sekiz",
+   "look": "aksam",
+   "say": "Her akşam saat sekizde büyük bir defter açılıyor.",
+   "gap": 0.35,
+   "hud": {
+    "at": 0.05,
+    "from": 0.05,
+    "off": false,
+    "label": "HER AKŞAM",
+    "value": "20:00",
+    "unit": ""
+   },
+   "sfx": [
+    {
+     "n": "tick",
+     "at": 0.1,
+     "v": 0.6
+    },
+    {
+     "n": "tick",
+     "at": 0.6,
+     "v": 0.6
+    },
+    {
+     "n": "page",
+     "w": "açılıyor",
+     "v": 0.9
+    }
+   ]
+  },
+  {
+   "id": "ayakkabi",
+   "look": "aksam",
+   "say": "Baban elini ayakkabılarının içine sokup taş arıyor.",
+   "gap": 0.25,
+   "sfx": [
+    {
+     "n": "scratch",
+     "w": "sokup",
+     "v": 0.3
+    }
+   ]
+  },
+  {
+   "id": "tas",
+   "look": "aksam",
+   "say": "Minicik bir taş bütün gün tabanını kanatabilir, sen de bir kere bile topallamazsın.",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "clink",
+     "w": "taş",
+     "v": 0.6
+    },
+    {
+     "n": "steps",
+     "w": "sen",
+     "v": 0.6,
+     "d": 2
+    }
+   ]
+  },
+  {
+   "id": "fener",
+   "look": "aksam",
+   "say": "Annen el feneriyle gözlerine bakıyor, toz kaçmış mı, korneanı çizmiş mi diye.",
+   "gap": 0.3,
+   "sfx": [
+    {
+     "n": "click",
+     "at": 0.4,
+     "v": 0.8
+    },
+    {
+     "n": "glint",
+     "w": "gözlerine",
+     "v": 0.3
+    }
+   ]
+  },
+  {
+   "id": "su",
+   "look": "evin",
+   "say": "Banyo suyu her seferinde termometreyle ölçülüyor.",
+   "gap": 0.3,
+   "hud": {
+    "off": true
+   },
+   "sfx": [
+    {
+     "n": "water",
+     "at": 0,
+     "v": 0.5
+    },
+    {
+     "n": "beep",
+     "w": "termometreyle",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "derece",
+   "look": "aksam",
+   "say": "Koltuğun yanında da hep bir derece duruyor, çünkü ateşin çıksa bile yüzün kızarmıyor.",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "n": "beep",
+     "w": "ateşin",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "okul",
+   "look": "spor",
+   "say": "Okulda iş bambaşka.",
+   "gap": 0.3,
+   "music": "okul",
+   "sfx": [
+    {
+     "n": "schoolbell",
+     "at": 0,
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "sut",
+   "look": "spor",
+   "say": "Beden dersinde sert bir şut suratında patlıyor, herkes \"Burnu kırıldı!\" diye başına toplanıyor.",
+   "gap": 0.35,
+   "sfx": [
+    {
+     "n": "kickball",
+     "w": "şut",
+     "v": 0.8
+    },
+    {
+     "n": "punch",
+     "w": "patlıyor",
+     "v": 1,
+     "at": 0.05
+    },
+    {
+     "n": "gasp",
+     "w": "herkes",
+     "v": 0.6
+    },
+    {
+     "n": "run",
+     "w": "diye",
+     "v": 0.5,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "id": "devam",
+   "look": "spor",
+   "say": "Sen topu alıp gülümseyerek oyuna devam ediyorsun.",
+   "gap": 0.6,
+   "sfx": [
+    {
+     "n": "kickball",
+     "w": "devam",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "belali",
+   "look": "spor2",
+   "say": "Ertesi gün okulun en belalı çocukları bile senden uzak duruyor.",
+   "gap": 0.3,
+   "sfx": [
+    {
+     "n": "steps",
+     "at": 0.2,
+     "v": 0.7,
+     "d": 3
+    }
+   ]
+  },
+  {
+   "id": "demir",
+   "look": "spor2",
+   "say": "Kimse \"demirden\" birine bulaşmak istemiyor.",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "anvil",
+     "w": "demirden",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "inan",
+   "look": "spor2",
+   "say": "Zamanla buna sen de inanmaya başlıyorsun.",
+   "gap": 0.9,
+   "music": {
+    "at": -0.8,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "ondokuz",
+   "look": "sehir",
+   "say": "On dokuzuna geldiğinde pamuklara sarılı yaşamaktan bıkmışsın.",
+   "gap": 0.3,
+   "music": "antrenman",
+   "hud": {
+    "at": 0.05,
+    "from": 0.05,
+    "off": false,
+    "label": "YAŞ",
+    "value": "19",
+    "unit": ""
+   },
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 0.05,
+     "v": 0.6
+    },
+    {
+     "n": "riptear",
+     "w": "bıkmışsın",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "secme",
+   "look": "sehir",
+   "say": "Gidip şehrin en sert dövüş akademisinin seçmelerine yazılıyorsun.",
+   "gap": 0.35,
+   "sfx": [
+    {
+     "n": "steps",
+     "at": 0,
+     "v": 0.6,
+     "d": 2.4
+    },
+    {
+     "n": "door",
+     "w": "seçmelerine",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "mucize",
+   "look": "salon",
+   "say": "İlk haftalar mucize gibi geçiyor.",
+   "gap": 0.3,
+   "hud": {
+    "at": 0.05,
+    "label": "AKADEMİ",
+    "value": "1.",
+    "unit": "HAFTA"
+   },
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 0.05,
+     "v": 0.6
+    },
+    {
+     "n": "bag",
+     "at": 0.5,
+     "v": 0.8
+    },
+    {
+     "n": "bag",
+     "at": 1,
+     "v": 0.8
+    },
+    {
+     "n": "bag",
+     "at": 1.5,
+     "v": 0.9
+    }
+   ]
+  },
+  {
+   "id": "sinir",
+   "look": "salon",
+   "say": "Çünkü o salonda herkesin sınırını acı belirliyor.",
+   "gap": 0.3,
+   "sfx": [
+    {
+     "n": "whistle",
+     "at": 0.1,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "sinav",
+   "look": "salon",
+   "say": "Şınav çekerken omuzlar yanıyor, beşinci kilometrede ciğerlere bıçak saplanıyor, beyin \"Yeter!\" diye bağırıyor.",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "fire",
+     "w": "omuzlar",
+     "v": 0.7,
+     "d": 1.2
+    },
+    {
+     "n": "run",
+     "w": "beşinci",
+     "v": 0.7,
+     "d": 2.4
+    },
+    {
+     "n": "alarm",
+     "w": "yeter",
+     "v": 0.35,
+     "d": 1.1
+    }
+   ]
+  },
+  {
+   "id": "bagirmiyor",
+   "look": "salon",
+   "say": "Seninki hiç bağırmıyor.",
+   "gap": 0.9,
+   "music": {
+    "at": 0,
+    "to": "sus"
+   },
+   "sfx": [
+    {
+     "n": "tick",
+     "at": -0.9,
+     "v": 0.6
+    },
+    {
+     "n": "tick",
+     "at": -0.4,
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "havuz",
+   "look": "buz",
+   "say": "Dayanıklılık testinde sizi buz gibi havuza sokuyorlar.",
+   "gap": 0.3,
+   "music": "gerilim",
+   "hud": {
+    "at": 0.05,
+    "label": "BUZLU SU",
+    "value": "0:00",
+    "unit": ""
+   },
+   "sfx": [
+    {
+     "n": "splash",
+     "w": "sokuyorlar",
+     "v": 0.7
+    },
+    {
+     "n": "wind",
+     "at": 0,
+     "v": 0.7,
+     "d": 4
+    }
+   ]
+  },
+  {
+   "id": "uc",
+   "look": "buz",
+   "say": "Diğerleri üçüncü dakikada pes ediyor.",
+   "gap": 0.3,
+   "hud": {
+    "w": "üçüncü",
+    "value": "3:00"
+   },
+   "sfx": [
+    {
+     "n": "pop",
+     "w": "üçüncü",
+     "v": 0.6
+    },
+    {
+     "n": "splash",
+     "w": "pes",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "bes",
+   "look": "buz",
+   "say": "Sen beşinci dakikada hâlâ sudasın, altıncıda da.",
+   "gap": 0.4,
+   "hud": [
+    {
+     "w": "beşinci",
+     "value": "5:00"
+    },
+    {
+     "w": "altıncıda",
+     "value": "6:00",
+     "color": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "n": "pop",
+     "w": "beşinci",
+     "v": 0.6
+    },
+    {
+     "n": "pop",
+     "w": "altıncıda",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "duduk",
+   "look": "buz",
+   "say": "Antrenör kronometresine bakıp düdüğü çalıyor.",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "click",
+     "w": "bakıp",
+     "v": 0.7
+    },
+    {
+     "n": "whistle",
+     "w": "çalıyor",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "bitti",
+   "look": "buz",
+   "say": "Dudakların morarmış halde sakin sakin soruyorsun: \"Süre bitti mi?\"",
+   "gap": 1.1,
+   "music": {
+    "at": -1,
+    "to": "sus"
+   },
+   "sfx": [
+    {
+     "n": "water",
+     "at": 0.2,
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "rekor",
+   "look": "salon",
+   "say": "İkinci hafta salonun en eski rekorlarını zorluyorsun.",
+   "gap": 0.3,
+   "music": "antrenman",
+   "hud": {
+    "at": 0.05,
+    "label": "AKADEMİ",
+    "value": "2.",
+    "unit": "HAFTA",
+    "color": "yellow"
+   },
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 0.05,
+     "v": 0.6
+    },
+    {
+     "n": "ironclank",
+     "at": 0.6,
+     "v": 0.7
+    },
+    {
+     "n": "ironclank",
+     "at": 1.7,
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "avuc",
+   "look": "salon",
+   "say": "Avuçlarının derisi soyulmuş, demirdeki kanı da sen değil yanındaki fark ediyor.",
+   "gap": 0.5,
+   "sfx": [
+    {
+     "n": "ironclank",
+     "at": 0.1,
+     "v": 0.5
+    },
+    {
+     "n": "gasp1",
+     "w": "yanındaki",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "mac",
+   "look": "salon",
+   "say": "Üçüncü hafta antrenman maçları başlıyor.",
+   "gap": 0.3,
+   "hud": {
+    "at": 0.05,
+    "value": "3."
+   },
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 0.05,
+     "v": 0.6
+    },
+    {
+     "n": "bell",
+     "w": "başlıyor",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "damla",
+   "look": "salon",
+   "say": "Üç raundun sonunda rakiplerin yere çökerken sen köşede oturmuş su damlalarını sayıyorsun.",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "thud",
+     "w": "çökerken",
+     "v": 0.8
+    },
+    {
+     "n": "drip",
+     "w": "damlalarını",
+     "v": 0.8
+    },
+    {
+     "n": "drip",
+     "w": "sayıyorsun",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "makine",
+   "look": "salon",
+   "say": "Artık kimse sana Arthur demiyor. Adın Makine.",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "n": "cheer",
+     "at": 0.3,
+     "v": 0.6,
+     "d": 2.4
+    },
+    {
+     "n": "anvil",
+     "w": "makine",
+     "v": 0.9
+    }
+   ]
+  },
+  {
+   "id": "cuma",
+   "look": "sehirgece",
+   "say": "Bu, o cuma akşamına kadar böyle sürüyor.",
+   "gap": 0.6,
+   "music": "sessizlik",
+   "hud": {
+    "off": true
+   },
+   "sfx": [
+    {
+     "n": "steps",
+     "at": 0.1,
+     "v": 0.7,
+     "d": 3
+    }
+   ]
+  },
+  {
+   "id": "bagcik",
+   "look": "aksam",
+   "say": "Eve geliyorsun, bağcığı çözüyorsun ama ayağın ayakkabıdan çıkmıyor.",
+   "gap": 0.35,
+   "sfx": [
+    {
+     "n": "door",
+     "at": 0,
+     "v": 0.7
+    },
+    {
+     "n": "zip",
+     "w": "çözüyorsun",
+     "v": 0.6
+    },
+    {
+     "n": "scratch",
+     "w": "çıkmıyor",
+     "v": 0.3
+    }
+   ]
+  },
+  {
+   "id": "greyfurt",
+   "look": "aksam",
+   "say": "Sağ bileğin şişmiş, neredeyse greyfurt kadar olmuş.",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "sting",
+     "at": 0.1,
+     "v": 0.4
+    },
+    {
+     "n": "pop",
+     "w": "greyfurt",
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "adim",
+   "look": "aksam",
+   "say": "Başka biri daha ilk sızıda yürüyüşünü düzeltirdi. Sen aynı bileğe binlerce adım daha basmışsın.",
+   "gap": 0.5,
+   "hud": {
+    "w": "binlerce",
+    "from": 0,
+    "off": false,
+    "label": "ADIM",
+    "value": "9.412",
+    "unit": "",
+    "color": "red"
+   },
+   "sfx": [
+    {
+     "n": "steps",
+     "w": "başka",
+     "v": 0.5,
+     "d": 1.6
+    },
+    {
+     "n": "run",
+     "w": "aynı",
+     "v": 0.8,
+     "d": 2.4
+    }
+   ]
+  },
+  {
+   "id": "kotu",
+   "look": "aksam",
+   "say": "Daha kötüsü de var.",
+   "gap": 0.7,
+   "hud": {
+    "off": true
+   },
+   "sfx": [
+    {
+     "n": "heart",
+     "at": -0.7,
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "selim",
+   "look": "klinik",
+   "say": "O hafta sonu kulübün doktoru Selim tansiyonunu ölçerken eli sağ kaburgana değiyor.",
+   "gap": 0.3,
+   "music": "sessizlik",
+   "sfx": [
+    {
+     "n": "pump",
+     "w": "tansiyonunu",
+     "v": 0.7
+    },
+    {
+     "n": "pump",
+     "w": "ölçerken",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "duruyor",
+   "look": "klinik",
+   "say": "Duruyor.",
+   "gap": 0.6,
+   "music": {
+    "at": 0,
+    "to": "sus"
+   },
+   "sfx": [
+    {
+     "n": "heart",
+     "at": 0.25,
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "tisort",
+   "look": "klinik",
+   "say": "\"Arthur, tişörtünü çıkarır mısın?\"",
+   "gap": 0.5
+  },
+  {
+   "id": "ayna",
+   "look": "klinik",
+   "say": "Aynada gördüğün şey seni bile donduruyor: avuç içi kadar, mor sarı bir leke.",
+   "gap": 0.5,
+   "music": "huzun",
+   "sfx": [
+    {
+     "n": "sting",
+     "w": "mor",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "carsamba",
+   "look": "yagmur",
+   "say": "O an aklına geliyor. Çarşamba günü ıslak merdivende kayıp demir korkuluğa çarpmış, sonra da kalkıp yürümüştün.",
+   "gap": 0.5,
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": 0.5,
+     "v": 0.7
+    },
+    {
+     "n": "rain",
+     "at": 0,
+     "v": 0.8,
+     "d": 9
+    },
+    {
+     "n": "slip",
+     "w": "kayıp",
+     "v": 0.7
+    },
+    {
+     "n": "railing",
+     "w": "çarpmış",
+     "v": 1
+    },
+    {
+     "n": "steps",
+     "w": "kalkıp",
+     "v": 0.7,
+     "d": 1.6
+    }
+   ]
+  },
+  {
+   "id": "catlak",
+   "look": "loslu",
+   "say": "Röntgende iki kaburganda çatlak çıkıyor. Akciğer zarına sadece birkaç santim kalmış.",
+   "gap": 0.6,
+   "sfx": [
+    {
+     "n": "click",
+     "at": 0.05,
+     "v": 0.9
+    },
+    {
+     "n": "ribtick",
+     "w": "çatlak",
+     "v": 0.8
+    },
+    {
+     "n": "heart",
+     "at": -0.6,
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "korlu",
+   "look": "klinik",
+   "say": "Doktor sandalyesini yaklaştırıyor. \"Senin spor yapman, gözü bağlı araba sürmek gibi,\" diyor.",
+   "gap": 0.35,
+   "music": "gerilim",
+   "sfx": [
+    {
+     "n": "chairroll",
+     "at": 0.2,
+     "v": 0.7
+    },
+    {
+     "n": "engine",
+     "w": "gözü",
+     "v": 0.7,
+     "d": 2.4
+    },
+    {
+     "n": "honk",
+     "w": "sürmek",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "apandis",
+   "look": "klinik",
+   "say": "\"Apandisin iltihaplansa normal biri hastaneye koşar. Sen patlayana kadar yürürsün. Ya da iç ısın sessizce kırk dereceye çıkar ve olduğun yere yığılırsın.\"",
+   "gap": 0.5,
+   "sfx": [
+    {
+     "n": "run",
+     "w": "normal",
+     "v": 0.7,
+     "d": 1.8
+    },
+    {
+     "n": "steps",
+     "w": "sen",
+     "v": 0.7,
+     "d": 2
+    },
+    {
+     "n": "beep",
+     "w": "kırk",
+     "v": 0.5
+    },
+    {
+     "n": "thud",
+     "w": "yığılırsın",
+     "v": 1,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "korku",
+   "look": "gece",
+   "say": "İlk kez o akşam korkuyorsun.",
+   "gap": 0.7,
+   "music": "sessizlik",
+   "sfx": [
+    {
+     "n": "heart",
+     "at": 0.3,
+     "v": 0.8
+    },
+    {
+     "n": "heart",
+     "at": 1.4,
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "sessizlik",
+   "look": "gece",
+   "say": "Meğer karşındaki dövüşçüden çok daha tehlikeli bir şey varmış: kendi vücudunun sessizliği.",
+   "gap": 1.1,
+   "music": {
+    "at": -1,
+    "to": "sus"
+   },
+   "sfx": [
+    {
+     "n": "riser",
+     "at": 1.4,
+     "v": 0.5,
+     "d": 2.6
+    },
+    {
+     "n": "boom",
+     "w": "kendi",
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "alarm",
+   "look": "klinik",
+   "say": "Doktor \"Bırak,\" diyor. Sen başka bir yol seçiyorsun. Madem vücudunda alarm yok, alarmı dışarıya kuracaksın.",
+   "gap": 0.4,
+   "music": "umut",
+   "sfx": [
+    {
+     "n": "beep",
+     "w": "dışarıya",
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "saat",
+   "look": "salon",
+   "say": "İlk iş bileğine titreşimli bir saat ve sürekli çalışan bir ısı sensörü takıyorsun.",
+   "gap": 0.3,
+   "sfx": [
+    {
+     "n": "click",
+     "w": "saat",
+     "v": 0.8
+    },
+    {
+     "n": "vibrate",
+     "w": "titreşimli",
+     "v": 0.6
+    },
+    {
+     "n": "beep",
+     "w": "takıyorsun",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "otuzsekiz",
+   "look": "salon",
+   "say": "Gösterge 38,5'e çıktığı an duruyorsun, boynuna buzlu havlu koyuyorsun.",
+   "tts": "Gösterge otuz sekiz buçuğa çıktığı an duruyorsun, boynuna buzlu havlu koyuyorsun.",
+   "gap": 0.35,
+   "hud": {
+    "at": 0.1,
+    "from": 0.1,
+    "off": false,
+    "label": "VÜCUT ISISI",
+    "value": "38,5",
+    "unit": "°C",
+    "color": "red"
+   },
+   "sfx": [
+    {
+     "n": "vibrate",
+     "at": 0.6,
+     "v": 0.8
+    },
+    {
+     "n": "ice",
+     "w": "buzlu",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "kavrama",
+   "look": "salon",
+   "say": "Sonra her sabah kavrama gücünü ölçmeye başlıyorsun. Sol elin normalde 55 kilo basıyor. Bir sabah 44'e düşerse, bir yerde gizli bir sorun var demek.",
+   "tts": "Sonra her sabah kavrama gücünü ölçmeye başlıyorsun. Sol elin normalde elli beş kilo basıyor. Bir sabah kırk dörde düşerse, bir yerde gizli bir sorun var demek.",
+   "gap": 0.35,
+   "hud": [
+    {
+     "at": 0.05,
+     "label": "SOL EL",
+     "value": "0",
+     "unit": "KG",
+     "color": "yellow"
+    },
+    {
+     "w": "55",
+     "value": "55",
+     "color": "green"
+    },
+    {
+     "w": "44",
+     "value": "44",
+     "color": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "n": "pop",
+     "w": "55",
+     "v": 0.6
+    },
+    {
+     "n": "squeak",
+     "w": "basıyor",
+     "v": 0.3
+    },
+    {
+     "n": "buzz",
+     "w": "44",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "kamera",
+   "look": "salon",
+   "say": "Bir de yürüyüşünü kameraya çekip aksama arıyorsun.",
+   "tts": "Bir de yürüyüşünü kameraya çekip, \"aksama\" arıyorsun.",
+   "gap": 0.3,
+   "hud": {
+    "off": true
+   },
+   "sfx": [
+    {
+     "n": "beep",
+     "at": 0.3,
+     "v": 0.4
+    },
+    {
+     "n": "steps",
+     "at": 0.6,
+     "v": 0.6,
+     "d": 2.4
+    }
+   ]
+  },
+  {
+   "id": "yokla",
+   "look": "sabah",
+   "say": "İki saatte bir de kendini baştan aşağı yokluyorsun. Ağzında kan tadı var mı, gözlerin kurumuş mu, cildin sıcak mı?",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "vibrate",
+     "at": 0.2,
+     "v": 0.6
+    },
+    {
+     "n": "tick",
+     "w": "ağzında",
+     "v": 0.6
+    },
+    {
+     "n": "tick",
+     "w": "gözlerin",
+     "v": 0.6
+    },
+    {
+     "n": "tick",
+     "w": "cildin",
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "yabanci",
+   "look": "sabah",
+   "say": "Kendi bedenini bir yabancı gibi okumayı öğreniyorsun.",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "n": "scribble",
+     "at": 0.6,
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "altihafta",
+   "look": "salon",
+   "say": "Altı hafta iyileşmeyi bekliyorsun, sonra ağır ama kontrollü idmanlara dönüyorsun.",
+   "gap": 0.3,
+   "music": "antrenman",
+   "sfx": [
+    {
+     "n": "page",
+     "at": 0.4,
+     "v": 0.7
+    },
+    {
+     "n": "page",
+     "at": 0.9,
+     "v": 0.7
+    },
+    {
+     "n": "page",
+     "at": 1.4,
+     "v": 0.7
+    },
+    {
+     "n": "bag",
+     "w": "ağır",
+     "v": 0.9
+    },
+    {
+     "n": "bag",
+     "w": "idmanlara",
+     "v": 0.9
+    }
+   ]
+  },
+  {
+   "id": "buyukgun",
+   "look": "arena",
+   "say": "Derken büyük gün geliyor: yıl sonu şampiyonluk finali.",
+   "gap": 0.35,
+   "sfx": [
+    {
+     "n": "cheer",
+     "at": 0,
+     "v": 1,
+     "d": 4.5
+    },
+    {
+     "n": "boom",
+     "w": "şampiyonluk",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "yine2",
+   "look": "arena",
+   "say": "Karşında yine Kerem var.",
+   "gap": 0.7,
+   "music": {
+    "at": -0.8,
+    "to": "sus"
+   },
+   "sfx": [
+    {
+     "n": "crowd",
+     "at": 0,
+     "v": 0.6,
+     "d": 3
+    },
+    {
+     "n": "boom",
+     "w": "kerem",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "tekme",
+   "look": "arena",
+   "say": "Zil çalar çalmaz Kerem bacağına oynuyor, sol uyluğuna art arda üç ağır tekme indiriyor.",
+   "gap": 0.3,
+   "music": "dovus",
+   "sfx": [
+    {
+     "n": "bell",
+     "at": 0,
+     "v": 0.9
+    },
+    {
+     "n": "punch",
+     "w": "uyluğuna",
+     "v": 1
+    },
+    {
+     "n": "punch",
+     "w": "arda",
+     "v": 1.05
+    },
+    {
+     "n": "punch",
+     "w": "tekme",
+     "v": 1.2
+    },
+    {
+     "n": "crowd",
+     "at": 0,
+     "v": 0.8,
+     "d": 7
+    }
+   ]
+  },
+  {
+   "id": "kipirdama",
+   "look": "arena",
+   "say": "Herkes topallamanı bekliyor. Sen yerinden kıpırdamıyorsun.",
+   "gap": 0.6,
+   "sfx": [
+    {
+     "n": "crowd",
+     "at": 0,
+     "v": 0.5,
+     "d": 4
+    }
+   ]
+  },
+  {
+   "id": "tereddut",
+   "look": "arena",
+   "say": "Kerem bir an tereddüt ediyor, o an da sana yetiyor. İçeri giriyorsun, iki temiz yumruk, puan senin!",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "whoosh",
+     "w": "giriyorsun",
+     "v": 0.8
+    },
+    {
+     "n": "punch",
+     "w": "temiz",
+     "v": 1.2
+    },
+    {
+     "n": "punch",
+     "w": "yumruk",
+     "v": 1.3
+    },
+    {
+     "n": "ding",
+     "w": "puan",
+     "v": 0.8
+    },
+    {
+     "n": "cheer",
+     "w": "puan",
+     "v": 0.9,
+     "d": 2.5
+    }
+   ]
+  },
+  {
+   "id": "boyledevam",
+   "look": "arena",
+   "say": "Raunt bitince seyirci ayağa kalkıyor. Antrenörün bağırıyor: \"Hiçbir şeyin yok Arthur, böyle devam!\"",
+   "gap": 0.3,
+   "sfx": [
+    {
+     "n": "bell",
+     "at": 0,
+     "v": 0.8
+    },
+    {
+     "n": "cheer",
+     "at": 0.5,
+     "v": 1,
+     "d": 5
+    }
+   ]
+  },
+  {
+   "id": "ekran",
+   "look": "arena",
+   "say": "Sen ona değil, bileğindeki ekrana bakıyorsun.",
+   "gap": 0.4,
+   "music": {
+    "at": -0.5,
+    "to": "sus"
+   },
+   "sfx": [
+    {
+     "n": "vibrate",
+     "w": "bileğindeki",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "otuzdokuz",
+   "look": "arena",
+   "say": "39,1 derece.",
+   "tts": "Otuz dokuz virgül bir derece.",
+   "gap": 1,
+   "hud": {
+    "at": 0.1,
+    "from": 0.1,
+    "off": false,
+    "label": "VÜCUT ISISI",
+    "value": "39,1",
+    "unit": "°C",
+    "color": "red"
+   },
+   "sfx": [
+    {
+     "n": "boom",
+     "at": 0.05,
+     "v": 0.8
+    },
+    {
+     "n": "heart",
+     "at": -0.9,
+     "v": 0.9
+    }
+   ]
+  },
+  {
+   "id": "havlu",
+   "look": "arena",
+   "say": "Tenin kupkuru. Buzlu havluyu ensene ve bileklerine bastırıyorsun. Sol bacağın acımıyor ama şişmiş, adımın geride kalıyor.",
+   "gap": 0.35,
+   "music": "gerilim",
+   "sfx": [
+    {
+     "n": "ice",
+     "w": "buzlu",
+     "v": 0.8
+    },
+    {
+     "n": "scratch",
+     "w": "geride",
+     "v": 0.3
+    },
+    {
+     "n": "crowd",
+     "at": 0,
+     "v": 0.5,
+     "d": 8
+    }
+   ]
+  },
+  {
+   "id": "ikirakip",
+   "look": "arena",
+   "say": "İkinci raunda çıkarken artık iki rakibin var, biri Kerem, öbürü içinde yükselen ateş.",
+   "gap": 0.5,
+   "hud": {
+    "w": "ateş",
+    "value": "39,3"
+   },
+   "sfx": [
+    {
+     "n": "bell",
+     "at": 0.1,
+     "v": 0.8
+    },
+    {
+     "n": "boom",
+     "w": "kerem",
+     "v": 0.5
+    },
+    {
+     "n": "fire",
+     "w": "öbürü",
+     "v": 1,
+     "d": 2.4
+    }
+   ]
+  },
+  {
+   "id": "taktik",
+   "look": "arena",
+   "say": "Kerem taktik değiştiriyor, bu sefer yeni iyileşen kaburgana çalışıyor. Raundun ortasında sert bir sol kroşe gardını deliyor.",
+   "gap": 0.3,
+   "music": "dovus",
+   "sfx": [
+    {
+     "n": "whoosh",
+     "w": "değiştiriyor",
+     "v": 0.6
+    },
+    {
+     "n": "punch",
+     "w": "iyileşen",
+     "v": 0.7
+    },
+    {
+     "n": "punch",
+     "w": "çalışıyor",
+     "v": 0.8
+    },
+    {
+     "n": "whoosh",
+     "w": "kroşe",
+     "v": 0.8
+    },
+    {
+     "n": "punch",
+     "w": "deliyor",
+     "v": 1.5
+    },
+    {
+     "n": "crowd",
+     "at": 0,
+     "v": 0.8,
+     "d": 9
+    }
+   ]
+  },
+  {
+   "id": "tik",
+   "look": "bosluk",
+   "say": "Acı yok. Göğsünün içinden boğuk bir tık sesi geliyor, genzine demir tadı yayılıyor.",
+   "gap": 0.4,
+   "music": {
+    "at": 0,
+    "to": "sus"
+   },
+   "hud": {
+    "off": true
+   },
+   "sfx": [
+    {
+     "n": "ribtick",
+     "w": "tık",
+     "v": 1.2
+    },
+    {
+     "n": "heart",
+     "at": -1,
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "karar",
+   "look": "arena",
+   "say": "Bir saniyeliğine görüşünün kenarları kararıyor. Kalbin deli gibi atıyor.",
+   "gap": 0.4,
+   "music": "sessizlik",
+   "sfx": [
+    {
+     "n": "heart",
+     "at": 0.5,
+     "v": 1
+    },
+    {
+     "n": "heart",
+     "at": 1.3,
+     "v": 1
+    },
+    {
+     "n": "heart",
+     "at": 2.1,
+     "v": 1
+    },
+    {
+     "n": "heart",
+     "at": 2.7,
+     "v": 1.1
+    },
+    {
+     "n": "heart",
+     "at": 3.2,
+     "v": 1.2
+    },
+    {
+     "n": "heart",
+     "at": 3.7,
+     "v": 1.2
+    }
+   ]
+  },
+  {
+   "id": "eskimakine",
+   "look": "arena",
+   "say": "Eski Makine olsa şimdi yumruk yağdırırdı. Ama bir darbe daha yersen o kaburga akciğerine batabilir.",
+   "gap": 0.5,
+   "music": "gerilim",
+   "sfx": [
+    {
+     "n": "punch",
+     "w": "yumruk",
+     "v": 0.7
+    },
+    {
+     "n": "punch",
+     "w": "yağdırırdı",
+     "v": 0.8
+    },
+    {
+     "n": "ribtick",
+     "w": "batabilir",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "geri",
+   "look": "arena",
+   "say": "Seyirciler \"Arthur! Arthur!\" diye haykırıyor. Sen derin bir nefes alıp geri çekiliyorsun.",
+   "gap": 0.6,
+   "sfx": [
+    {
+     "n": "cheer",
+     "at": 0,
+     "v": 1,
+     "d": 3.4
+    },
+    {
+     "n": "breath",
+     "w": "derin",
+     "v": 0.9
+    },
+    {
+     "n": "steps",
+     "w": "geri",
+     "v": 0.6,
+     "d": 1
+    }
+   ]
+  },
+  {
+   "id": "ucuncu",
+   "look": "arena",
+   "say": "Üçüncü rauntta kimsenin beklemediği bir şey yapıyorsun ve o kör cesareti bir kenara bırakıyorsun. Sağ dirseğin kaburgana yapışık, nefesini sayıyorsun.",
+   "gap": 0.3,
+   "music": "dovus",
+   "hud": {
+    "at": 0.05,
+    "from": 0.05,
+    "off": false,
+    "label": "RAUNT",
+    "value": "3",
+    "unit": "/ 3",
+    "color": "yellow"
+   },
+   "sfx": [
+    {
+     "n": "bell",
+     "at": 0,
+     "v": 0.9
+    },
+    {
+     "n": "breath",
+     "w": "nefesini",
+     "v": 0.8
+    },
+    {
+     "n": "crowd",
+     "at": 0,
+     "v": 0.6,
+     "d": 9
+    }
+   ]
+  },
+  {
+   "id": "kayma",
+   "look": "arena",
+   "say": "Kerem geliyor, yana kayıyorsun. Bir daha geliyor, yumruğu yine boşa gidiyor.",
+   "gap": 0.3,
+   "sfx": [
+    {
+     "n": "whoosh",
+     "w": "kayıyorsun",
+     "v": 1
+    },
+    {
+     "n": "whoosh",
+     "w": "boşa",
+     "v": 1
+    },
+    {
+     "n": "gasp",
+     "w": "gidiyor",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "kacma",
+   "look": "arena",
+   "say": "\"Kaçma!\" diye kükrüyor ve son kırk saniyede bütün gücüyle üstüne atılıyor.",
+   "gap": 0.3,
+   "hud": [
+    {
+     "w": "kırk",
+     "label": "KALAN SÜRE",
+     "value": "0:40",
+     "unit": "",
+     "color": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "n": "boom",
+     "at": 0.1,
+     "v": 0.7
+    },
+    {
+     "n": "run",
+     "w": "üstüne",
+     "v": 0.9,
+     "d": 1.2
+    },
+    {
+     "n": "riser",
+     "at": 1.2,
+     "v": 0.6,
+     "d": 3
+    }
+   ]
+  },
+  {
+   "id": "bosluk",
+   "look": "arena",
+   "say": "Beklediğin boşluk da o zaman açılıyor.",
+   "gap": 0.4,
+   "music": {
+    "at": 0,
+    "to": "sus"
+   },
+   "sfx": [
+    {
+     "n": "heart",
+     "at": 0.3,
+     "v": 1
+    },
+    {
+     "n": "heart",
+     "at": 1.4,
+     "v": 1
+    },
+    {
+     "n": "glint",
+     "w": "açılıyor",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "netyumruk",
+   "look": "arena",
+   "say": "Zamanlamayı tutturup iki net yumruk çıkarıyorsun. Kerem sarsılıp iplere yaslanıyor.",
+   "gap": 0.3,
+   "music": "zafer",
+   "sfx": [
+    {
+     "n": "punch",
+     "w": "iki",
+     "v": 1.3
+    },
+    {
+     "n": "punch",
+     "w": "yumruk",
+     "v": 1.5
+    },
+    {
+     "n": "ropes",
+     "w": "iplere",
+     "v": 0.9
+    },
+    {
+     "n": "cheer",
+     "w": "kerem",
+     "v": 1,
+     "d": 3
+    }
+   ]
+  },
+  {
+   "id": "yirmi",
+   "look": "arena",
+   "say": "Kalan yirmi saniyede tek bir darbe bile yemiyorsun.",
+   "gap": 0.35,
+   "hud": {
+    "w": "yirmi",
+    "value": "0:20"
+   },
+   "sfx": [
+    {
+     "n": "whoosh",
+     "w": "tek",
+     "v": 0.8
+    },
+    {
+     "n": "whoosh",
+     "w": "bile",
+     "v": 0.8
+    },
+    {
+     "n": "crowd",
+     "at": 0,
+     "v": 0.8,
+     "d": 4
+    }
+   ]
+  },
+  {
+   "id": "zil",
+   "look": "arena",
+   "say": "Zil çalıyor, salon ayağa fırlıyor, galibiyetin ilan ediliyor.",
+   "gap": 0.4,
+   "hud": {
+    "at": 0.05,
+    "value": "0:00",
+    "color": "green"
+   },
+   "sfx": [
+    {
+     "n": "bell",
+     "at": 0.05,
+     "v": 1
+    },
+    {
+     "n": "cheer",
+     "at": 0.5,
+     "v": 1.2,
+     "d": 5
+    }
+   ]
+  },
+  {
+   "id": "oturma",
+   "look": "arena",
+   "say": "Sen elini havaya kaldırmıyorsun bile. Önce kaburgana dokunuyor, Doktor Selim'e işaret ediyorsun, sonra buz torbasını göğsüne bastırıp olduğun yere oturuyorsun.",
+   "gap": 0.8,
+   "music": {
+    "at": 1.6,
+    "to": "huzun"
+   },
+   "hud": {
+    "off": true
+   },
+   "sfx": [
+    {
+     "n": "cheer",
+     "at": 0,
+     "v": 0.6,
+     "d": 4
+    },
+    {
+     "n": "ice",
+     "w": "buz",
+     "v": 0.8
+    },
+    {
+     "n": "thud",
+     "w": "oturuyorsun",
+     "v": 0.4
+    }
+   ]
+  },
+  {
+   "id": "revir",
+   "look": "klinik",
+   "say": "Yarım saat sonra revirdesin. Serum bağlı, kaburgan sarılı, yanında üç buz torbası.",
+   "gap": 0.35,
+   "sfx": [
+    {
+     "n": "hospital",
+     "at": 0.2,
+     "v": 0.4
+    },
+    {
+     "n": "drip",
+     "w": "serum",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "temiz",
+   "look": "klinik",
+   "say": "Doktor derin bir nefes veriyor: \"Çatlak biraz ilerlemiş ama akciğer temiz. İki dakika daha o tempoda kalsaydın ya da bir darbe daha yeseydin, buraya yürüyerek gelemezdin.\"",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "n": "breath",
+     "at": 0.2,
+     "v": 0.6
+    },
+    {
+     "n": "click",
+     "w": "çatlak",
+     "v": 0.6
+    }
+   ]
+  },
+  {
+   "id": "kapi",
+   "look": "klinik",
+   "say": "Kapı çalıyor. Gelen Kerem, elinde de iki şişe su var.",
+   "gap": 0.4,
+   "music": "umut",
+   "sfx": [
+    {
+     "n": "knock",
+     "at": 0.05,
+     "v": 0.9
+    },
+    {
+     "n": "door",
+     "w": "gelen",
+     "v": 0.7
+    }
+   ]
+  },
+  {
+   "id": "sinir2",
+   "look": "klinik",
+   "say": "\"Sende hiç mi sinir yok Arthur?\" diyor. \"Yüzün bile buruşmadı. Niye birden geri çekildin? İstesen beni nakavt ederdin.\"",
+   "gap": 0.5
+  },
+  {
+   "id": "gulum",
+   "look": "klinik",
+   "say": "Önce termometreye, sonra sargına bakıp gülümsüyorsun.",
+   "gap": 0.5,
+   "music": {
+    "at": -0.4,
+    "to": "sus"
+   }
+  },
+  {
+   "id": "bagirdi",
+   "look": "klinik",
+   "say": "\"Vücudum bütün maç bağırdı,\" diyorsun. \"Ben hiçbirini duymadım. Durmayı bilmeseydim beni sen değil, o sessizlik indirecekti.\"",
+   "gap": 1.2,
+   "music": "son"
+  },
+  {
+   "id": "superguc",
+   "look": "bosluk",
+   "say": "İnsan acıyı hayatı berbat eden bir şey sanıyor, ondan kurtulmak da dünyanın en rahat süper gücü gibi geliyor.",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "whoosh",
+     "w": "süper",
+     "v": 0.6
+    },
+    {
+     "n": "glint",
+     "w": "gücü",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "id": "alarmsesi",
+   "look": "sabah",
+   "say": "Oysa o hiç sevmediğin alarm sesi seni hayatta tutuyor.",
+   "gap": 0.4,
+   "sfx": [
+    {
+     "n": "alarm",
+     "at": 0.2,
+     "v": 0.3,
+     "d": 1.6
+    },
+    {
+     "n": "heart",
+     "w": "hayatta",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "burayakadar",
+   "look": "day",
+   "say": "Bedenin \"Buraya kadar\" demeyi bırakırsa, kırıldığını nasıl anlayacaksın?",
+   "gap": 1,
+   "sfx": [
+    {
+     "n": "engine",
+     "at": 0,
+     "v": 0.6,
+     "d": 4
+    },
+    {
+     "n": "click",
+     "w": "kırıldığını",
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "id": "soru",
+   "look": "bosluk",
+   "say": "Sen olsan ne yapardın? Bir günlüğüne bile olsa acıyı tamamen kapatır mıydın, yoksa o alarm hep açık mı kalsın?",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "n": "switch",
+     "w": "kapatır",
+     "v": 0.9
+    },
+    {
+     "n": "switch",
+     "w": "açık",
+     "v": 0.9
+    }
+   ]
+  },
+  {
+   "id": "yorum",
+   "look": "bosluk",
+   "say": "Yorumlara yaz.",
+   "gap": 3,
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 0.3,
+     "v": 0.6
+    },
+    {
+     "n": "heart",
+     "at": -2.2,
+     "v": 0.7
+    },
+    {
+     "n": "heart",
+     "at": -1.2,
+     "v": 0.7
+    }
+   ]
+  }
+ ]
+}
