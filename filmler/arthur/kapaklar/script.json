@@ -1,0 +1,2 @@
+{ "title": "Kapaklar", "lang": "tr", "fps": 60, "size": [1920, 1080], "scenes": [
+ { "id": "acimadi", "dur": 2 }, { "id": "catlak", "dur": 2 }, { "id": "aglamadi", "dur": 2 }, { "id": "buz", "dur": 2 }, { "id": "salter", "dur": 2 } ] }
