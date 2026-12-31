@@ -39,7 +39,7 @@
     .perde { position: fixed; inset: 0; padding: calc(var(--u) + 8px) var(--g) var(--a) var(--s); display: flex; flex-direction: column; overflow-y: auto; }
     [data-ekran=menu] #menu, [data-ekran=dur] #dur, [data-ekran=sonuc] #sonuc { visibility: visible; }
     #menu { justify-content: space-between; gap: 16px; } #menu h1 { font-size: clamp(62px, 19vw, 132px); text-shadow: 0 4px 18px #06303c70; } #menu header p { margin: 8px 0 0; font-size: 22px; text-shadow: 0 1px 6px #06303ccc; }
-    .kart { background: #06303ce6; border-radius: 14px; padding: 18px; width: 100%; max-width: 430px; } .kart { grid-template-columns: minmax(0, 1fr); } #menu .kart { display: grid; gap: 14px; } @media (max-width: 370px) { .kart { padding: 14px; } #zorluk button { min-width: 0; padding: 0 9px; } #renk { gap: 2px; } #renk button { width: 40px; height: 40px; } .satir { gap: 6px; } }
+    .kart { background: #06303ce6; border-radius: 14px; padding: 18px; width: 100%; max-width: 430px; } .kart { grid-template-columns: minmax(0, 1fr); } #menu .kart { display: grid; gap: 14px; }
     .satir { display: flex; align-items: center; justify-content: space-between; gap: 12px; } .secim { display: flex; gap: 6px; }
     #zorluk button { min-width: 66px; height: 44px; padding: 0 12px; border-radius: 8px; background: #ffffff1c; } #zorluk [aria-pressed=true] { background: var(--kagit); color: var(--koyu); font-weight: 600; }
     #renk button { width: 44px; height: 44px; border-radius: 50%; background: var(--r); border: 4px solid #06303c; box-shadow: 0 0 0 2px #ffffff40; } #renk [aria-pressed=true] { box-shadow: 0 0 0 4px var(--kagit); }
@@ -49,6 +49,7 @@
     #liste { list-style: none; margin: 0; padding: 0; } #liste li { display: grid; grid-template-columns: 30px 1fr auto; padding: 7px 10px; font-variant-numeric: tabular-nums; border-radius: 7px; } #liste .ben { background: var(--gun); color: var(--koyu); font-weight: 600; }
     #sonuc p { margin: 0; } #yukleniyor { position: fixed; inset: 0; display: grid; place-content: center; background: #0a6f82; z-index: 5; font-size: 26px; text-align: center; padding: 24px; }
     @media (orientation: landscape) and (max-height: 560px) { #menu { flex-direction: row; align-items: flex-end; } #menu header { align-self: flex-start; } #menu h1 { font-size: 22vh; } #menu .kart { max-width: 380px; padding: 14px; gap: 9px; } .ana { min-height: 52px; } .kart h2 { font-size: 38px; } #dur .kart, #sonuc .kart { gap: 8px; padding: 12px 16px; } #liste { columns: 2; } #liste li { padding: 3px 8px; break-inside: avoid; } #harita { height: 86px; } }
+    @media (max-width: 370px) { #menu .kart { padding: 14px; } #zorluk button { min-width: 0; padding: 0 12px; } #renk { gap: 4px; } }
     @media (prefers-reduced-motion: reduce) { #buyuk.gel, #bildirim.gel { animation-timing-function: step-end; } }
   </style>
 </head>
